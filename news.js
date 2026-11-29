@@ -1,5 +1,13 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-11-29T03:22:41.004Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-11-29T18:56:33.713Z";
 window.STUDCORP_WEEKLY_NEWS = [
+  {
+    "source": "Sud Ouest",
+    "date": "27 nov. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "« Ils portent le nom de collabos » : sur le campus Montesquieu de l’Université de Bordeaux, une offensive étudiante pour débaptiser deux amphithéâtres",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOVGllNUxLLU04cjN0a3lELWJ6OFZleGUxUW1FSXJuVnRJdHVxeHpWQk5TaGRnMW5PaFNmb0tTX0lYSE5Hc1o5RnFpcVdlV09MQzNqNG9uOGN3eVZXSnQ3ejU4a3lUM2thckRqUlpVR3h2bjV3ZXV4bFI3RVllaFBTVTM1VmEtem5iaTZPRGhUdWw5dy1xYUV4ZDFNdnJtVnk1NXk3VksySEY4R184QkNKcG5jU1dpTXlTblFmcFVENmRFTkdJd2Z3SDVQV2dpdDZzMjFLMTdEeEVIOE5qZl9LWVRMMGZUY2ZVbTRMZXZycWFNVGc1VnhkUURhU0dFT2J4NXJ1UzlzSWctSWdQeDFDQ0kxZUZ0anB5bjNaVllNZWM?oc=5"
+  },
   {
     "source": "Mediapart",
     "date": "27 nov. 2026",
@@ -9,20 +17,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0R1ZWZVNGt3M0tSS0VhR2w4YUszMjVxN2Q4Nm9CM2pPZHkzSUdoclpSdnF3aWRNZll0SmV4Y203NmU2OEliZklvbjRYemRQdy1ZQnZJdUdSV3pTVzY0c053Z3hXdzdfdmtYRHE4Q0NOa1hoWjJmQmhLeWlJN3Q4WUs4b3NYNG9oZ3FXMlBVZlIzUi0zdmZSYWdVaXNWM2hjWU56bFVZZGVUNTlHbkUwQXRmOF9kZk5Yd0VZS0dLeXUxT1NjVzMyM3FVOTFCZVRXQk5MSl9n?oc=5"
   },
   {
-    "source": "Sud Ouest",
-    "date": "24 nov. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "« Ils portent le nom de collabos » : sur le campus Montesquieu de l’Université de Bordeaux, une offensive étudiante pour débaptiser deux amphithéâtres",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOVGllNUxLLU04cjN0a3lELWJ6OFZleGUxUW1FSXJuVnRJdHVxeHpWQk5TaGRnMW5PaFNmb0tTX0lYSE5Hc1o5RnFpcVdlV09MQzNqNG9uOGN3eVZXSnQ3ejU4a3lUM2thckRqUlpVR3h2bjV3ZXV4bFI3RVllaFBTVTM1VmEtem5iaTZPRGhUdWw5dy1xYUV4ZDFNdnJtVnk1NXk3VksySEY4R184QkNKcG5jU1dpTXlTblFmcFVENmRFTkdJd2Z3SDVQV2dpdDZzMjFLMTdEeEVIOE5qZl9LWVRMMGZUY2ZVbTRMZXZycWFNVGc1VnhkUURhU0dFT2J4NXJ1UzlzSWctSWdQeDFDQ0kxZUZ0anB5bjNaVllNZWM?oc=5"
-  },
-  {
     "source": "Ouest-France",
-    "date": "26 nov. 2026",
-    "topic": "Stages et premier emploi",
-    "title": "« Aucun diplôme ne sera délivré sans examen » : avec les blocus à l’université de Nantes, que va-t-il se passer pour les étudiants ?",
+    "date": "29 nov. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "« Le budget sera passé malgré les incertitudes » : les élus de Saint-Barthélemy-d’Anjou font preuve de prudence en étudiant le budget",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSS1PVm5UUFNDSTAwdGVXbWItSWc2eXhEeWtNcUFSaEhva2Vvbnp1c19rNUtsSUJ1YnBGZVFnQURXRWdLTGl4Qk5rYmpmeFVIbEZYY19nTFFpeHRadHo0MnhiVDRNVEotcjZHTktmYjNvX3lSdVhhdTNXaGZLWGNZWmExWkh4T09NbDhHN0dpTllleG5aUFlnQXIxNVBIVkNzaWxLZU1GRHpKcjE4S3ROVlM3NElFRkg4UUluTFhsU2ZlQUJ1ODF5VTNIWkFoUXBvbFpzRV9ESEVheENtemVKTkpFMnZXY09hY2dkSEFZUXdmdENpTDVqTEJMOWRta1IwZEFnUHJLV3FFZnJEWlhtN2dHc2FabnNHUEZTcTNKaHFOVjg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPdURUTlpiNWVQUm1LOHRvdURmYjMwVVZxTGR4dmExeHVFZ3Rob2x0TjFwZnV5NVotcW1WdzdYckpidERTTmtWWmptUnVYc19Id294UVJRNDlCdEN4QWRnVTUwSWJPc2c1Uy1aOG1rVVFfUHM4dU5DalllcktIZHpFeWN3QzVjZ2w2NlFnNkdDZHp3Tkt1WGVVV0hoSGlyMW43cXZpMzU1WW96T3E1U21rbG1ucWktS1pLYVZCclVleThqMF9acVQzWVB1N0JoV0o1Rk1SZUl6VWlVN0YxOHNUSHg0bGotNjBfOXU1bWN6SGV6X3dXeEtNSFZlQXBLaW5iWnpoT0t6WGhkT3k5V3BIVWI2ell0NlNFWXF1ajBtLTQwV21QRDZVTmt4d0hDTnQwWXJrRHBVN2VyeldoZm5mMGNEb09aRmJvMGJPdXpnbVRySUpQVXhPY0Nn?oc=5"
   },
   {
     "source": "franceinfo",
@@ -43,10 +43,18 @@ window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "L'Étudiant",
     "date": "27 nov. 2026",
-    "topic": "Mobilité internationale",
-    "title": "Étudier en école d’ingénieur à l’étranger : quel pays choisir ?",
+    "topic": "Alternance et apprentissage",
+    "title": "Salaire alternance 2026 : avec l'augmentation du Smic, combien gagnerez-vous ?",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTNOTk1vUnNWTk5yd3lhUmhJWjJDUG1MMWgyV2ZsanEzWHJPWWZRSzJpMnNPT3F2Z1hvYkxYem1INkxEZ3oxRmV0eTZQemNJTm91LWxHVGFEZ1BDNkRReGx2RHExWTNobU9oMDhjeGFFd2I3ZnFDWEh4V01CZkVROEdTWkNncy1YR2JGRkFfNUhWdmZTQ2JGZWt2TU53bUtKbmtjTHhva2RQUmw1bzJ3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dUbUo0QnRUQjBTREhuZHlSSGdFZ1l2a1ZTTHZINDMxVDFMUE5wTmJmUlVURThhNXloNlJUY1BqWGJZa1UwR0d2MFlMdjhTd2lpVElWLWtucC1ySmJ1V1MtRXdudjlhVjdwNHIxbDFhZGJZMTB5dkViTVR6ZVdiS08xV3d0YnB0TU5CaGRZSFBwQTZGSXlIeWIxTUdMbkpmSjJfQjlB?oc=5"
+  },
+  {
+    "source": "Le Parisien Étudiant",
+    "date": "24 nov. 2026",
+    "topic": "Stages et premier emploi",
+    "title": "BIGA*RANX - LA CARRIERE - ST HERBLAIN, 44800 - Sortir à ST HERBLAIN - Le Parisien Etudiant",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUS1FRHROU3lNSUw2bGJEblplNVVVSXZheUFnZzNBcTBFbnRnR2l1VGt4bnJValFrYzk4ZEZMNVRUS1NHbklVaF9GSWYzYzVfcG1hT1pMMmNBYmJjbzhrNG03TklBVlBrYlhQSU1zRlhtbURtcWxmTU4xVmNKMEpyYzhfQlRNUzY0anJfWnZNMA?oc=5"
   },
   {
     "source": "Le Figaro Étudiant",
@@ -71,13 +79,5 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Mobilisation étudiante : la présidence de l’Université de Nantes lance une consultation en ligne de trois jours à destination des étudiants",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPcFpxSWlaZS1iSUQ2QmNrTlZLcUhIZ1B2dlFPZWtBbWpwQkxfTmtsZjJabnFRRmZHWGxIZ2k1aTFVdUtERUdCVmZXVnh6aTQ4U1RXRWhfelJadzcxdXZ3Skx5bkhvaFYxb256MEFhUTdWV1NHU0N3UnZTdEpGenctM1VpLUF0OTY5dVZkaEZwZkpNWnY5Y0RVUWJjdHNQRmFfSDRqaVo2MFdoX0tPUXNrUDdKUjVvTExwYmlyM3o2cmpXcFJEX21IM0htMkxRWVNBMUF3aDlqRFB4WGIzc0MwWkViNVpzRGZxUldsXy0zcE42M25oOF9tcjlpSXh4SjNXVUhiUUFLRGhEWHc4ZW8zYzNmMnllZGJYajF2NnZwOTVoak53aEVvcEVaSXJXaXYwWjRJODRNbnBQU3UxcVRNVEFpSEpxOG5PQ21zSDNQY0c?oc=5"
-  },
-  {
-    "source": "France 24",
-    "date": "27 nov. 2026",
-    "topic": "Formations et admissions",
-    "title": "Suppression de Parcoursup, durcissement de la sélection : Retailleau dévoile son programme pour l'enseignement supérieur",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTTZuS21oa1lidGhBemRjLXFtc3pVRlJCT2xac3E0dUhoanFOUlVmNXF0MG5uVjJWZ2F2ejJMYXhQY3ZfS2lDOEs2S3Z4Wkw4dzgtbVBqVzZmSTB2aF8zdTZFeWV0YV96NnFocHpaazNORnRiZHViaU1LVVBTX296TU1tZC1iNzBIeExrNGhNVE5wUnNOcWUyLXM1em9PYVd0dVZmNlRmZHN3Q1JsSzNLemdLUjFwZ20zeFdaMW9tMmNfTUZNY0J6dnhvNW9vOEpPeVNhVFlFeUk1Wl9PVXpqRHAzWmZXR20tLXE4YUlGTElxeE9ac3hlNTl4RUJqa2lsR05Dd1hHVTNCbFUzZnd0MmNiaw?oc=5"
   }
 ];
