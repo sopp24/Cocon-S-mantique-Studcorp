@@ -1,20 +1,20 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-11-30T03:49:26.852Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-11-30T23:47:55.706Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Sud Ouest",
-    "date": "27 nov. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "« Ils portent le nom de collabos » : sur le campus Montesquieu de l’Université de Bordeaux, une offensive étudiante pour débaptiser deux amphithéâtres",
+    "source": "Les Échos",
+    "date": "30 nov. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Blocages d'universités : leurs présidents réclament « un effort sur les bourses étudiantes »",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOVGllNUxLLU04cjN0a3lELWJ6OFZleGUxUW1FSXJuVnRJdHVxeHpWQk5TaGRnMW5PaFNmb0tTX0lYSE5Hc1o5RnFpcVdlV09MQzNqNG9uOGN3eVZXSnQ3ejU4a3lUM2thckRqUlpVR3h2bjV3ZXV4bFI3RVllaFBTVTM1VmEtem5iaTZPRGhUdWw5dy1xYUV4ZDFNdnJtVnk1NXk3VksySEY4R184QkNKcG5jU1dpTXlTblFmcFVENmRFTkdJd2Z3SDVQV2dpdDZzMjFLMTdEeEVIOE5qZl9LWVRMMGZUY2ZVbTRMZXZycWFNVGc1VnhkUURhU0dFT2J4NXJ1UzlzSWctSWdQeDFDQ0kxZUZ0anB5bjNaVllNZWM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0s0VktrcTdQVEM0a0J0alo0Vzk4QWZQVmZTNng0dUJQMTFjY2tKMk11VlRJUzgyOENncDBPXzNaMFRvUDFBLTM4TllsTkJxOGxIeldPem5CTlZGdDNFY3FNcW5aaEVfMFZvM1c3TUpTSEI1dlhVNGFtdW5xcDdyLUphLUVjalFfdzJFckFxREphMVJYakNNVElGdzZDWEtFZG9jM21taXU4bVhYX3BCeFZsWUJ1c0hOUkNfVERWLXp0VDluZHU3aE1NaDVHWkp4MHhyVXJGWE1MTjRJR2c?oc=5"
   },
   {
-    "source": "Mediapart",
-    "date": "27 nov. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "À Lille, les fermetures de l’université à répétition crispent, isolent et inquiètent les étudiants",
+    "source": "Ouest-France",
+    "date": "30 nov. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "À Nantes, les étudiants sondés par l’Université se disent « favorables à la mobilisation » mais avec une reprise des cours en présentiel",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0R1ZWZVNGt3M0tSS0VhR2w4YUszMjVxN2Q4Nm9CM2pPZHkzSUdoclpSdnF3aWRNZll0SmV4Y203NmU2OEliZklvbjRYemRQdy1ZQnZJdUdSV3pTVzY0c053Z3hXdzdfdmtYRHE4Q0NOa1hoWjJmQmhLeWlJN3Q4WUs4b3NYNG9oZ3FXMlBVZlIzUi0zdmZSYWdVaXNWM2hjWU56bFVZZGVUNTlHbkUwQXRmOF9kZk5Yd0VZS0dLeXUxT1NjVzMyM3FVOTFCZVRXQk5MSl9n?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOWHdfU0huMllJZ2JqWURES3dOb21vMk9vanhOcjZ1cUtDc1J2bXFRSlJZZHhTMXVlRFdUQkVtVy1nSlAzdWxlUVMtTk5mR0ZjS3Y2U3pmVGs1ZEZNWWZ5cHViY21qYUhuWk1mN0Q5UkNvOVozQmlLaHV0QTJhcFVaWmNOU3BwWGtRcXkzTmtETmtWc281RnRCWkQwcDZYanRjbmJBaWNHSWpvbDhVR09LR3cybDExZEsxMUFnU05KVmFXa2JkbExwbGNJN002LS1GWm5MRnpOSDNSRmdJWDFiYW1GdENhRHAwZGlTZFgwdzBOb1RRLUNwaFo4ODZPTU1HTG5PVk5jRkhWblI4VG9YVXdFTlhjYzRzdDJ3ZnBRWXY3OXpBN2wwZVZXOVg4VEhuSTdfVXd0SjBpVnB5Nkc3bjJzbnFJTmdpOUE?oc=5"
   },
   {
     "source": "franceinfo",
@@ -25,14 +25,6 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQU0p3Q3B6WndxNWNjZ2d2cUU4LTNTQklrUksxclJkYllTR2toOEwycjN2cUxyZDU4bHpMRWVXNG1pN1h2ZWpHWWNESDUxNnYtTW9td2JaSTNHRFhZVmc2NV91WkdRVHlyM0h4UHpQV0gtbVNRYm0tTmp5UlNaWEJKVldMQjlIcEd6VFlTYlNid0gzNHpuSzFIZkVtVzI4V29VRlRkSTRPNnN3TTdpMk9GZ3JONEhhNHBiV3pyTEZhMGs0NUNLVUJFNnRmeUhYcERRWU5VMmNiSlV6UWFIOF9OWXhIQ2JuYkhWSl9kLVJXOU5kTktESWdNVExqeHZXWHE0VWJ3blV4bFg1WGRGWldHbUd0RzZtZ1NSaUdmWktyaFhLSlZiTnZfeHZhMEEtUGtQSnZoZUN2QTVOX1da?oc=5"
   },
   {
-    "source": "Ouest-France",
-    "date": "29 nov. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "« Le budget sera passé malgré les incertitudes » : les élus de Saint-Barthélemy-d’Anjou font preuve de prudence en étudiant le budget",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPdURUTlpiNWVQUm1LOHRvdURmYjMwVVZxTGR4dmExeHVFZ3Rob2x0TjFwZnV5NVotcW1WdzdYckpidERTTmtWWmptUnVYc19Id294UVJRNDlCdEN4QWRnVTUwSWJPc2c1Uy1aOG1rVVFfUHM4dU5DalllcktIZHpFeWN3QzVjZ2w2NlFnNkdDZHp3Tkt1WGVVV0hoSGlyMW43cXZpMzU1WW96T3E1U21rbG1ucWktS1pLYVZCclVleThqMF9acVQzWVB1N0JoV0o1Rk1SZUl6VWlVN0YxOHNUSHg0bGotNjBfOXU1bWN6SGV6X3dXeEtNSFZlQXBLaW5iWnpoT0t6WGhkT3k5V3BIVWI2ell0NlNFWXF1ajBtLTQwV21QRDZVTmt4d0hDTnQwWXJrRHBVN2VyeldoZm5mMGNEb09aRmJvMGJPdXpnbVRySUpQVXhPY0Nn?oc=5"
-  },
-  {
     "source": "Le Monde",
     "date": "24 nov. 2026",
     "topic": "Formations et admissions",
@@ -41,12 +33,36 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPRjNDdlNpVzlBWm9PSlE2YkQwcnV2dFppbEJsLURrWUxKbTQzaDloVHRFS3dGeTNEY25WbkRqWFJrR1NWaFVPVE9fb1E5ZHpid0pGcHQ0TXVqSUlqMU1rcVh0Q2FmSUZ3X1AxVWUzbHJ0V0VWSEpIbGZjX3c3UWZHZktqUHBVOV90NjB5c1VROEhiZy1OUzN3V1JYd3RtUUR4RG95NjRhQWIzR1kzeUV6VkJjdjg2enZIcjRyam9uMWZ4NUZNMDk1OHBOSFVId05kYXhQbk1WbDNvRlZzeEhnWGhPbFVhSmxXNE1pSHJRd0p2M2xVak9ESkJ1WllFc1NNc1JmQ3MxaTBkNUhEclVOTlhsRDdBM012SUpBRE96T0lWLWFJT2FLRW1DRFBfWFhYTUxzMkp4Y29FMnhmQ3dDVUsydw?oc=5"
   },
   {
-    "source": "L'Étudiant",
-    "date": "27 nov. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "Salaire alternance 2026 : avec l'augmentation du Smic, combien gagnerez-vous ?",
+    "source": "Le Parisien Étudiant",
+    "date": "30 nov. 2026",
+    "topic": "Mobilité internationale",
+    "title": "Concert lyrique - Foyer International des Etudiantes - Paris , 75005 - Sortir à Paris - Le Parisien Etudiant",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dUbUo0QnRUQjBTREhuZHlSSGdFZ1l2a1ZTTHZINDMxVDFMUE5wTmJmUlVURThhNXloNlJUY1BqWGJZa1UwR0d2MFlMdjhTd2lpVElWLWtucC1ySmJ1V1MtRXdudjlhVjdwNHIxbDFhZGJZMTB5dkViTVR6ZVdiS08xV3d0YnB0TU5CaGRZSFBwQTZGSXlIeWIxTUdMbkpmSjJfQjlB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZQk00Q0ZQdzhJT2IzdG9sMlgtOG5KQUJrcjM0RVhzUmJrVngtN0JvZUV6UF85aDRRbXdqYVRCcWZjY05HWGljNE1HVS0xOW9XVlF2bVNVUXRIZ0phVnJrYk85VkNfZmFHWkVGLVFzTXpJTG8tY3ZF?oc=5"
+  },
+  {
+    "source": "Mediapart",
+    "date": "30 nov. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "Sartre par Winock, un récit d’apprentissage - Le Club de Mediapart",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUJjd3Z6Z3JfRDcwRE1xS1RFTnllZkEtWGJpSE1jczNUcTZPRnQxTnVDXzJmakpNWE5JRjc2X0lDZnMzZHl2cnUwcmZlcGMxcUNST25MT2dlU19MU1Vtc0VOendBTlBUR0NHdHpiVHZCMnd3OXFkSlFFQ2ZPVnFuNVYyNWxSVUFfTnVfcDJJeG5KWlRPRjV3c0xjSEx0SzhVQ1VYSHhneTk4NmtmZnJDUkxzZlA?oc=5"
+  },
+  {
+    "source": "Sud Ouest",
+    "date": "25 nov. 2026",
+    "topic": "Santé et études",
+    "title": "Charente-Maritime : à La Rochelle, théâtre et conférence gratuite pour briser le tabou de la santé mentale des étudiants",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdEJuTVRZd0hOSU5QbjUxQS0yd2JDTmZpVzFhRG9MOTFQTllZdUF3bk1yczFNeW5EREdiVHpRVjNRQnF1NnJaRmpJT1Y2NGtsTlI2T194THRLbEwyRzZwYWVDMXJVWFI4c2FUVmJJNGxBdzVVZlVPRFJ4Z0h2OHZQU1dvYnY4Z1ZIaEtTSHZJdEprYmI3YTJ2OWpTMmFIbjRtM2xPNEo4VXJZd2dTaHJHSjdlSjQxN2xBU1VwMzRmM1JyYnRERXo3cjB3eEdZNEVNSHo2eFhFV2NoRWlyaHdWWUlvb2dxQUEzaG1NaXZ3cGRUX0FGUVlGb2F0czk3NTEyTFZFY01kUlFLUWNadVJYVEZR?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "24 nov. 2026",
+    "topic": "Stages et premier emploi",
+    "title": "Classement, redoublement, disciplines : le mode d'emploi de la licence portail santé",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHJyUGtlaEFsVHd3RzU0S0hVWWtnVWtPMUMyNkdDOUxOWnkzWDFTREUtWlMzRHgyWW9NR1hCUTR3aDFGa2pSQm1PdlpDSE50S19xMTNqcFI0VTF4NG95NFBtTDlmb2NlTnRCYVJzYWFCc1h6eVFGdi03MVpjenBkeW85OGQzNnNNcVh2OWVFWUxnc3dQWHpZTTVVeVB5UEpmWmNUOUJpZDhtTzBwR09SUmYtTmo0eHZ5VFg5UGhxVmdUdE53YWZrakJTVV9USFlPTjM0?oc=5"
   },
   {
     "source": "Le Figaro Étudiant",
@@ -57,27 +73,11 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSW8ycXVJeld4eGdlVGZfdERiUTlycHlHZWFseDFUMkZtUkJZWHlzdnpJczRnTkx6MjdMV2ZJS1V3ZU4zMUJLdVJBdEpYdzNwY1Y3b3YwbFY5VWsxVC13LTgxa29xcjFyaEJ5VDJuQkVYanZXdTVzMzNnelVvSTY1blJXZW14dDIyU3FFS283YkU5ejFRTk9qOXd0X3V5YUZXdGRLbEtxNmk2T3FCTkJBVHhJaU1LV2U2OUhqdHdZOE9ZNUV3dWtEQ3p0VUxsQ0RPT3QwbUVsNA?oc=5"
   },
   {
-    "source": "France 24",
-    "date": "27 nov. 2026",
+    "source": "Les Échos",
+    "date": "30 nov. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Serbie : un universitaire, novice en politique, candidat des étudiants à la présidentielle",
+    "title": "Des effectifs en chute libre pour les MBA : les étudiants internationaux se détournent des universités américaines",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMS1FSUZ5YXU4ajRkNndUdklRRkZHb1BsbUdYOEV1ZkZlRWFnZWFlQUJVamtFSHVJaWU2NWpPSEZNLUQ3cTdjMEstbFBRWWVzOUh2RkhpbngxQWVWUTV4SDJ4eTZRTU9KaTBTR3BkZzR3Zk9KOHBIenlKNVh6a2JnX0xra3lXLUlnaS1INTQ2R0lIYnVmYllHazRjdVR0UmFpdzB0RmU0bWp0OGtmSG5jNXk2VG9fQVdqa0VpQy0zU0Izd2h3NEo5S1ItX0taN1dTU2tORlZKMW0wTVhhd25xZFNYakNYemV5Q1E?oc=5"
-  },
-  {
-    "source": "Mediapart",
-    "date": "26 nov. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Lettre d'une enseignante de l'Université du Mirail aux étudiant·es mobilisé·es - Le Club de Mediapart",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGE1MmppUW9DMXpFSnRMSGtfdllabkNHRmV5bDZVc24xMEsyM3A2MFA3YzRGWUE5b0ttSjUtYjdQbTZ4ejVkTnpwZmxqdmxJVnprVTNyX080djlTbmx5Q2NSZDQtZlQ3MnkycTRvQlEtcWY5UGVQeDlQZzV3U1UyTF93VU9GUC1wdDJIZXZvZnhCQ1VLY0ktTHRZWVB1N2J4WWJXSEZQRjBRcmV2bk9Eci0xc2poNHYyNE9wc3BtUWphNTVwbmRj?oc=5"
-  },
-  {
-    "source": "Ouest-France",
-    "date": "26 nov. 2026",
-    "topic": "Stages et premier emploi",
-    "title": "« Aucun diplôme ne sera délivré sans examen » : avec les blocus à l’université de Nantes, que va-t-il se passer pour les étudiants ?",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSS1PVm5UUFNDSTAwdGVXbWItSWc2eXhEeWtNcUFSaEhva2Vvbnp1c19rNUtsSUJ1YnBGZVFnQURXRWdLTGl4Qk5rYmpmeFVIbEZYY19nTFFpeHRadHo0MnhiVDRNVEotcjZHTktmYjNvX3lSdVhhdTNXaGZLWGNZWmExWkh4T09NbDhHN0dpTllleG5aUFlnQXIxNVBIVkNzaWxLZU1GRHpKcjE4S3ROVlM3NElFRkg4UUluTFhsU2ZlQUJ1ODF5VTNIWkFoUXBvbFpzRV9ESEVheENtemVKTkpFMnZXY09hY2dkSEFZUXdmdENpTDVqTEJMOWRta1IwZEFnUHJLV3FFZnJEWlhtN2dHc2FabnNHUEZTcTNKaHFOVjg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmJFVFZVWnlHVFp4TWJFTldQN1N4dkQzdjNUV1NENENGSFdoNGtNWFFtSC16eW43Y2phSzY1aDlCdFRFM2xfcDZ4azVRallXZ1ByWk1JZlJ3bnZMVTdmNlFHMjFpY1lZYzFCRE40YU5SUm5YSVBqNW9VLUplS1d3T0ZGNGZzdkZocHBDc3p3aGVRajN4N3htUUVFNmhKb1FnOU1rT0tOelZCYmo3QjNfUy1SRGE2Wk8zNEp2Wm9UQ0xWdXpfU29KS3BEek1KZjhqbGtBRzdCbVU?oc=5"
   }
 ];
