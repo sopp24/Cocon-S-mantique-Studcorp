@@ -1,5 +1,13 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-02T08:20:34.931Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-03T12:59:29.097Z";
 window.STUDCORP_WEEKLY_NEWS = [
+  {
+    "source": "franceinfo",
+    "date": "3 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "VIDÉO. \"Si on te pète les doigts, ce n'est pas grave\" : des étudiants violentés par la sécurité privée du campus universitaire de Grenoble - France 3 Régions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYVQwZ0JPSUZ2bGgzU0RBanc2anJZNFRsU3JmNUxBeTE4bWRFcUpOelpwanVXZkhILTJsUWpWUThXT0VZdGtEblRRckl2VmhwOEZFUUF2THdaVjM4cy1lWU1WWFg2bE5NallWQXczVE03dDM4a3VReFhsSUYtTXRabnhncU9xNEVOQ3dmQ1BUaDAyaFdhejZPVnhxb21kRklpbGdHMWtnZlBjYngyOXJwZGQyd0NEVWdDWDZXTnhhNkU5ZDZtaTNfdDdyMnVMXzRIZzl5d1poRTREcWRtZnBuVlFQeE82bHg5Z1ZaZFRZQ095ZEtBZWlIamg5b09PYWoxaWV0eGVYS1NIeDBJbEN1akVCaVNMMC1NazA3OWdSd2NaNHdOUzI2cXlSalpNWVd0VWxpa3gyV2RkbEpnaW9fSg?oc=5"
+  },
   {
     "source": "Les Échos",
     "date": "30 nov. 2026",
@@ -9,12 +17,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0s0VktrcTdQVEM0a0J0alo0Vzk4QWZQVmZTNng0dUJQMTFjY2tKMk11VlRJUzgyOENncDBPXzNaMFRvUDFBLTM4TllsTkJxOGxIeldPem5CTlZGdDNFY3FNcW5aaEVfMFZvM1c3TUpTSEI1dlhVNGFtdW5xcDdyLUphLUVjalFfdzJFckFxREphMVJYakNNVElGdzZDWEtFZG9jM21taXU4bVhYX3BCeFZsWUJ1c0hOUkNfVERWLXp0VDluZHU3aE1NaDVHWkp4MHhyVXJGWE1MTjRJR2c?oc=5"
   },
   {
-    "source": "Le Figaro Étudiant",
-    "date": "1 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Après l’intervention des forces de l’ordre dans plusieurs universités, la mobilisation étudiante en net recul",
+    "source": "Ouest-France",
+    "date": "2 déc. 2026",
+    "topic": "Santé et études",
+    "title": "« L’accès aux soins peut être compliqué » : de nouveaux locaux pour la santé étudiante sur le campus de Cherbourg-en-Cotentin",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTTQ5R0xJa2tXOVY4ekxmYXZYRWdMMER4R1BiUVh6QlExcWE1amU0T0RqaDRwZXZyM2w2TVRvSmxjOUo1RU9zVnYtNGpCLVlSRGZibzJDODlqLUVHaHRUVmprS0VQQ3lYcm84dDU4bTRVN1ZyYkxfTklsQ3gwcGg5alpwbEM1YVQ0ZC0tVmJGaE5FMGpEcGcyRnoyZnN2RGwzOFZBY3lJbzlGSE5jSkpjSWlPOERrVkJQWU1XVUlKZWJWY3pyNFE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPX2NjRHdwa2NuZVZGRHBwbG1oNXR1YmE2a3ZUX3kydE1lT1VWQjNWVElNUm5hSi1QLW5zYXFaSkNZOG4temt5TDlkdGV3WHg3anFyMDZGTnNOekZkSmJXSDdZQmI3dU81Ym5NTVF2OGFvRk9XeFByN3dzeDh2ZnpRdmtYb2h2N0xmbnJOUGR6ejFoSElQR19pcUNReHJvNUhISWFpNEw0TDlDYi00cG1jVmNxbWYzQVFPalBpUk5QZF8xQXo4LUVORG9qaGZNcFBZTmpSVU5IZml5WnhDX1YzWnlrUldCTk5SLUM5Rk9aQjJwUzZzc3A4S3E4ZVVJeE51VmhZZXYzWVgtVmEwX3FMOVJWWHpkNHA3QjNsRWEwclZMSEpuM1BiTzZOYm9fMXZCMUFSeUZGc05Sb0dCY2ZUeXNlbw?oc=5"
   },
   {
     "source": "L'Étudiant",
@@ -25,28 +33,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONjM5bGk2YUVabmloNE9EUjNjQy1uTnRDdXZaUEh4OHFnYXh6WEx1blhBYkdwQll4bEJCdmpBVTRSQkxiNzNXendramJ3NUVaQzRQOHV5M24xbGJLQXBsQzB2MTlhSTBZQlZIV0R3eFh0SEF3ZXRrbDQ5ME1QR3hoMG9WQkprVGlOdjlLU1lFRnFyckJiUHBRYTJOdFZaZVVPY2pkY0J1OHBhZXQxVWdnVXNBakJoMkE2eVpmSmRtZ3hUcldJOGNXTXFlNUZqWl9Rekk4UzdLcF9QODdQU1U3d056aGw5TDBrVDh0UWVoNlkxbHIxZTVlXzFzQQ?oc=5"
   },
   {
-    "source": "Ouest-France",
-    "date": "2 déc. 2026",
-    "topic": "Examens et droits étudiants",
-    "title": "Élections à la présidence de Nantes université: la sociologue Mary David entend convaincre face à la sortante Carine Bernault, prof de droit",
+    "source": "Le Figaro Étudiant",
+    "date": "3 déc. 2026",
+    "topic": "Stages et premier emploi",
+    "title": "Stage Découverte - Campus Ynov Sophia",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWkk1MXhvVldWNFdPQkdYTzAwUkhCNHhYVHprRTJjWHJfZHBSTEhqT0w0T1VxYTZOWHRYQWY1dW5aVXg3bzVRR0p4TjgxODF6LXdZMGlSV0pyUWNIZG1iOE4yajRGOGRKU0NhN2RtRS1DTF9GOUlOUlhwRGlGR0J3emZwQzhUbHpVbHNzWVJOVmYxU3pSXzFITnRvRDlBdWRYUE4wSmxxREFwQUZaSkphcjhPSHotYmxPbF9tTmNLempuUW5WTmFiQzVvd2Uwa0FRdmR3XzhDSkhQY09JNUJjSXJkeThCOXZwdTFVeGlIQm90UzZOSk1mbTB1SEtscTNyUnI1WUFqQjMwN3N3cDJlR1NRTmFiUkw4WHlYM3RvSUFLMlM2WTBIV005YmE0MzNHRFVDSzBrVlRfYmJCTWduWFM4eWdxZ2pUYjdlY09zSWdDcTFx?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "26 nov. 2026",
-    "topic": "Logement étudiant",
-    "title": "Des \"désordres structurels\" identifiés sur une résidence du Crous Dijon : \"on n'a eu aucune information\", s'inquiètent les étudiants - France 3 Régions",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQU0p3Q3B6WndxNWNjZ2d2cUU4LTNTQklrUksxclJkYllTR2toOEwycjN2cUxyZDU4bHpMRWVXNG1pN1h2ZWpHWWNESDUxNnYtTW9td2JaSTNHRFhZVmc2NV91WkdRVHlyM0h4UHpQV0gtbVNRYm0tTmp5UlNaWEJKVldMQjlIcEd6VFlTYlNid0gzNHpuSzFIZkVtVzI4V29VRlRkSTRPNnN3TTdpMk9GZ3JONEhhNHBiV3pyTEZhMGs0NUNLVUJFNnRmeUhYcERRWU5VMmNiSlV6UWFIOF9OWXhIQ2JuYkhWSl9kLVJXOU5kTktESWdNVExqeHZXWHE0VWJ3blV4bFg1WGRGWldHbUd0RzZtZ1NSaUdmWktyaFhLSlZiTnZfeHZhMEEtUGtQSnZoZUN2QTVOX1da?oc=5"
-  },
-  {
-    "source": "Le Parisien Étudiant",
-    "date": "30 nov. 2026",
-    "topic": "Mobilité internationale",
-    "title": "Concert lyrique - Foyer International des Etudiantes - Paris , 75005 - Sortir à Paris - Le Parisien Etudiant",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZQk00Q0ZQdzhJT2IzdG9sMlgtOG5KQUJrcjM0RVhzUmJrVngtN0JvZUV6UF85aDRRbXdqYVRCcWZjY05HWGljNE1HVS0xOW9XVlF2bVNVUXRIZ0phVnJrYk85VkNfZmFHWkVGLVFzTXpJTG8tY3ZF?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWVIUXhwWnhMcGQwZzNjaThYUkVNLWltZ1lpSUxURWY4YW54cVR1aDhFMjhIN1B2UlZHUGdXUFhmaThHelZ0S19OeklaOTJUNXNzOTJ0WWhsYkQ5S0x1QUxBT09KdV9ldThwSzN2ZDBoNTlrejFnZ2g4Q3NpZko4a0lqWTBuYXNya2VEc3c3NVZKUQ?oc=5"
   },
   {
     "source": "Mediapart",
@@ -57,27 +49,35 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1hfeTJRNkl2d0dEcHNaNkpYUHpNQlVUbWFnNExtaVktMEVUZjgxdlNaREpGdm9jTENnc3FCWXB6V2J1aTRxS0hTTWFqSDZLU0ZqeHZvQWp0ZUJ5OGdQd2JiN1l4TWtaLUJNcGVJTGZBT0NQeGl1VDhib3VlZWNfQV81UlEtM09INWFGZkF6WUxEMVIwYTRaY1V3?oc=5"
   },
   {
-    "source": "Sud Ouest",
-    "date": "25 nov. 2026",
-    "topic": "Santé et études",
-    "title": "Charente-Maritime : à La Rochelle, théâtre et conférence gratuite pour briser le tabou de la santé mentale des étudiants",
+    "source": "France 24",
+    "date": "3 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Universités britanniques : étudiants étrangers en baisse, revenus en chute",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdEJuTVRZd0hOSU5QbjUxQS0yd2JDTmZpVzFhRG9MOTFQTllZdUF3bk1yczFNeW5EREdiVHpRVjNRQnF1NnJaRmpJT1Y2NGtsTlI2T194THRLbEwyRzZwYWVDMXJVWFI4c2FUVmJJNGxBdzVVZlVPRFJ4Z0h2OHZQU1dvYnY4Z1ZIaEtTSHZJdEprYmI3YTJ2OWpTMmFIbjRtM2xPNEo4VXJZd2dTaHJHSjdlSjQxN2xBU1VwMzRmM1JyYnRERXo3cjB3eEdZNEVNSHo2eFhFV2NoRWlyaHdWWUlvb2dxQUEzaG1NaXZ3cGRUX0FGUVlGb2F0czk3NTEyTFZFY01kUlFLUWNadVJYVEZR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc2hUX2ItTFBZSkxQeGl5dUN0bWd0TXE2MGZOamptV3FsN3lrUHZCZDEzRnhwVHNLTk1fVDJ0cXdSWjBOanlLOUxXT1BIZ2l3QkJTV1MxYkFNQzREWVhPakk4Y2tXbEloTFJMS24yY0ZETkFNNFNqTVNNd0hFX19JZDdlQnUwWk1DaFhSRWViSHhpU2xPMVM4d1JmeGV0S0ljR3hKR3JhTE1oNFFTNFJIVUNlaWJKU3NmbG1KZGMwSy1ILUNVa3BQRTRSbkgzWnRnVE1jdnVR?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "1 déc. 2026",
+    "source": "Sud Ouest",
+    "date": "3 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Blocage de l'université de Nantes : maintien de la mobilisation avec ou sans blocus, reprise des cours, les étudiants divisés - France 3 Régions",
+    "title": "Mouvement lycéen étudiant : le gouvernement demande l’appel aux forces de l’ordre « systématiquement » pour débloquer les universités",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPTlBLTWxXbENlZGdCMXVEWjdyVU9mb3pTeUw2dEtFZmNfWWVsZi1UQVBER2UtenVyckV3c2dWc1YxOG1tMURRY1pzbExabUN3eHNNYmpCeTRmaHd1NUdGLWpKcGplaE5OUlFBVVNwUHBrbzhlN29Tc0dVaE5oeXp4WndhX3hQV3FOODNlUEF5NUhRYl9DZEVxVk5BNGQ0YXZ4ZHhzbEozZUV4cjF5UFl0OV9XVE9jbzV3cWV1bm85TGtLeDdjZWZpU3liWVI3X01MaUdXQkZqa09yNXVjNlFUZDI2NWhBTk5wNWxnSVhoWEIxZVNfcUNoeWlDX1ByaHdtUnJxOE1YV0x4cVZxMUFtVktaN2t1dktpa2NqNWtjd3JTODhFdWJJX2R0WEZLeGQzTU1saUlrT1N6aUpGQU9EMGFtaTlNLW0zWnZzdE9aWTV2MWpRVUkzMmJ0TU81VERlQ0lNeg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdXpHWG1iVFB0S01pSnIyblhPa29EY1h4LS1GdERTVzlZeng2LTB1M0NSTmI5MkNkWmY0VXU2cERwZHQ5OWdKSkRfeVVqS0kzRDhFNU5ONkJTMUpiNk1CU1BHQTlrZ0JVank3X3pWZENBQ19teHo3aFRlNGIyc2JZc0tSWUFTT29qYlVqMEV3SW55TDlLN2VUam96Q2xsUm50Q0JLbDVLYjBLMUVhb1BQdjRiRDVTaVBnalQtekh5c3huLW5sNmNfZEw3SWZuTUxCdF9NUzRLRXNMMVhyV0lxSnFET0RjaEJKaWg4TDhlM2NkWnBSQTY2VlpZUExnZ0I3UVE?oc=5"
+  },
+  {
+    "source": "Sud Ouest",
+    "date": "2 déc. 2026",
+    "topic": "Santé et études",
+    "title": "La Rochelle : la santé mentale des étudiants mise à mal, une conférence pour agir mercredi 9 décembre",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPckJXYUZaYVRNek04OXNMVnc2dWJQbG5aUmxja1JlcFlOOHh4T3lEUHJkaTdaS2NwVmtMaEh0YW80aXlVT3pTTXZCdXJ2VTVoUHkwLUF6UFRnX29UdnhBdE9va3BoSEphM2N1OXhxSXJHZ3dZMFZTMl9IYVpqU3gwYXN1alhXNFEybjY0U2NBN05YZXh4b3Bna3NyNUg2UjdhYlBoVmlyQVdzdWU5TC0tM3pYcHJRSmw0Y0tLRWx4a21qZzg4aHZ4OUN1ZmM5TW01dUdDT2FGbFo4WkoxQVpyT0pQWDhtcnYtXzZSN3pxUE1ZREpmVV9wMQ?oc=5"
   },
   {
     "source": "Ouest-France",
-    "date": "1 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "« Un moment de rencontre et de sensibilisation » : ces deux associations saumuroises cuisinent pour les étudiants de l’université",
+    "date": "2 déc. 2026",
+    "topic": "Mobilité internationale",
+    "title": "Tokyo : un étudiant étranger pousse une inconnue sous un train pour être « condamné à mort » - K-Sélection",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTkxrV0lMZUNUVGJJZjJoenBqc2RUR0lpYjJ1N19XdFNSckNCc1g5ZFlCUmF1TjV2Mk1vbkg4YURwXzV4NzRWSzlVVHF2eFdmUXpmV0hQNHRvOGpka2Q5Sk9Ua041Y1ZaSjltWDlyWElZSDJWYWNxQUs5WFBVQzdhTTd0VUktVDlsTXlEVFE5S2xaRkExakI3ckowZXhpZ0pFNUFOMHQ1Y0d3VEpGXzd3Ny1qWDI4MVByQU00eDBuTWdvZlpBX1VUQnQ4ejl6dHNGcWtvckRPczY0Xzg4cDZaWlB0NklETy1BTy1rMUttZVpKZ1hRcUZqd2xFbWh5aXdCcFU3cDFKUmI4bEZEc3B6ODhPbXhVSXdwRWtyd0dDSE9Sbk56ckJv?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkFOWHppRkd4RjZVQ3RiZjBjcENfZlBGYWhfZ3JjMU5BQjhKMzNDZ3JuU1BsOEtCLU1BTXVFRUg3ZVppQlhUcTdDZnBUTklBRVVKdXhUV3VtblEwWmJndXM5ZDl2ZThIR282cWg5T3FvUmRqdUtUWVN1VllvZEUxUTZGV0ZKMi0yc3JtM0R3aFR5UjZxWXhKVzR0QXpFV003b1hUeDVoblQ5NVZBTmd4cFBTZVZxVFp4aWUxNnl6YkhsUQ?oc=5"
   }
 ];
