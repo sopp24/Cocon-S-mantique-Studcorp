@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-03T12:59:29.097Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-04T11:21:06.649Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "franceinfo",
@@ -9,12 +9,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYVQwZ0JPSUZ2bGgzU0RBanc2anJZNFRsU3JmNUxBeTE4bWRFcUpOelpwanVXZkhILTJsUWpWUThXT0VZdGtEblRRckl2VmhwOEZFUUF2THdaVjM4cy1lWU1WWFg2bE5NallWQXczVE03dDM4a3VReFhsSUYtTXRabnhncU9xNEVOQ3dmQ1BUaDAyaFdhejZPVnhxb21kRklpbGdHMWtnZlBjYngyOXJwZGQyd0NEVWdDWDZXTnhhNkU5ZDZtaTNfdDdyMnVMXzRIZzl5d1poRTREcWRtZnBuVlFQeE82bHg5Z1ZaZFRZQ095ZEtBZWlIamg5b09PYWoxaWV0eGVYS1NIeDBJbEN1akVCaVNMMC1NazA3OWdSd2NaNHdOUzI2cXlSalpNWVd0VWxpa3gyV2RkbEpnaW9fSg?oc=5"
   },
   {
-    "source": "Les Échos",
-    "date": "30 nov. 2026",
+    "source": "Le Nouvel Obs",
+    "date": "4 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Blocages d'universités : leurs présidents réclament « un effort sur les bourses étudiantes »",
+    "title": "Alain Devaquet, le ministre chercheur qui a mis les étudiants dans la rue en 1986 contre sa réforme de l’université",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0s0VktrcTdQVEM0a0J0alo0Vzk4QWZQVmZTNng0dUJQMTFjY2tKMk11VlRJUzgyOENncDBPXzNaMFRvUDFBLTM4TllsTkJxOGxIeldPem5CTlZGdDNFY3FNcW5aaEVfMFZvM1c3TUpTSEI1dlhVNGFtdW5xcDdyLUphLUVjalFfdzJFckFxREphMVJYakNNVElGdzZDWEtFZG9jM21taXU4bVhYX3BCeFZsWUJ1c0hOUkNfVERWLXp0VDluZHU3aE1NaDVHWkp4MHhyVXJGWE1MTjRJR2c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa29pZ0dIQVVYc3FLNE03alNNVjVhU3FZTC1BdG4zb2ZXU2RVWjhMRlQ2V3VYOTVoQkxfSlpfZ3hCcHh6UWl0c3d0VmN6M3k3eER6N3FOcGlYbFBYM3dVQ2tFRkpTRHBJYkxvUXJ6YlJFX2d6TUtsczNhNDF5RGpUUlhrZVBTVmM4V3ZVeDRCNmo5bHcyOEJuUEVBTzE5SUZCR2dtYm5XeXppenJQY3UwVWJOV0VFTFZhVDU3RlpRdmZfRV9kTXlDb3pQaDdtc3p6MWtobGZNemNWcmxZUGlBVUViazMtVl9DakJaNFBDX0VWSnhEVWx2TVdsRlNBZ1l2dFE?oc=5"
   },
   {
     "source": "Ouest-France",
@@ -33,6 +33,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONjM5bGk2YUVabmloNE9EUjNjQy1uTnRDdXZaUEh4OHFnYXh6WEx1blhBYkdwQll4bEJCdmpBVTRSQkxiNzNXendramJ3NUVaQzRQOHV5M24xbGJLQXBsQzB2MTlhSTBZQlZIV0R3eFh0SEF3ZXRrbDQ5ME1QR3hoMG9WQkprVGlOdjlLU1lFRnFyckJiUHBRYTJOdFZaZVVPY2pkY0J1OHBhZXQxVWdnVXNBakJoMkE2eVpmSmRtZ3hUcldJOGNXTXFlNUZqWl9Rekk4UzdLcF9QODdQU1U3d056aGw5TDBrVDh0UWVoNlkxbHIxZTVlXzFzQQ?oc=5"
   },
   {
+    "source": "Le Monde",
+    "date": "4 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOM1FZUko0b0o5SVZkMGhpUzJJcWFXc2h1TGpUT0dRMm9fNE5VVVZFMWFNSFBDcnRnSEdYdHVHS1FMdzZwcVFqeUN1eXdNdUNpQnRfcURjdklTQWlNWnR1X2o0bk1mOURPQXRsMGRPRnlRa3pWb1QxZktQWWlOSmJKaDNVejFRdnExWElpOXJBcUlPeS1BYU85XzNmOFpSSjM0RmlBQzFjV0RXYm1VSnF6SE5xem5xUUJhUmFrUUFHVllBYWhlR3J6MUVWc1JRYXAzWGVUNTZ2dkRyNDJyOWNaWlFUeTFSa1hqd3JTeHM5VmVGVVlmbmVUUjFTLW05c2pBX2h2M08wZjhiWkk3OHBWcktiWjM?oc=5"
+  },
+  {
     "source": "Le Figaro Étudiant",
     "date": "3 déc. 2026",
     "topic": "Stages et premier emploi",
@@ -49,6 +57,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1hfeTJRNkl2d0dEcHNaNkpYUHpNQlVUbWFnNExtaVktMEVUZjgxdlNaREpGdm9jTENnc3FCWXB6V2J1aTRxS0hTTWFqSDZLU0ZqeHZvQWp0ZUJ5OGdQd2JiN1l4TWtaLUJNcGVJTGZBT0NQeGl1VDhib3VlZWNfQV81UlEtM09INWFGZkF6WUxEMVIwYTRaY1V3?oc=5"
   },
   {
+    "source": "Le Monde",
+    "date": "3 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Mobilisation dans les universités : les étudiants mènent la bataille du « 10/20 améliorable »",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWWU0ZEk1anRWUHBLOHVtT1dwWGtEMTU3bGdsUThZOVhWVzBiQTJScWktRkR2blVVRGxZMGZKSFI0SkJlRF9jRlVETDZ4UWtwY25MbVh6b1BOd0haSUxTUEhLNXprazE1MkQ3RHh4M2ZVbUtRYVRFTVB1b2RCOEJVSDdDSGZaY2QyaXJVcHJzalkzaTVaZjFXWnRxajQzMXlpdFNubTQzS3RwMlo0bUdmcjV5QlpPUElTZzJRZ1dySFpfWDdseWhxMnhqYXZaVkRtaEkwY2ZhN2NfWnVNZm9GaHpUZmFtMk5oSXB0TDVR?oc=5"
+  },
+  {
     "source": "France 24",
     "date": "3 déc. 2026",
     "topic": "Enseignement supérieur",
@@ -58,26 +74,10 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "Sud Ouest",
-    "date": "3 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Mouvement lycéen étudiant : le gouvernement demande l’appel aux forces de l’ordre « systématiquement » pour débloquer les universités",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdXpHWG1iVFB0S01pSnIyblhPa29EY1h4LS1GdERTVzlZeng2LTB1M0NSTmI5MkNkWmY0VXU2cERwZHQ5OWdKSkRfeVVqS0kzRDhFNU5ONkJTMUpiNk1CU1BHQTlrZ0JVank3X3pWZENBQ19teHo3aFRlNGIyc2JZc0tSWUFTT29qYlVqMEV3SW55TDlLN2VUam96Q2xsUm50Q0JLbDVLYjBLMUVhb1BQdjRiRDVTaVBnalQtekh5c3huLW5sNmNfZEw3SWZuTUxCdF9NUzRLRXNMMVhyV0lxSnFET0RjaEJKaWg4TDhlM2NkWnBSQTY2VlpZUExnZ0I3UVE?oc=5"
-  },
-  {
-    "source": "Sud Ouest",
     "date": "2 déc. 2026",
     "topic": "Santé et études",
     "title": "La Rochelle : la santé mentale des étudiants mise à mal, une conférence pour agir mercredi 9 décembre",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPckJXYUZaYVRNek04OXNMVnc2dWJQbG5aUmxja1JlcFlOOHh4T3lEUHJkaTdaS2NwVmtMaEh0YW80aXlVT3pTTXZCdXJ2VTVoUHkwLUF6UFRnX29UdnhBdE9va3BoSEphM2N1OXhxSXJHZ3dZMFZTMl9IYVpqU3gwYXN1alhXNFEybjY0U2NBN05YZXh4b3Bna3NyNUg2UjdhYlBoVmlyQVdzdWU5TC0tM3pYcHJRSmw0Y0tLRWx4a21qZzg4aHZ4OUN1ZmM5TW01dUdDT2FGbFo4WkoxQVpyT0pQWDhtcnYtXzZSN3pxUE1ZREpmVV9wMQ?oc=5"
-  },
-  {
-    "source": "Ouest-France",
-    "date": "2 déc. 2026",
-    "topic": "Mobilité internationale",
-    "title": "Tokyo : un étudiant étranger pousse une inconnue sous un train pour être « condamné à mort » - K-Sélection",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkFOWHppRkd4RjZVQ3RiZjBjcENfZlBGYWhfZ3JjMU5BQjhKMzNDZ3JuU1BsOEtCLU1BTXVFRUg3ZVppQlhUcTdDZnBUTklBRVVKdXhUV3VtblEwWmJndXM5ZDl2ZThIR282cWg5T3FvUmRqdUtUWVN1VllvZEUxUTZGV0ZKMi0yc3JtM0R3aFR5UjZxWXhKVzR0QXpFV003b1hUeDVoblQ5NVZBTmd4cFBTZVZxVFp4aWUxNnl6YkhsUQ?oc=5"
   }
 ];
