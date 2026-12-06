@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-06T03:35:42.020Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-06T18:56:58.277Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -10,11 +10,11 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "franceinfo",
-    "date": "5 déc. 2026",
+    "date": "3 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Mouvement étudiant : le président de l’université de Tours comparé à un nazi, la justice saisie - France 3 Régions",
+    "title": "VIDÉO. \"Si on te pète les doigts, ce n'est pas grave\" : des étudiants violentés par la sécurité privée du campus universitaire de Grenoble - France 3 Régions",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWU2Q1JIRGRBSHZnT2FMT19qaW1TMXJ6NF9Rck1KbkozcXVQb2NXdUpwNXdEZjF6b01STUNRRHFjcmtxRkM0TkJ5QTFxUTJEcUVkaU1LRGkzVWlOTHRkc3owSngtcUxEcXhDZFNmYUN6RHFpamM3ci05ZFRkODlfbVNvdXNhM0VldGpVdVg3dmFGQmYtVDFiZ3lYZVhJeU84cDMwT18yV0d6QlliTkNxX0RDdmY2aGpFcXJ6ZnF5ZDRSRHJfYzNHSWhra2lqVzYyY0JIOE5pSzM0ZUFsd2pFUGEwNFVGV0FjSDVXWFFlMkVFMjBFbnRXbjhjeVlOcm5XWjFsX0dR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYVQwZ0JPSUZ2bGgzU0RBanc2anJZNFRsU3JmNUxBeTE4bWRFcUpOelpwanVXZkhILTJsUWpWUThXT0VZdGtEblRRckl2VmhwOEZFUUF2THdaVjM4cy1lWU1WWFg2bE5NallWQXczVE03dDM4a3VReFhsSUYtTXRabnhncU9xNEVOQ3dmQ1BUaDAyaFdhejZPVnhxb21kRklpbGdHMWtnZlBjYngyOXJwZGQyd0NEVWdDWDZXTnhhNkU5ZDZtaTNfdDdyMnVMXzRIZzl5d1poRTREcWRtZnBuVlFQeE82bHg5Z1ZaZFRZQ095ZEtBZWlIamg5b09PYWoxaWV0eGVYS1NIeDBJbEN1akVCaVNMMC1NazA3OWdSd2NaNHdOUzI2cXlSalpNWVd0VWxpa3gyV2RkbEpnaW9fSg?oc=5"
   },
   {
     "source": "Le Nouvel Obs",
@@ -44,25 +44,17 @@ window.STUDCORP_WEEKLY_NEWS = [
     "source": "Le Figaro Étudiant",
     "date": "4 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "MSc Marketing & Business Development (alternance)",
+    "title": "MSc Supply Chain & Achats (alternance)",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzZCNWJLT0M2ZC1NelZiR003N29HRjg0X2wyRDhVUG5TdDJxWHkzMW11XzN6aXJleDFjUlhudlcxLXExMUk5b21ONVRJMXp6ekZ1RVhiWnFCQVpOLVFFVkNZWE1nRW9PQ2JZeGFzVFZKNzA5aXB5T1BIN2dnbW1lM3FJMXBBVjZvODNYZm9GeDQyVGhS?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "2 déc. 2026",
-    "topic": "Mobilité internationale",
-    "title": "Licence management international, IAE Paris-Est, Champs-sur-Marne (77)",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSDNiVWJfWEJNNmZybU4xMzlKeEw1S1Vvel9vMzczamdGcUFJVHBWSGZHbnA4VHB4WkZhMWdvVl9QSnhEZnBwRVl4bTRWQjNSMFd2MUdGTHdYN3cwWmtkTE1UU0puNWhvcE5EQV96WnFRMTZBMXBXVG4xaXVQMVBscnkxNmN3NVlGRmpnODl2alJMcG5CTXZWeE5Zemp6eF9CSUFma2F6QjJ4VFZLQm5lZXJkS0ppRmtMai1wa051Tnd3YUNrYzY2MTZOelVpdnM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVBUN2RLR2s1R3V5WW9aVDJGOWdKdlVZeWlfRGU5c0UxWXNFcnc5S0x1R1ZOVUlnSXBibmkxSm5lRlNkNnotUnhXN0MtRkVZaFlSQzVybFgzZGxFelRfMGdMZ01lcVFyRHRfZi11bXZqVGRBN1FWS3F6UFN5c1RMTlRqVnJQUQ?oc=5"
   },
   {
     "source": "franceinfo",
-    "date": "3 déc. 2026",
+    "date": "5 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "VIDÉO. \"Si on te pète les doigts, ce n'est pas grave\" : des étudiants violentés par la sécurité privée du campus universitaire de Grenoble - France 3 Régions",
+    "title": "Mouvement étudiant : le président de l’université de Tours comparé à un nazi, la justice saisie - France 3 Régions",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYVQwZ0JPSUZ2bGgzU0RBanc2anJZNFRsU3JmNUxBeTE4bWRFcUpOelpwanVXZkhILTJsUWpWUThXT0VZdGtEblRRckl2VmhwOEZFUUF2THdaVjM4cy1lWU1WWFg2bE5NallWQXczVE03dDM4a3VReFhsSUYtTXRabnhncU9xNEVOQ3dmQ1BUaDAyaFdhejZPVnhxb21kRklpbGdHMWtnZlBjYngyOXJwZGQyd0NEVWdDWDZXTnhhNkU5ZDZtaTNfdDdyMnVMXzRIZzl5d1poRTREcWRtZnBuVlFQeE82bHg5Z1ZaZFRZQ095ZEtBZWlIamg5b09PYWoxaWV0eGVYS1NIeDBJbEN1akVCaVNMMC1NazA3OWdSd2NaNHdOUzI2cXlSalpNWVd0VWxpa3gyV2RkbEpnaW9fSg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWU2Q1JIRGRBSHZnT2FMT19qaW1TMXJ6NF9Rck1KbkozcXVQb2NXdUpwNXdEZjF6b01STUNRRHFjcmtxRkM0TkJ5QTFxUTJEcUVkaU1LRGkzVWlOTHRkc3owSngtcUxEcXhDZFNmYUN6RHFpamM3ci05ZFRkODlfbVNvdXNhM0VldGpVdVg3dmFGQmYtVDFiZ3lYZVhJeU84cDMwT18yV0d6QlliTkNxX0RDdmY2aGpFcXJ6ZnF5ZDRSRHJfYzNHSWhra2lqVzYyY0JIOE5pSzM0ZUFsd2pFUGEwNFVGV0FjSDVXWFFlMkVFMjBFbnRXbjhjeVlOcm5XWjFsX0dR?oc=5"
   },
   {
     "source": "Les Échos",
@@ -79,5 +71,13 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Mon Master : comment ces étudiants se préparent pour éviter le stress des candidatures",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONjM5bGk2YUVabmloNE9EUjNjQy1uTnRDdXZaUEh4OHFnYXh6WEx1blhBYkdwQll4bEJCdmpBVTRSQkxiNzNXendramJ3NUVaQzRQOHV5M24xbGJLQXBsQzB2MTlhSTBZQlZIV0R3eFh0SEF3ZXRrbDQ5ME1QR3hoMG9WQkprVGlOdjlLU1lFRnFyckJiUHBRYTJOdFZaZVVPY2pkY0J1OHBhZXQxVWdnVXNBakJoMkE2eVpmSmRtZ3hUcldJOGNXTXFlNUZqWl9Rekk4UzdLcF9QODdQU1U3d056aGw5TDBrVDh0UWVoNlkxbHIxZTVlXzFzQQ?oc=5"
+  },
+  {
+    "source": "Ouest-France",
+    "date": "2 déc. 2026",
+    "topic": "Santé et études",
+    "title": "« L’accès aux soins peut être compliqué » : de nouveaux locaux pour la santé étudiante sur le campus de Cherbourg-en-Cotentin",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPX2NjRHdwa2NuZVZGRHBwbG1oNXR1YmE2a3ZUX3kydE1lT1VWQjNWVElNUm5hSi1QLW5zYXFaSkNZOG4temt5TDlkdGV3WHg3anFyMDZGTnNOekZkSmJXSDdZQmI3dU81Ym5NTVF2OGFvRk9XeFByN3dzeDh2ZnpRdmtYb2h2N0xmbnJOUGR6ejFoSElQR19pcUNReHJvNUhISWFpNEw0TDlDYi00cG1jVmNxbWYzQVFPalBpUk5QZF8xQXo4LUVORG9qaGZNcFBZTmpSVU5IZml5WnhDX1YzWnlrUldCTk5SLUM5Rk9aQjJwUzZzc3A4S3E4ZVVJeE51VmhZZXYzWVgtVmEwX3FMOVJWWHpkNHA3QjNsRWEwclZMSEpuM1BiTzZOYm9fMXZCMUFSeUZGc05Sb0dCY2ZUeXNlbw?oc=5"
   }
 ];
