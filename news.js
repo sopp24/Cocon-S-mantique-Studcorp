@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-06T18:56:58.277Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-07T03:51:51.361Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -43,26 +43,34 @@ window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Figaro Étudiant",
     "date": "4 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "MSc Supply Chain & Achats (alternance)",
+    "topic": "Mobilité internationale",
+    "title": "Master 2 International - Executive MBA",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVBUN2RLR2s1R3V5WW9aVDJGOWdKdlVZeWlfRGU5c0UxWXNFcnc5S0x1R1ZOVUlnSXBibmkxSm5lRlNkNnotUnhXN0MtRkVZaFlSQzVybFgzZGxFelRfMGdMZ01lcVFyRHRfZi11bXZqVGRBN1FWS3F6UFN5c1RMTlRqVnJQUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDltbE5mUTZwYnpLQkJOVFpsNVZmWE0xUEtNN0dhNU93NWtwakNBWDdjcGRqZmRBc3VYMHVibzMyRWpKcEdUYms5Ni1WT3N3ZHhtM0drd2FLckhvLU1oYWp2YVplXzh1YWdVbm13ZXE4aGFRLVQ0MTlYc0w0SkFCT2hxc0VlT0lQ?oc=5"
+  },
+  {
+    "source": "Mediapart",
+    "date": "1 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "Les 10 plaies de l'apprentissage patronal - Le Club de Mediapart",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1hfeTJRNkl2d0dEcHNaNkpYUHpNQlVUbWFnNExtaVktMEVUZjgxdlNaREpGdm9jTENnc3FCWXB6V2J1aTRxS0hTTWFqSDZLU0ZqeHZvQWp0ZUJ5OGdQd2JiN1l4TWtaLUJNcGVJTGZBT0NQeGl1VDhib3VlZWNfQV81UlEtM09INWFGZkF6WUxEMVIwYTRaY1V3?oc=5"
   },
   {
     "source": "franceinfo",
     "date": "5 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Mouvement étudiant : le président de l’université de Tours comparé à un nazi, la justice saisie - France 3 Régions",
+    "topic": "Enseignement supérieur",
+    "title": "\"C'est un contexte à prendre en compte\" : au salon de l'Education à Paris, les blocus des universités interrogent les futurs étudiants",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWU2Q1JIRGRBSHZnT2FMT19qaW1TMXJ6NF9Rck1KbkozcXVQb2NXdUpwNXdEZjF6b01STUNRRHFjcmtxRkM0TkJ5QTFxUTJEcUVkaU1LRGkzVWlOTHRkc3owSngtcUxEcXhDZFNmYUN6RHFpamM3ci05ZFRkODlfbVNvdXNhM0VldGpVdVg3dmFGQmYtVDFiZ3lYZVhJeU84cDMwT18yV0d6QlliTkNxX0RDdmY2aGpFcXJ6ZnF5ZDRSRHJfYzNHSWhra2lqVzYyY0JIOE5pSzM0ZUFsd2pFUGEwNFVGV0FjSDVXWFFlMkVFMjBFbnRXbjhjeVlOcm5XWjFsX0dR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNS0dudmdaUTkxeU9lYVdGT3dwa1dWaWgyeW5TZ21vc003dUlXa0U3TFF0SWs3OENlVU1OS1QzZFJIRnZMejA3YnVMUDhsRUc5NmFCaTJtSjFwVXlBTFgxSktZUnZQMnFYUFZmWFp4UDZkZ18xYkptR05Xc0R1bDJpWlNiWUFZcHp4UG1IaWJsTml0c2NaZjlubnVkSWZvSnhMbmg4QnpNa21NMXNURmFtbmdhUUFoejd1ZC1uRmNqejVMZmNaWThQR1FjZUlfMlRmMHp5SWVRbWxsWGFOeXliTmZzdWdwT2xmVlZuOGJMdWhTZVFZTWJackMwME5CTHV3RU5LUmlSX3FtYVduSmREclg5RVVVZVFubmRJZEdwSzA1czBCbVN0RHlmbEdvZUZxMjg4T3F3?oc=5"
   },
   {
-    "source": "Les Échos",
-    "date": "30 nov. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Blocages d'universités : leurs présidents réclament « un effort sur les bourses étudiantes »",
+    "source": "Ouest-France",
+    "date": "4 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "À Nantes Université, le syndicat Solidaires Étudiant·e·s dénonce des menaces de sanctions contre un étudiant militant",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN0s0VktrcTdQVEM0a0J0alo0Vzk4QWZQVmZTNng0dUJQMTFjY2tKMk11VlRJUzgyOENncDBPXzNaMFRvUDFBLTM4TllsTkJxOGxIeldPem5CTlZGdDNFY3FNcW5aaEVfMFZvM1c3TUpTSEI1dlhVNGFtdW5xcDdyLUphLUVjalFfdzJFckFxREphMVJYakNNVElGdzZDWEtFZG9jM21taXU4bVhYX3BCeFZsWUJ1c0hOUkNfVERWLXp0VDluZHU3aE1NaDVHWkp4MHhyVXJGWE1MTjRJR2c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcEJXOVFWbXVHbkVxR3dzUDdCV0tLTy1iUFVyWXFhSFZhUFVMdkhNLUVtdVZvYV9jYVY1WHV3ZEpVSS1sbW1UblM0cUplM2dWTUVxNGhXdzF2bmtzbDdxVE51a21Na2U2V3VWbEZoa0psNjhaVnhNRVYxSGRpZ2tLQXJjb1phbFAwZzBMVTRCMWlybmVBcjN5ZHB6SFljZ1djTTg3QTJhNHZOZUVZU1ZXRkNkb2k4bVdHTFNzUVBzR3pVMURPX2c1UjhHSnF1UEluNmlnNGpiVDNhX1RFZmh6Z2JiWVB5N0lmQnhwQU9uRTQxQ1g4bF9TN3A2RmlTTnBrMFFLamJWTGJVbkNwaWJ2RXFFVHZ1ODFNYmhqUFpqYzVtbnlhaV9iSTljMkljcWJLckQ0?oc=5"
   },
   {
     "source": "L'Étudiant",
@@ -71,13 +79,5 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Mon Master : comment ces étudiants se préparent pour éviter le stress des candidatures",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONjM5bGk2YUVabmloNE9EUjNjQy1uTnRDdXZaUEh4OHFnYXh6WEx1blhBYkdwQll4bEJCdmpBVTRSQkxiNzNXendramJ3NUVaQzRQOHV5M24xbGJLQXBsQzB2MTlhSTBZQlZIV0R3eFh0SEF3ZXRrbDQ5ME1QR3hoMG9WQkprVGlOdjlLU1lFRnFyckJiUHBRYTJOdFZaZVVPY2pkY0J1OHBhZXQxVWdnVXNBakJoMkE2eVpmSmRtZ3hUcldJOGNXTXFlNUZqWl9Rekk4UzdLcF9QODdQU1U3d056aGw5TDBrVDh0UWVoNlkxbHIxZTVlXzFzQQ?oc=5"
-  },
-  {
-    "source": "Ouest-France",
-    "date": "2 déc. 2026",
-    "topic": "Santé et études",
-    "title": "« L’accès aux soins peut être compliqué » : de nouveaux locaux pour la santé étudiante sur le campus de Cherbourg-en-Cotentin",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPX2NjRHdwa2NuZVZGRHBwbG1oNXR1YmE2a3ZUX3kydE1lT1VWQjNWVElNUm5hSi1QLW5zYXFaSkNZOG4temt5TDlkdGV3WHg3anFyMDZGTnNOekZkSmJXSDdZQmI3dU81Ym5NTVF2OGFvRk9XeFByN3dzeDh2ZnpRdmtYb2h2N0xmbnJOUGR6ejFoSElQR19pcUNReHJvNUhISWFpNEw0TDlDYi00cG1jVmNxbWYzQVFPalBpUk5QZF8xQXo4LUVORG9qaGZNcFBZTmpSVU5IZml5WnhDX1YzWnlrUldCTk5SLUM5Rk9aQjJwUzZzc3A4S3E4ZVVJeE51VmhZZXYzWVgtVmEwX3FMOVJWWHpkNHA3QjNsRWEwclZMSEpuM1BiTzZOYm9fMXZCMUFSeUZGc05Sb0dCY2ZUeXNlbw?oc=5"
   }
 ];
