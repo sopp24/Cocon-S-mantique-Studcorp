@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-08T22:08:12.089Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-09T07:16:45.629Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "franceinfo",
@@ -49,20 +49,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM05WcjlhU3BMRXc2YmJWclplbzdCbUFsRGc1Rk0wMWI3c0dUeUNWekhYVkNNTlB5M1Jid3NCMzFzMTJIcnYyT2xGQzlhaXN0TXBqN1V1OWJ2VHRpNmNOM1lycDk4UXd1bGlYNXR4T1NIUVZLOGVEYjlkc1NuYUpnLVF1TXUyZGlPZGVNdWFMN3RraElERWZ1YVBUWnNLVXZGejVnYXRJWjJvZ1ZLRlhLY3N5aWtabnNDeDZnVHRkVk9SaURZTnc5TE1NQi1zeGlmR2hiSlNHVGdZRXdrNE9QRFdmSnlfMk12ME9UYS15eGRMbUV5S0dCQ1V6YTNLWEJ1WWVubVcwYUhzXzFEMFFOcEZ1TUtXQW9tQXBvcQ?oc=5"
   },
   {
+    "source": "L'Étudiant",
+    "date": "9 déc. 2026",
+    "topic": "Examens et droits étudiants",
+    "title": "HGGSP, SES, maths… Quelles spécialités choisir pour décrocher une place en licence de droit ?",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajRGM3M2d1V6dlJjMkFGc05jWF9sd3ByY3NGbU9JN0hkVm5LZmc0MXdBNnFOYmc5amx2ZUdxRHVyT2xWbkZDMURRYVQ1OUJNRy0zd1E0YUw3VnZVSEpYd1lhZHFWRlFLNlNoNzZoa1JhZVdHU0Q0cWtoZnhDWEVTZzY0Z1FiZUxWeG9zZmp0a3p0Zk1LMUpKb0lNVVJRZnZKR0R2aFE4aXczODM0aHVZSFdKYXQ4b09CdFJDVk51Zw?oc=5"
+  },
+  {
     "source": "Le Figaro Étudiant",
     "date": "4 déc. 2026",
     "topic": "Mobilité internationale",
     "title": "Licence Professionnelle Métiers du commerce international",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXM1anBBaHpuVzA1TGp2UzhmV2NoX2ZPX3FYWjJ6SjBCQkRVUVVMNXU1WHhNRkktd3ZDelcxYTVaMmFrdmpZOElXMENrUlIzejRIb0FydVZWdldOUHRBX1YydE1CUUk3Qzh1dFRWcUtuM1FYb1NTdlpNOHo2OTdobWs1eWhDT0ZvVE0wWUEwMV84UlhKVVlyT3BrY0dreG43ZGJZcQ?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "4 déc. 2026",
-    "topic": "Examens et droits étudiants",
-    "title": "Tout sur le master en droit",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWFobEVJU1J2V3gyM3JrX0JSTjNSUDhua3pxb1kycXhYZ2pQQldQMFAyNnlSOWxMUmZZbjExNlpVTXJ3SzhkMWh2dy0tUHNZb3ZsU1hkLXRCS1dvSnZmTFp2MlkwUXIzRjFrOWZSSVNjYkxvZnZ0QzI5OUJsU0lvY3UtUllram1acWo1cWZWeXl0QQ?oc=5"
   },
   {
     "source": "Le Monde",
