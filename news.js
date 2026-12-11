@@ -1,20 +1,20 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-10T01:10:29.364Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-11T03:58:17.860Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Le Figaro Étudiant",
+    "source": "franceinfo",
     "date": "9 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Le président de France Universités appelle à la fin de la crise étudiante : « Plus rien ne justifie désormais qu’un seul campus soit bloqué »",
+    "title": "Mobilisation des étudiants :\"Plus rien ne justifie désormais qu'un seul campus soit bloqué\", dit le président de France Universités, après les annonces du gouvernement",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSmRKdFpSMkJZTXpHVE9DOTlkUWpFSlVIWW9qS3FEb29sZUtiR253UGJQVHExempUT2ZFb3lkLWpMMlJtWEthTi0tRHo1SVh1SW1oWF85U2dWSDVQbXVfZmFKZUtscGVES2FyS0ZKVW9lTmZSR0FmVU92S25lU3AxQlBjSllCdFBJQnhscUdMcVBzU2YtMmtLWFZad19EQko5RFNaM0JQZmR5T2xDSmVjTHluVXE2Sm1fMHBKNkgxLU9Mb2U2ZThBeWdGZ3AtbkJVNEs3VHhzazlsUjhzbmF1V0NZVlIyS1JETUFXVjhRcHMta1BvM1FVRV82STJQNUp3WkxjUUItUF9jMFdnSEFBWExyS0ZVbU9W?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMk5iUy1tNm96alp2bFg4YkNPTnFqNk5vTDlQVlQ5WC1PVjJFRjZxbTUtb183Z1lSRFkwcG5UQUYxTHdRc1hCQ3g1ZFh0Sjk5UkNTZGNkZWtLVlByN2xmYXg4cktDU1RUWWJKQUJVSFI5blVpbFRkWTN1bkFEVnhjdENYVEVadXRoODE1QWhZa0otWVk3Nzdnd2tkSk4xZUdMQmhhRVBQanpLNWx5VExjNS14ak9MQlpTa2otMUNSdzMtV1RyYm45cGk0NjhIRWozMlAtVUtrWGhDRnd5LTdhNTZVMEtpeDRlVWlhUU5VdjA2WTAxMGVlVjBtT3NqVEdrdE9ESVNWQjJLbWk0NndWOExabUQxQ2o4WjVWU0VZN2pkMC1XZE9xSlAwbjZRMDNhaFBtZVFLbXBTRS12S2kybHA4eWw3eWVUbVdLWXc0amd1Snl5d3Bmbkx3?oc=5"
   },
   {
     "source": "Ouest-France",
     "date": "9 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "« Ma fille est éligible aux bourses étudiantes, mais elle n’a pas reçu un seul euro d’aide durant l’intégralité de son cursus de trois ans »",
+    "topic": "Stages et premier emploi",
+    "title": "Leur diplôme ne leur permettait pas de travailler : l’université verse plus de 5 millions d’euros à d’anciens étudiants",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUTZaZzdtTkdiM0czU2doc3N5UVJjTS0tem5hX1FCTERUa25jN0xWNnJsRXNXUFEzbGJiY0ZCU3RoU1NHdGJKRFBQUVlsTkZzdTEwT3hVdnZkNDhLS0hWZFZkUEtJLUYxeV91eUdmVXV6R3hka0J5cERtdmd6cHZ3Tm5tMzhySjJGS3JuWVJrSEVBTjNweDlnNkFFT2wzNXBGeWdYdklUUlo0VjVSZFhKcFdNSEFlVFdBWExzZ3B4Qk5sdEYtV2lBLVVCZkhWLXhrMG5iczdwSnRKTklzQU90Vlp3RVdIWmdDM0RIWkRpdVlFSmVzaEVxOUJNemxOZk94YWdYcnVFU19peXA5aV9XU09IRDlWTXk0MDM4b1VkeWxPOWM3Xy0yUW11VTZHSUk5UjBiWHR3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORlhkM0pqa0lKQ0lyazZBSmhmam9hYWFhUWRpa05waV9YMVpqUTUwSGxqWkZRV0IyblRuOFBFQWJKMFlYb3QwcldISzZKMnlZR00yYWpralh1MDBuN0pmQ3Rhc2N1Q0tMak1jbC1fbk1Fd0pjdmRGdVc5VnhmenU5YWY5Q0tEcEpLeUx6Z0JXcDdiOE9OU2xGWnBGTExtRFhnSTVucTN5LU1OTi1CSDZ1a3h6VnZuekFoZnZZczdxR0N5M3VhcWs1LTBQQ21LVEFPNWNzRmJzVDhpT1gzUDBfeDFOV2xLMDVsSGx3TzJhMUhheThJcFJ3NnYwLVZURTF6bkxjMEVuZHpNNlh5V3pPVlpIWUV1ZUVlYnM3YkxkRzQ1ZUhWMGF1dkU5QkpuS0YyTXh6VjgyNlMtdlh2R0E?oc=5"
   },
   {
     "source": "Le Parisien Étudiant",
@@ -33,28 +33,36 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbld1YjJTLUR0ZXJRUV8yY1BJTnJadU9KZzFBNjlOV203V3NzWkVrNkt2YzNCN0h2RzkzNm9pMFpCMlFqOTJYTE9yZ1RsTHBsSWxmOTRHRXJuUm1waDNtZHJjWHUxeklmLWxEZm9Sd0xCT0JBbE9VbFJOZTBYbEpTaGRwd1FrSVExZmJzaDdZZWpyWFBwcTdyeTlya0t1QjQ4blRrdkVWakc1cWoxZXo1YlJHd19Db21NckRLY3VSbkZrUHUxai1wbDliSUhrZHkyajViNW9nWUF6b2RkUVA5QXF6OWRCUXVPNnRHTmJxZXJUWDVXb1Fjc1p6NUhxazlXWEJFRGZLcjlFOE14NTlXRkJOZThqS1dtSjU3WGpYYw?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "8 déc. 2026",
-    "topic": "Examens et droits étudiants",
-    "title": "\"Tous les policiers sont des bâtards\" : poursuivi pour outrage, l'étudiant en droit relaxé - France 3 Régions",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmRSVXRHWm5IWnJMaWJsY3Z5a0FWNC1lLVdWSUR4VnQtM3d1bllnNFN6b3BzYTJidGJOM2p3bHV5Vkp3ZHEtLUJBX09rSG5CWHBUdTQ1OWxxQW51MHBXamdjWVNDdnpYOW55cmoxNjlFYmR1MzVfYVA5ZUs4STA1R2RKbWd6SFZrX3ByVlVtbHBPa05DamVqdWItODlVZVFPT2tqTDd4YVZweXljLVVrREMtdHlQLVFjaVd5Mld0MXhqVXpfdF8ySzVOTU1ObUR5VnZNamFlQnd5b196b3k4Z2cwUnFIdC1RZEFlT3VMMA?oc=5"
-  },
-  {
     "source": "Libération",
-    "date": "8 déc. 2026",
-    "topic": "Numérique et intelligence artificielle",
-    "title": "Avec le grand déclassement des universitaires face à l’IA, c’est toute l’autonomie de la science qui vacille",
+    "date": "10 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "«S’il te plaît, trouve la Planète 9» : à l’aide de l’IA, un étudiant en astrophysique a trouvé une possible planète naine",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM05WcjlhU3BMRXc2YmJWclplbzdCbUFsRGc1Rk0wMWI3c0dUeUNWekhYVkNNTlB5M1Jid3NCMzFzMTJIcnYyT2xGQzlhaXN0TXBqN1V1OWJ2VHRpNmNOM1lycDk4UXd1bGlYNXR4T1NIUVZLOGVEYjlkc1NuYUpnLVF1TXUyZGlPZGVNdWFMN3RraElERWZ1YVBUWnNLVXZGejVnYXRJWjJvZ1ZLRlhLY3N5aWtabnNDeDZnVHRkVk9SaURZTnc5TE1NQi1zeGlmR2hiSlNHVGdZRXdrNE9QRFdmSnlfMk12ME9UYS15eGRMbUV5S0dCQ1V6YTNLWEJ1WWVubVcwYUhzXzFEMFFOcEZ1TUtXQW9tQXBvcQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbGE5by1xNmRrZjI5QVUtRC1PbVVrLWxSN2NGM3J1cTJSQ1R6UkJNVzE0QUkycUdSVUphYTQ1RXVqWmxWZEZoMkhBTnRpdkw2S0dKZGV6ZTZsQlJBLVJzd1lLaFZ4MXMwUmw5Nm5jUGJVUjJkdEFzMU0zX0xVRmE0SEJXWmp2R1NGMjJGUC0tcHI1SzhkYlEzMnlVR2RNQWZHdGRlcWdxQzlCRFg5NGVlc3BtVHFKMjk4WjU1MVU3U0thY0w3cUVoeEMtZFFibkxaTDlfdDg4ZDhWcncwZXVydzE4ZzlXNU9YX05uZmVMaFJoUVBObHU3ekt4SUs2cnBzdFBmdUUtSzBhdTZ3NGw5ZDE2OTF4RHNDcGxj?oc=5"
   },
   {
     "source": "Sud Ouest",
-    "date": "7 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Parcoursup, classes surchargées… Le gouvernement dévoile ce lundi ces mesures pour répondre à la colère des lycéens et étudiants",
+    "date": "8 déc. 2026",
+    "topic": "Examens et droits étudiants",
+    "title": "Enseignement supérieur privé : l’examen du projet de loi de régulation repoussé à janvier",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOS2swVFZqdUZKVUVUWHhONFlnT2l0NUdXSHZuejhJYXJoQWR0cWtVb0RETWlFdVhZRklDeTJyNnkxMkFBLTRUaTZQT3FFQTRqa1N1RmtDd1FBZUxyRnRCSUoyMXZ3eUlsX2M1dWJhZzU3d2tFbzRpYmZuSmlzN2lSQUI4YV9tX19VVjZpcHhKZmNTMVJpN0lSNmxPVVhaS3ItSTNEaE9JV1V3Mk1sVDRrYjNZU2N6YXdITGl2bmZFWFN6bDE3RTdVZUxuNjJ2SEVqaU1vc0NySzNEZ0Q3REhuWjVubkdtbS1mVk9BT05Eel9OWF9qSDJQUzRybzFkNjlacGl3UlZ1eFRvdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1hUb01SbDBhZFZzMXhEalA4MHgyX3F4T1lydE1KR0lldmVYX2FXaVZKODVRS0c2alBmVFZzcDBzSm5HUUt0VzZWZ0RiLWloTklxNkxDZ1NEc0FlQng0b2MyYlVOM2VZVnpHNG55WTY3NnVIVjZ4ZUthLWY1TlI5ay16c0k2aGhkT1RLMWpDNEdQUEtsVk1zaHhZRm1nYktXTldmZTVVVFpyakNYbnRSanNFU3I2YlVidURWYkZIdjVhRFp1MlhQMGhLRFVlZw?oc=5"
+  },
+  {
+    "source": "Le Figaro Étudiant",
+    "date": "8 déc. 2026",
+    "topic": "Formations et admissions",
+    "title": "\"Si la France ne me donne pas ma chance, j'irai la chercher ailleurs\" : avec 14/20 en licence et quatre langues à son actif, Alice n'obtient aucun master en France et part étudier à Madrid",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtaldmekJjU08xV1lwdmR5V1JURnhIRjAxMlRxOGlTUThKNDJuaTFPNHJMZVZoZnFRRW02dHljZjVwR29kNGRfSjloQkZnNi16MmNOdTByYVFyQnVtQkpSNjdpUC1wQkVWdXNjWmsxZVJPOHdXVmZJ?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "8 déc. 2026",
+    "topic": "Numérique et intelligence artificielle",
+    "title": "Ingénieur(e) de Recherche en IA & HPC - Reims, Grand Est, FRA - universite_de_reims_champagne_ardenne",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGJVQldKSGVRLXVsUFZIcG1rSk9qeVZ2Z2JySHkxdDcyUU9mNnl3NGtSTzg4MjhTMVEzMl9lVFNfNlFxWHU1TXlPS1U4d1A5V3JlM3ZDSUFTbzJRdUdkSkhxZlR0aGRHY2lmdEtrcDkzaEJhRVktSHFNWnhJamFMaEZYSWVHVVNqMG4tU3ByTjluQ2JzNVNPMWZaVE9iNTdRbWllaXJaN3ZrU19iSjhjbkJGR0YzWi1ibkNWbG9odWctVU8yZFNWLVNhZkIxZ0I1eUJZ?oc=5"
   },
   {
     "source": "Sud Ouest",
@@ -66,18 +74,10 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "Ouest-France",
-    "date": "5 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "« Ce n’est pas suffisant mais ça va dans le bon sens » : moins d’un étudiant sur deux valide sa licence universitaire",
+    "date": "9 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "« Ma fille est éligible aux bourses étudiantes, mais elle n’a pas reçu un seul euro d’aide durant l’intégralité de son cursus de trois ans »",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPU05UaTRsUE9rRXlSM3IyQ1F1emZYZFZoaGt1N3gycDB6VDJPMVRXSHpyWlgzX3daUGt6R3lVTVlVXzUyOUVHTjlwdTVxYmp3R1EtNmdGWG0tSVNLY0lsRXlYbnZxaF9PaXM3WGdEM1RqTDh3UzJqNTVlRmd3NGQwRWV3ZUN4ZEFkX0ZnMi1FNzFEay1YRkp3MG5NQXp3dUlyZEFCVklfRWU5VHAzd1V0TXRXNVJyd0dhUmNYN1lZM3NrYk51bUNsa0h3akJGSk1ESW9nY282OTBNSmJWU3BGdmZDSldBU3BKREQtb3kxYlJpWmEzenJCVmt1bnQ2Y1hQaUs2Q0JyVTRpcnE0d0V2aTBDMFdveVg4bWhxQTJ6a3R2SEU2dTNIajc5ejBZQQ?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "8 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Bourses étudiantes : ce qui pourrait changer pour les étudiants dès 2027",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGtmYi05bEp0MGJFTUk3YXNfUGlYZ3VQcHVvOEo4NGxDdk1QdHlsVUUxbndiRGN1alZlWXJuTGhYdTNnUGxzelo3V3dyMjlUalRkZmZCUFRnU1daRldMLW03YWZMUi1xUThLOXFnb2Zvam9CbUxiQWV1SU1ybjdaU3NEb1Yya1lKSTk3TE5pNEFPQzcxVlNhTkhYRUpvejM5dF9ZRFdMYkFnRHpiOExJYVpvdy0wbVdGT0RlWWFHTVJwb0hRRVR6NEJqNWNaMVNXcXc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUTZaZzdtTkdiM0czU2doc3N5UVJjTS0tem5hX1FCTERUa25jN0xWNnJsRXNXUFEzbGJiY0ZCU3RoU1NHdGJKRFBQUVlsTkZzdTEwT3hVdnZkNDhLS0hWZFZkUEtJLUYxeV91eUdmVXV6R3hka0J5cERtdmd6cHZ3Tm5tMzhySjJGS3JuWVJrSEVBTjNweDlnNkFFT2wzNXBGeWdYdklUUlo0VjVSZFhKcFdNSEFlVFdBWExzZ3B4Qk5sdEYtV2lBLVVCZkhWLXhrMG5iczdwSnRKTklzQU90Vlp3RVdIWmdDM0RIWkRpdVlFSmVzaEVxOUJNemxOZk94YWdYcnVFU19peXA5aV9XU09IRDlWTXk0MDM4b1VkeWxPOWM3Xy0yUW11VTZHSUk5UjBiWHR3?oc=5"
   }
 ];
