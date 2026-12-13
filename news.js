@@ -1,12 +1,12 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-12T03:50:49.355Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-13T02:27:22.703Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Le Figaro Étudiant",
+    "source": "franceinfo",
     "date": "9 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Le président de France Universités appelle à la fin de la crise étudiante : « Plus rien ne justifie désormais qu’un seul campus soit bloqué »",
+    "title": "Mobilisation des étudiants :\"Plus rien ne justifie désormais qu'un seul campus soit bloqué\", dit le président de France Universités, après les annonces du gouvernement",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSmRKdFpSMkJZTXpHVE9DOTlkUWpFSlVIWW9qS3FEb29sZUtiR253UGJQVHExempUT2ZFb3lkLWpMMlJtWEthTi0tRHo1SVh1SW1oWF85U2dWSDVQbXVfZmFKZUtscGVES2FyS0ZKVW9lTmZSR0FmVU92S25lU3AxQlBjSllCdFBJQnhscUdMcVBzU2YtMmtLWFZad19EQko5RFNaM0JQZmR5T2xDSmVjTHluVXE2Sm1fMHBKNkgxLU9Mb2U2ZThBeWdGZ3AtbkJVNEs3VHhzazlsUjhzbmF1V0NZVlIyS1JETUFXVjhRcHMta1BvM1FVRV82STJQNUp3WkxjUUItUF9jMFdnSEFBWExyS0ZVbU9W?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMk5iUy1tNm96alp2bFg4YkNPTnFqNk5vTDlQVlQ5WC1PVjJFRjZxbTUtb183Z1lSRFkwcG5UQUYxTHdRc1hCQ3g1ZFh0Sjk5UkNTZGNkZWtLVlByN2xmYXg4cktDU1RUWWJKQUJVSFI5blVpbFRkWTN1bkFEVnhjdENYVEVadXRoODE1QWhZa0otWVk3Nzdnd2tkSk4xZUdMQmhhRVBQanpLNWx5VExjNS14ak9MQlpTa2otMUNSdzMtV1RyYm45cGk0NjhIRWozMlAtVUtrWGhDRnd5LTdhNTZVMEtpeDRlVWlhUU5VdjA2WTAxMGVlVjBtT3NqVEdrdE9ESVNWQjJLbWk0NndWOExabUQxQ2o4WjVWU0VZN2pkMC1XZE9xSlAwbjZRMDNhaFBtZVFLbXBTRS12S2kybHA4eWw3eWVUbVdLWXc0amd1Snl5d3Bmbkx3?oc=5"
   },
   {
     "source": "Mediapart",
@@ -35,34 +35,34 @@ window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
     "date": "9 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "« Ma fille est éligible aux bourses étudiantes, mais elle n’a pas reçu un seul euro d’aide durant l’intégralité de son cursus de trois ans »",
+    "topic": "Stages et premier emploi",
+    "title": "Leur diplôme ne leur permettait pas de travailler : l’université verse plus de 5 millions d’euros à d’anciens étudiants",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUTZaZzdtTkdiM0czU2doc3N5UVJjTS0tem5hX1FCTERUa25jN0xWNnJsRXNXUFEzbGJiY0ZCU3RoU1NHdGJKRFBQUVlsTkZzdTEwT3hVdnZkNDhLS0hWZFZkUEtJLUYxeV91eUdmVXV6R3hka0J5cERtdmd6cHZ3Tm5tMzhySjJGS3JuWVJrSEVBTjNweDlnNkFFT2wzNXBGeWdYdklUUlo0VjVSZFhKcFdNSEFlVFdBWExzZ3B4Qk5sdEYtV2lBLVVCZkhWLXhrMG5iczdwSnRKTklzQU90Vlp3RVdIWmdDM0RIWkRpdVlFSmVzaEVxOUJNemxOZk94YWdYcnVFU19peXA5aV9XU09IRDlWTXk0MDM4b1VkeWxPOWM3Xy0yUW11VTZHSUk5UjBiWHR3?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "8 déc. 2026",
-    "topic": "Examens et droits étudiants",
-    "title": "\"Tous les policiers sont des bâtards\" : poursuivi pour outrage, l'étudiant en droit relaxé - France 3 Régions",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmRSVXRHWm5IWnJMaWJsY3Z5a0FWNC1lLVdWSUR4VnQtM3d1bllnNFN6b3BzYTJidGJOM2p3bHV5Vkp3ZHEtLUJBX09rSG5CWHBUdTQ1OWxxQW51MHBXamdjWVNDdnpYOW55cmoxNjlFYmR1MzVfYVA5ZUs4STA1R2RKbWd6SFZrX3ByVlVtbHBPa05DamVqdWItODlVZVFPT2tqTDd4YVZweXljLVVrREMtdHlQLVFjaVd5Mld0MXhqVXpfdF8ySzVOTU1ObUR5VnZNamFlQnd5b196b3k4Z2cwUnFIdC1RZEFlT3VMMA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORlhkM0pqa0lKQ0lyazZBSmhmam9hYWFhUWRpa05waV9YMVpqUTUwSGxqWkZRV0IyblRuOFBFQWJKMFlYb3QwcldISzZKMnlZR00yYWpralh1MDBuN0pmQ3Rhc2N1Q0tMak1jbC1fbk1Fd0pjdmRGdVc5VnhmenU5YWY5Q0tEcEpLeUx6Z0JXcDdiOE9OU2xGWnBGTExtRFhnSTVucTN5LU1OTi1CSDZ1a3h6VnZuekFoZnZZczdxR0N5M3VhcWs1LTBQQ21LVEFPNWNzRmJzVDhpT1gzUDBfeDFOV2xLMDVsSGx3TzJhMUhheThJcFJ3NnYwLVZURTF6bkxjMEVuZHpNNlh5V3pPVlpIWUV1ZUVlYnM3YkxkRzQ1ZUhWMGF1dkU5QkpuS0YyTXh6VjgyNlMtdlh2R0E?oc=5"
   },
   {
     "source": "Libération",
-    "date": "8 déc. 2026",
-    "topic": "Numérique et intelligence artificielle",
-    "title": "Avec le grand déclassement des universitaires face à l’IA, c’est toute l’autonomie de la science qui vacille",
+    "date": "10 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "«S’il te plaît, trouve la Planète 9» : à l’aide de l’IA, un étudiant en astrophysique a trouvé une possible planète naine",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM05WcjlhU3BMRXc2YmJWclplbzdCbUFsRGc1Rk0wMWI3c0dUeUNWekhYVkNNTlB5M1Jid3NCMzFzMTJIcnYyT2xGQzlhaXN0TXBqN1V1OWJ2VHRpNmNOM1lycDk4UXd1bGlYNXR4T1NIUVZLOGVEYjlkc1NuYUpnLVF1TXUyZGlPZGVNdWFMN3RraElERWZ1YVBUWnNLVXZGejVnYXRJWjJvZ1ZLRlhLY3N5aWtabnNDeDZnVHRkVk9SaURZTnc5TE1NQi1zeGlmR2hiSlNHVGdZRXdrNE9QRFdmSnlfMk12ME9UYS15eGRMbUV5S0dCQ1V6YTNLWEJ1WWVubVcwYUhzXzFEMFFOcEZ1TUtXQW9tQXBvcQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbGE5by1xNmRrZjI5QVUtRC1PbVVrLWxSN2NGM3J1cTJSQ1R6UkJNVzE0QUkycUdSVUphYTQ1RXVqWmxWZEZoMkhBTnRpdkw2S0dKZGV6ZTZsQlJBLVJzd1lLaFZ4MXMwUmw5Nm5jUGJVUjJkdEFzMU0zX0xVRmE0SEJXWmp2R1NGMjJGUC0tcHI1SzhkYlEzMnlVR2RNQWZHdGRlcWdxQzlCRFg5NGVlc3BtVHFKMjk4WjU1MVU3U0thY0w3cUVoeEMtZFFibkxaTDlfdDg4ZDhWcncwZXVydzE4ZzlXNU9YX05uZmVMaFJoUVBObHU3ekt4SUs2cnBzdFBmdUUtSzBhdTZ3NGw5ZDE2OTF4RHNDcGxj?oc=5"
   },
   {
     "source": "Sud Ouest",
-    "date": "6 déc. 2026",
-    "topic": "Santé et études",
-    "title": "La Rochelle : la santé mentale des étudiants mise à mal, une conférence pour agir mercredi 9 décembre",
+    "date": "8 déc. 2026",
+    "topic": "Examens et droits étudiants",
+    "title": "Enseignement supérieur privé : l’examen du projet de loi de régulation repoussé à janvier",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPckJXYUZaYVRNek04OXNMVnc2dWJQbG5aUmxja1JlcFlOOHh4T3lEUHJkaTdaS2NwVmtMaEh0YW80aXlVT3pTTXZCdXJ2VTVoUHkwLUF6UFRnX29UdnhBdE9va3BoSEphM2N1OXhxSXJHZ3dZMFZTMl9IYVpqU3gwYXN1alhXNFEybjY0U2NBN05YZXh4b3Bna3NyNUg2UjdhYlBoVmlyQVdzdWU5TC0tM3pYcHJRSmw0Y0tLRWx4a21qZzg4aHZ4OUN1ZmM5TW01dUdDT2FGbFo4WkoxQVpyT0pQWDhtcnYtXzZSN3pxUE1ZREpmVV9wMQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1hUb01SbDBhZFZzMXhEalA4MHgyX3F4T1lydE1KR0lldmVYX2FXaVZKODVRS0c2alBmVFZzcDBzSm5HUUt0VzZWZ0RiLWloTklxNkxDZ1NEc0FlQng0b2MyYlVOM2VZVnpHNG55WTY3NnVIVjZ4ZUthLWY1TlI5ay16c0k2aGhkT1RLMWpDNEdQUEtsVk1zaHhZRm1nYktXTldmZTVVVFpyakNYbnRSanNFU3I2YlVidURWYkZIdjVhRFp1MlhQMGhLRFVlZw?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "11 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "\"Lorsque j’évoquais mon CDD, on me raccrochait au nez\" : trouver un logement sans CDI, la galère des jeunes diplômés",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWTBUQjRkYVg4Rl95TVpYSW9mU1RLTTZMSEhrRVNoVlBxR0lvM0lvSVNzX2ZkUVg0U3lMdzNwd2pwYTk1VUljalFzX2lQbHk0NWlEb0FPZnJuNWFVWDJhVjB4TVhEa2dfYWxsNGNKY3I1anp2R2E5UVhkb1BwYXZrZjJlSW5HeGhmUnJhMXhRQVZSZ3MxcTdZdmxwVGdhN1UxSV9CUGxiMWpuMHZvRl9JRGVGci02QVBGU19feHFMZnBBNi1zanBaNmNBa0pOVkE3X3VSVnUxM0hrUDVfZlplTmVMRHo0Zw?oc=5"
   },
   {
     "source": "Sud Ouest",
