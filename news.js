@@ -1,12 +1,12 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-13T02:27:22.703Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-14T02:14:38.826Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "franceinfo",
+    "source": "Le Figaro Étudiant",
     "date": "9 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Mobilisation des étudiants :\"Plus rien ne justifie désormais qu'un seul campus soit bloqué\", dit le président de France Universités, après les annonces du gouvernement",
+    "title": "Le président de France Universités appelle à la fin de la crise étudiante : « Plus rien ne justifie désormais qu’un seul campus soit bloqué »",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMk5iUy1tNm96alp2bFg4YkNPTnFqNk5vTDlQVlQ5WC1PVjJFRjZxbTUtb183Z1lSRFkwcG5UQUYxTHdRc1hCQ3g1ZFh0Sjk5UkNTZGNkZWtLVlByN2xmYXg4cktDU1RUWWJKQUJVSFI5blVpbFRkWTN1bkFEVnhjdENYVEVadXRoODE1QWhZa0otWVk3Nzdnd2tkSk4xZUdMQmhhRVBQanpLNWx5VExjNS14ak9MQlpTa2otMUNSdzMtV1RyYm45cGk0NjhIRWozMlAtVUtrWGhDRnd5LTdhNTZVMEtpeDRlVWlhUU5VdjA2WTAxMGVlVjBtT3NqVEdrdE9ESVNWQjJLbWk0NndWOExabUQxQ2o4WjVWU0VZN2pkMC1XZE9xSlAwbjZRMDNhaFBtZVFLbXBTRS12S2kybHA4eWw3eWVUbVdLWXc0amd1Snl5d3Bmbkx3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSmRKdFpSMkJZTXpHVE9DOTlkUWpFSlVIWW9qS3FEb29sZUtiR253UGJQVHExempUT2ZFb3lkLWpMMlJtWEthTi0tRHo1SVh1SW1oWF85U2dWSDVQbXVfZmFKZUtscGVES2FyS0ZKVW9lTmZSR0FmVU92S25lU3AxQlBjSllCdFBJQnhscUdMcVBzU2YtMmtLWFZad19EQko5RFNaM0JQZmR5T2xDSmVjTHluVXE2Sm1fMHBKNkgxLU9Mb2U2ZThBeWdGZ3AtbkJVNEs3VHhzazlsUjhzbmF1V0NZVlIyS1JETUFXVjhRcHMta1BvM1FVRV82STJQNUp3WkxjUUItUF9jMFdnSEFBWExyS0ZVbU9W?oc=5"
   },
   {
     "source": "Mediapart",
@@ -49,20 +49,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbGE5by1xNmRrZjI5QVUtRC1PbVVrLWxSN2NGM3J1cTJSQ1R6UkJNVzE0QUkycUdSVUphYTQ1RXVqWmxWZEZoMkhBTnRpdkw2S0dKZGV6ZTZsQlJBLVJzd1lLaFZ4MXMwUmw5Nm5jUGJVUjJkdEFzMU0zX0xVRmE0SEJXWmp2R1NGMjJGUC0tcHI1SzhkYlEzMnlVR2RNQWZHdGRlcWdxQzlCRFg5NGVlc3BtVHFKMjk4WjU1MVU3U0thY0w3cUVoeEMtZFFibkxaTDlfdDg4ZDhWcncwZXVydzE4ZzlXNU9YX05uZmVMaFJoUVBObHU3ekt4SUs2cnBzdFBmdUUtSzBhdTZ3NGw5ZDE2OTF4RHNDcGxj?oc=5"
   },
   {
-    "source": "Sud Ouest",
+    "source": "franceinfo",
     "date": "8 déc. 2026",
     "topic": "Examens et droits étudiants",
-    "title": "Enseignement supérieur privé : l’examen du projet de loi de régulation repoussé à janvier",
+    "title": "\"Tous les policiers sont des bâtards\" : poursuivi pour outrage, l'étudiant en droit relaxé - France 3 Régions",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1hUb01SbDBhZFZzMXhEalA4MHgyX3F4T1lydE1KR0lldmVYX2FXaVZKODVRS0c2alBmVFZzcDBzSm5HUUt0VzZWZ0RiLWloTklxNkxDZ1NEc0FlQng0b2MyYlVOM2VZVnpHNG55WTY3NnVIVjZ4ZUthLWY1TlI5ay16c0k2aGhkT1RLMWpDNEdQUEtsVk1zaHhZRm1nYktXTldmZTVVVFpyakNYbnRSanNFU3I2YlVidURWYkZIdjVhRFp1MlhQMGhLRFVlZw?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "11 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "\"Lorsque j’évoquais mon CDD, on me raccrochait au nez\" : trouver un logement sans CDI, la galère des jeunes diplômés",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWTBUQjRkYVg4Rl95TVpYSW9mU1RLTTZMSEhrRVNoVlBxR0lvM0lvSVNzX2ZkUVg0U3lMdzNwd2pwYTk1VUljalFzX2lQbHk0NWlEb0FPZnJuNWFVWDJhVjB4TVhEa2dfYWxsNGNKY3I1anp2R2E5UVhkb1BwYXZrZjJlSW5HeGhmUnJhMXhRQVZSZ3MxcTdZdmxwVGdhN1UxSV9CUGxiMWpuMHZvRl9JRGVGci02QVBGU19feHFMZnBBNi1zanBaNmNBa0pOVkE3X3VSVnUxM0hrUDVfZlplTmVMRHo0Zw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmRSVXRHWm5IWnJMaWJsY3Z5a0FWNC1lLVdWSUR4VnQtM3d1bllnNFN6b3BzYTJidGJOM2p3bHV5Vkp3ZHEtLUJBX09rSG5CWHBUdTQ1OWxxQW51MHBXamdjWVNDdnpYOW55cmoxNjlFYmR1MzVfYVA5ZUs4STA1R2RKbWd6SFZrX3ByVlVtbHBPa05DamVqdWItODlVZVFPT2tqTDd4YVZweXljLVVrREMtdHlQLVFjaVd5Mld0MXhqVXpfdF8ySzVOTU1ObUR5VnZNamFlQnd5b196b3k4Z2cwUnFIdC1RZEFlT3VMMA?oc=5"
   },
   {
     "source": "Sud Ouest",
@@ -74,10 +66,18 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "Ouest-France",
-    "date": "11 déc. 2026",
+    "date": "13 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Premières portes ouvertes pour les futurs étudiants, à l’Université Catholique de l’Ouest, à Arradon, ce samedi",
+    "title": "En Corée du Sud, les étudiants étrangers en colère face à des hausses de frais universitaires jusqu’à trois fois plus fortes - K-Sélection",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZW56dkVxVWJ1M2ZlUElfQU9tdm9rQzUtaHFSU2VoMFZseHgxSnBsYWRBRnRra3lSNDRpQ3RCY19xOEx2VHBON0ZFc0Q1b05QZl9ab3Rkc1laVDFDX0I3YUE2VVVTZURoZ1NrVFRLcXhjMkNrcVc4cXBBdjVtN2RaREdlaU9aUzJYMk9vRGlTcHZraExJY21nc0hVejZibFBjcks5Smg4eG40NFJMMzhGRnUtMlBjY3EtclVaY0F3NkhqM3hOdUxkNXdrVW9mV1FEUjlUN0lfalRfUTlsckdUOU1wX04yaWthWEJlcnlIZmJ2TGdwR2hQVElhU1FfdlVCTk0tbS1aaV9rdWV3Q1hOb0dQeDNHN2ZF?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTRwbWZqblNjUlBLOU1vWDhJejUtTE5DLTNxR1ZpNms3WTVQSW5JaEVZNTloaVc5TUdwc0xsMHB5eWZTY1lZMTY2b09nbEJXVVk3X3Q3cDNoZnc5X3RxTzYtanNxRHVWcWF2VkdISkhqU1BvamRfa1V1OGNUM2JxczFzbzZpWnJNVkJnUmpmc3lLMmNhTjBuRWFrejB5Vkg4MU05ZTR4Q2IxdVp5TFBfdXBXVVVNLUtmdWI0OEV4OGlmbUxTMWEzWTA2S0Y2YnNuUHRvMXc1NUtpWU8xX195NnRDQjlBdzI0NG5tUDFVUGkzQQ?oc=5"
+  },
+  {
+    "source": "Le Parisien Étudiant",
+    "date": "11 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "3 conseils pour trouver son alternance en niveau Master",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWlozaTFkU1ZlQUFhOFRobFVNVk9ENnduanBlQmxzUmhSRU9nb3hYdFFBTElkejBza3R2YzVVV2NGWUZseTY4TFdFOVJWOGFBUnVMdkpEOWJZX0F6RWREZEhkUWhmajhIbGRsc0ZZcVpyaXZkdmlVRllGWVF3ZmNGSVduSEJwejNXMUZmd3NxNE83cXc2TDAtWDVidlFEbE9DZWNlNkMyZVR5bWlaNkNIWEMzRlBUSEpUbXhYSWYwMXdEXzBPX1ZteEFiN29OVXdK?oc=5"
   }
 ];
