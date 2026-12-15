@@ -1,52 +1,52 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-14T02:14:38.826Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-15T08:05:59.040Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Le Figaro Étudiant",
-    "date": "9 déc. 2026",
+    "source": "Sud Ouest",
+    "date": "14 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Le président de France Universités appelle à la fin de la crise étudiante : « Plus rien ne justifie désormais qu’un seul campus soit bloqué »",
+    "title": "Mouvement lycéen et étudiant : nouveaux blocages à l’université de Nanterre, les partiels reportés",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSmRKdFpSMkJZTXpHVE9DOTlkUWpFSlVIWW9qS3FEb29sZUtiR253UGJQVHExempUT2ZFb3lkLWpMMlJtWEthTi0tRHo1SVh1SW1oWF85U2dWSDVQbXVfZmFKZUtscGVES2FyS0ZKVW9lTmZSR0FmVU92S25lU3AxQlBjSllCdFBJQnhscUdMcVBzU2YtMmtLWFZad19EQko5RFNaM0JQZmR5T2xDSmVjTHluVXE2Sm1fMHBKNkgxLU9Mb2U2ZThBeWdGZ3AtbkJVNEs3VHhzazlsUjhzbmF1V0NZVlIyS1JETUFXVjhRcHMta1BvM1FVRV82STJQNUp3WkxjUUItUF9jMFdnSEFBWExyS0ZVbU9W?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTQ2dU5QMG52Zy10RGhlSzc5azdlckNwNm1ZUGk5VWMxVTZPeWhsakFXY0FTcHFYVU9lYVZtVGw4S0hkTVFmX2g5UXBzMzNscFp4Yi02OU45MW9MUC1zcHpsbHgwbzZUU08zTWpHM3dRV0ZiQVhYbm5XNDVhdzNFTHZENFFMR200UXVXS1lUMjljdTEyQW5hMlc0ZGM0VHpQT2lKU1dlLS11NXkxc05uOTQ0cmJ3WEhXWko1c3ZxckNiUXZxTGpLcjlULUM?oc=5"
+  },
+  {
+    "source": "Le Figaro Étudiant",
+    "date": "14 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Blocages d’université : à Nanterre, les étudiants mobilisés obtiennent l’annulation des partiels",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdHFOZGl5QXhub1ZrZkY4dXg4Y2NWVWZTYTI0cmJrZEU5eEFjTE85R2JRSzZhRmE3QVMzRFFoS3Y3LXNfbmJzbEduTkRxTHQtWTZZMHoxSnc1MWxjaWtyaUE3ZFZSREpoUXNsbUdOUDViZ09pREdTU25FVXBHWHk5MFVQQ2M2U095bHlPczE0bEdLNlRzeloxN0k4T0lORTFROWdJX19aVVcybDI1WHJzZG1lTGVyWFFpd09KWjBCdTBmYndkajlGU0d6UXpZcXF1OTRackZ0OXZFaDVXWEV5VQ?oc=5"
+  },
+  {
+    "source": "Ouest-France",
+    "date": "14 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "Résidence étudiante, colocation ou chez l’employeur : comment ces jeunes trouvent un logement à Saint-Nazaire et dans le pays de Retz",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVkpXeEhVYUpFZjk0TXZJaFE0VnBTUi12Q2Zfa1hBYXZhcDVhOFBRVVZRb1JGQWpNR3lyMGRnY3h4UlJfVlM1eDQ4RGtDc1pBYjRvZGtRRll6amhTaENlNDVvMGwxQnRHS3ZnQkg4WU5WektFZ3ZuSmcyTTVuM2lFN201WWh1akk1ZElHbjN2Sm9rSXR4cXRoblI1dEg5U0swemwzX28tQUxYN3N2OFNtMTFlZF93YlNLX2ZuZ2dmT0x1TlV0dW50WHBvX3VKYU5NMUw1d05YYVdwWXZrZmZwVENfS2F6Vncta0l6am5TbnFRREp3RUJHR2R2U2hmVkU1QWlqTVF2S0Rzb2RfaHR0TlFhMUc0ektGU0t1ZFJTcmNOVGVCOGZCUW9zR0JOQlBCeVVra2xB?oc=5"
+  },
+  {
+    "source": "Le Parisien Étudiant",
+    "date": "14 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "« Ma bourse de 216 euros par mois ne suffisait pas » : Yann, étudiant en cinéma à Montpellier, a trouvé une coloc à 200 euros contre cinq heures de bénévolat par semaine",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOaHhZM3lGQ1dOanU1QWUtOTBPM1BLQzdKS3RmMHVMX0NmTmFSY3JlWTI2cFFIYWo0T09SSk1rdkdLS0psZnZFRldDSzY5NV9mTk5JenBkelZRd3I1cEJ6c1I1YmpVTHNzWkFwUWFTVXdheXF0MUxFandfZU5BX3doQ3l2R1p6ZDhwMC1PTEVVbTg1dnBaQkQ1UTRtVXl5NXd1X29XNVUweDhVNUh0YVdya1YtOUNtVFhua3FsM1VOVThGcmNSbVFFNWctSDdFa0k1Z0R3VzJWNUtTSFhUU01fVGxUMnBWaU9xcTNqdXRxUFMzSFcwYlVfLVJxeUNwOXNlemF2RExXYk5kZzBFRlBpbVdFTUtTUzBkRlZSQnBKdFFuM0hMZTFRbjdXMm5ienRTdXpmM3dTMS1Vc3JLWWtrY2FTY1NrVHlOUFI2RUt3?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "15 déc. 2026",
+    "topic": "Numérique et intelligence artificielle",
+    "title": "\"Il vaut mieux écrire des choses qui viennent de soi-même\" : les étudiants en lettres face aux dilemmes de l’IA",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT21xYTkxRk81bXBXelFJN3ZoUUNiZ0xHZUxBMWl2RGhURGJ0cm1ZV25nTVhUcVhtWjNPY3NDdVJxckVTMW5oaDBfS1N1SkRfeUJLakpBWGtwUm9QUi1WX3NmQW5KZmxWQmdFT1FsZHFIQWNENmw5bUJjdGVDUHF1cUtwcUxVdUptOWRqOUV6NU00a1dDWUhXNE5FTkdobVAtWXhrUDlCM3NsZEppQkttZVBqdDFtendRUTVMRUE1VUZYUUlrV1BFVlNNa2s2T3RmUEZiWV9RZlp3cHBQ?oc=5"
   },
   {
     "source": "Mediapart",
     "date": "11 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Pénuries d’énergie en Iran : les étudiants manifestent contre la fermeture des universités",
+    "topic": "Santé et études",
+    "title": "Port du calot à l’hôpital : « On est de plus en plus d’étudiantes en médecine racisées, ils veulent nous neutraliser",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOFFSLVRXWXR4dWpzR0xSOExCUE83S19LeEdOS0pLSmVrSkdUalVVTW93N0FYN1cydXd0bEM0WnAyRWN1QWRaTmp5SDg4eXFTVkhiSFVOV0RDdTJNUzNhU3JjbG15MWxmY3dtRFVQUnQtMVlOUUVJakJnRF8yOUcyVTVhSWRqSl81dkZQeVRCMFM2eHFBMnVIejhRSUx6WDd4YnF5eFdpOEJfWTVpNWNlUWoyZVpEaTBUeHRsX1RVTWNHZ0N3d3RxZ0o2RnFLQjB3LWpZa09PNUk0eWdt?oc=5"
-  },
-  {
-    "source": "Le Parisien Étudiant",
-    "date": "11 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "« Ça m’a permis d’entreprendre au bon moment » : Lucas, étudiant à Toulouse, a lancé son agence de marketing en plein master",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQ09PMTZjYzhncnBfOThuMVk3Q1ZMZ2I5YWJ3cEVNU2RPTzNtSl9FZmlHbV9MVFpkdFB2eXZoZmZpSURJS3RBTVItbHBVN3h5LVgzcXdHZjJvYUxIWC1lZEN6ZXJyaktZRGFPZTNoeGlaZlh5Z2Y0VXpBY2dHZkVHemplR3JESVZNSnQ1QXhyalVnNGtWX3VhVENNOU05YmUxdFNyY1B5VS1qTmxSOEw3anVUTnVBYmlSdmNPeEk2U3dXdzlOVmdpaXVHRXRNQV9ZeUtmQzJneUxqeUJuTW1DX2cweHU5Z1drbGdLelpNdG14RjlQSzFEZnlDTFQ2TVNDSFNXQg?oc=5"
-  },
-  {
-    "source": "Les Échos",
-    "date": "7 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "Cet étudiant en recherche d'alternance crée un outil IA pour envoyer 800 CV, et transforme sa galère en start-up",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbld1YjJTLUR0ZXJRUV8yY1BJTnJadU9KZzFBNjlOV203V3NzWkVrNkt2YzNCN0h2RzkzNm9pMFpCMlFqOTJYTE9yZ1RsTHBsSWxmOTRHRXJuUm1waDNtZHJjWHUxeklmLWxEZm9Sd0xCT0JBbE9VbFJOZTBYbEpTaGRwd1FrSVExZmJzaDdZZWpyWFBwcTdyeTlya0t1QjQ4blRrdkVWakc1cWoxZXo1YlJHd19Db21NckRLY3VSbkZrUHUxai1wbDliSUhrZHkyajViNW9nWUF6b2RkUVA5QXF6OWRCUXVPNnRHTmJxZXJUWDVXb1Fjc1p6NUhxazlXWEJFRGZLcjlFOE14NTlXRkJOZThqS1dtSjU3WGpYYw?oc=5"
-  },
-  {
-    "source": "Ouest-France",
-    "date": "9 déc. 2026",
-    "topic": "Stages et premier emploi",
-    "title": "Leur diplôme ne leur permettait pas de travailler : l’université verse plus de 5 millions d’euros à d’anciens étudiants",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORlhkM0pqa0lKQ0lyazZBSmhmam9hYWFhUWRpa05waV9YMVpqUTUwSGxqWkZRV0IyblRuOFBFQWJKMFlYb3QwcldISzZKMnlZR00yYWpralh1MDBuN0pmQ3Rhc2N1Q0tMak1jbC1fbk1Fd0pjdmRGdVc5VnhmenU5YWY5Q0tEcEpLeUx6Z0JXcDdiOE9OU2xGWnBGTExtRFhnSTVucTN5LU1OTi1CSDZ1a3h6VnZuekFoZnZZczdxR0N5M3VhcWs1LTBQQ21LVEFPNWNzRmJzVDhpT1gzUDBfeDFOV2xLMDVsSGx3TzJhMUhheThJcFJ3NnYwLVZURTF6bkxjMEVuZHpNNlh5V3pPVlpIWUV1ZUVlYnM3YkxkRzQ1ZUhWMGF1dkU5QkpuS0YyTXh6VjgyNlMtdlh2R0E?oc=5"
-  },
-  {
-    "source": "Libération",
-    "date": "10 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "«S’il te plaît, trouve la Planète 9» : à l’aide de l’IA, un étudiant en astrophysique a trouvé une possible planète naine",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbGE5by1xNmRrZjI5QVUtRC1PbVVrLWxSN2NGM3J1cTJSQ1R6UkJNVzE0QUkycUdSVUphYTQ1RXVqWmxWZEZoMkhBTnRpdkw2S0dKZGV6ZTZsQlJBLVJzd1lLaFZ4MXMwUmw5Nm5jUGJVUjJkdEFzMU0zX0xVRmE0SEJXWmp2R1NGMjJGUC0tcHI1SzhkYlEzMnlVR2RNQWZHdGRlcWdxQzlCRFg5NGVlc3BtVHFKMjk4WjU1MVU3U0thY0w3cUVoeEMtZFFibkxaTDlfdDg4ZDhWcncwZXVydzE4ZzlXNU9YX05uZmVMaFJoUVBObHU3ekt4SUs2cnBzdFBmdUUtSzBhdTZ3NGw5ZDE2OTF4RHNDcGxj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQmxITG1ILThjOVdrQWh4MzdjVjVTdWY1aW9MV2lVd1JMLUpYLUtONTdUeEx1a2tOQTgtSWt0SlRIeVVpbEdkMHctSlBMb1VmQi1tTjVMbWltclM1VTJjZnd4X0ZmRVdQdUF0ZmVkZHZnMWlGTzNiVFhka21IUU1LcTh3cVN0dk1pLWhnUlNndHY0Q3oyNXZ1dEZfU01KSnlJeUpjMnJkNGV4VFA2QjYtNW9Ca1NWdUlkeXVrTklONUZWOGM1cjJGV0ZKWXYtMmdIM3dVc0dHVXd5N005U3pSc0EtNTczX2Zi?oc=5"
   },
   {
     "source": "franceinfo",
@@ -73,11 +73,11 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTRwbWZqblNjUlBLOU1vWDhJejUtTE5DLTNxR1ZpNms3WTVQSW5JaEVZNTloaVc5TUdwc0xsMHB5eWZTY1lZMTY2b09nbEJXVVk3X3Q3cDNoZnc5X3RxTzYtanNxRHVWcWF2VkdISkhqU1BvamRfa1V1OGNUM2JxczFzbzZpWnJNVkJnUmpmc3lLMmNhTjBuRWFrejB5Vkg4MU05ZTR4Q2IxdVp5TFBfdXBXVVVNLUtmdWI0OEV4OGlmbUxTMWEzWTA2S0Y2YnNuUHRvMXc1NUtpWU8xX195NnRDQjlBdzI0NG5tUDFVUGkzQQ?oc=5"
   },
   {
-    "source": "Le Parisien Étudiant",
-    "date": "11 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "3 conseils pour trouver son alternance en niveau Master",
+    "source": "Le Figaro Étudiant",
+    "date": "14 déc. 2026",
+    "topic": "Stages et premier emploi",
+    "title": "Double diplôme Licence de Droit + Diplôme Universitaire Criminologie",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWlozaTFkU1ZlQUFhOFRobFVNVk9ENnduanBlQmxzUmhSRU9nb3hYdFFBTElkejBza3R2YzVVV2NGWUZseTY4TFdFOVJWOGFBUnVMdkpEOWJZX0F6RWREZEhkUWhmajhIbGRsc0ZZcVpyaXZkdmlVRllGWVF3ZmNGSVduSEJwejNXMUZmd3NxNE83cXc2TDAtWDVidlFEbE9DZWNlNkMyZVR5bWlaNkNIWEMzRlBUSEpUbXhYSWYwMXdEXzBPX1ZteEFiN29OVXdK?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3A4cWEtejNDNWdpaTVmSlA5ZTllc0ZyZ3lKVTJwT2dkeVkxM01fYTM2Mko4aDdUN1NtWmFfU0pHRjdrR3VlcGFfeDRBWU9UUzVjaXRrS1pzandLTjRSS25YWnhFQUs5eE92bEd2Qm00ajl1UmlrOEJ1dlVnbDlZTXV6MVBhbGE3SV9hclhvbnE2S1FoMXpvLVhPNlBjU3JUSDJLVDUxWnVYRS0zNldCZg?oc=5"
   }
 ];
