@@ -1,20 +1,28 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-17T02:54:49.435Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-17T16:59:09.554Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
-    "date": "16 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Un étudiant « a été attrapé, traîné au sol et embarqué » : les forces de l’ordre interviennent pour lever un blocus à l’université de Nantes",
+    "date": "17 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Blocus levé à l’université de Nantes : « Des personnels et étudiants mis en danger »",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUkVIZzZjVEhGTGlMNFZ4bnZJOTNFSjZLMVJubzNscTdTUUFvV09xdk04ZWNfNEtqQXZCUUZ3NUNoRjZHcXk0cjRlbXNRRThOSEtnbnM1TDYzUGNHTkJfQ3JHa0lJTFM2aHNmbU85SjM2NVVRQjcza3hJck85UDNVeUp5Wk1kMDBxMlp4YU1EMFV6SnNESW5rOFRnS0xuUDdFeFdFT3NxZDhPaTUxUTkyUDZqSEw3V3NJZEdWVTdVN3R5TnBLb2d5UHRUeGp1bDJoOUdFeGx2a25fcmNBNndlTjM0YjB2b3dYZVpucXFkTmtvU1ZBODdMWjBTaFdTeHlqanA2ZHZLeTJWZ1RlZjc4QjZZYWhObnZXMEVmM2tSbXltUl9mblFpQmhLUzRtZFpnUGNWdVV1TDBLX0pKTGRmc3czaEZxNUZyVVE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUy1wNFhtakJJRVhSOTNUZkxNdUtxT3hub25BV3lySmpjNUluV2kzNEZ3SURVRWpoRWlNTDBobjlXWFI4bUg2QldpaldJOXhoME5VZ1B1QXptZlRVaHI3OTlUOWJacC1UYmdhNzJnTlA2c18xc0hlUnhUWDgtY2hZRE5ITEhmdXN3SnIzVUpYNGxabm13WG8yTHBPRWRlUjRib0RYa1dsTjBQNVhnTGxXODE1Uk9OR2tlZlE4N0k0cHp6UnNTZ1JjbzJLQmhvS0hxWmlKM2NTYV9WS19VelJKcGtNRFFVUE1vU1J0UDZfYVZWTmE3RGh1Y0xJcnJ4Z29vMTY4?oc=5"
   },
   {
-    "source": "Le Monde",
-    "date": "15 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Présidentielle 2027 : France Universités appelle à une « stratégie nationale de l’enseignement supérieur »",
+    "source": "franceinfo",
+    "date": "17 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "Des étudiants, salariés du CROUS, payés avec plus d'un mois de retard, \"nous aussi, nous devons payer un loyer\" - France 3 Régions",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNFZGbmNYeV9vNFBPWW5qQVRZOGVrVk5KNTRKX240dG5oNGcxNzlfVnVuRXhuWWxET3ZCSnBhcjZBUGE5OWdSVU84bU1sUm5CTU53NzJhZUdfMURqWWxHb19sbW1CS1RMbzZUalhLdU5ZNWRLeWdtQkhjWFJwTTdWRXBaWWIyR2xadjF1RV9GLVNKb0ludC1hU0pqVF9tMU5sN0NSUGlEcE1rZFJ4QzUyU0FTaVBoU19uSzBiNUR2aE84blE5UFhwQU85eThRNEZUV0ttWTZ3Tnl1REE5Nzh3cjVpRWNKN1pWUmxGOTdtbnlqcDBYMVN2ZFpGSXBaVkk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRlhVQlRrTVZGZENzdGRoZHRNbVdaLW1IeDg2d1F4cGwyb1JkTkFkV1BFX3Jjb1JJSVpqMmtjaV81WHFHbUZreGlCaVdUTE4zVUhyc0E5Nnd5T2RMbEZrNEZiMHp1dlVMLVNGUDlZUzRlRTUzTm0yZ2VzOW1MYWg1dXN5Yko3b2wyYTFQSTROS1IyTVZmanF1SG1ic1pGRDF4UEt1cDJVaGU3b3hVX2JfVVVMRFl5TkJ5bGJFUjJUOHdGeDg4Wnk3OFMwSGpRYmM4SWdHLXAyMjJERWRPYXJxaHZwUlRaR0t1S0taWGtDWTR2TlM2cnFhSFRnbEFkN2hhRWpKdWZsWXZUZVpiLU5yUkV1Rm41SG8?oc=5"
+  },
+  {
+    "source": "Sud Ouest",
+    "date": "14 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Mouvement lycéen et étudiant : nouveaux blocages à l’université de Nanterre, les partiels reportés",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTQ2dU5QMG52Zy10RGhlSzc5azdlckNwNm1ZUGk5VWMxVTZPeWhsakFXY0FTcHFYVU9lYVZtVGw4S0hkTVFmX2g5UXBzMzNscFp4Yi02OU45MW9MUC1zcHpsbHgwbzZUU08zTWpHM3dRV0ZiQVhYbm5XNDVhdzNFTHZENFFMR200UXVXS1lUMjljdTEyQW5hMlc0ZGM0VHpQT2lKU1dlLS11NXkxc05uOTQ0cmJ3WEhXWko1c3ZxckNiUXZxTGpLcjlULUM?oc=5"
   },
   {
     "source": "L'Étudiant",
@@ -49,35 +57,27 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQmxITG1ILThjOVdrQWh4MzdjVjVTdWY1aW9MV2lVd1JMLUpYLUtONTdUeEx1a2tOQTgtSWt0SlRIeVVpbEdkMHctSlBMb1VmQi1tTjVMbWltclM1VTJjZnd4X0ZmRVdQdUF0ZmVkZHZnMWlGTzNiVFhka21IUU1LcTh3cVN0dk1pLWhnUlNndHY0Q3oyNXZ1dEZfU01KSnlJeUpjMnJkNGV4VFA2QjYtNW9Ca1NWdUlkeXVrTklONUZWOGM1cjJGV0ZKWXYtMmdIM3dVc0dHVXd5N005U3pSc0EtNTczX2Zi?oc=5"
   },
   {
-    "source": "Libération",
-    "date": "10 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "«S’il te plaît, trouve la Planète 9» : à l’aide de l’IA, un étudiant en astrophysique a trouvé une possible planète naine",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbGE5by1xNmRrZjI5QVUtRC1PbVVrLWxSN2NGM3J1cTJSQ1R6UkJNVzE0QUkycUdSVUphYTQ1RXVqWmxWZEZoMkhBTnRpdkw2S0dKZGV6ZTZsQlJBLVJzd1lLaFZ4MXMwUmw5Nm5jUGJVUjJkdEFzMU0zX0xVRmE0SEJXWmp2R1NGMjJGUC0tcHI1SzhkYlEzMnlVR2RNQWZHdGRlcWdxQzlCRFg5NGVlc3BtVHFKMjk4WjU1MVU3U0thY0w3cUVoeEMtZFFibkxaTDlfdDg4ZDhWcncwZXVydzE4ZzlXNU9YX05uZmVMaFJoUVBObHU3ekt4SUs2cnBzdFBmdUUtSzBhdTZ3NGw5ZDE2OTF4RHNDcGxj?oc=5"
-  },
-  {
-    "source": "Le Parisien Étudiant",
-    "date": "16 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Blocus des universités : « On va gagner le bras de fer », assure Philippe Baptiste, ministre de l’Enseignement supérieur",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdmZWQzQ2WmZUUDBXZDIxeWQxMEFKTFotc1FuWWg5WmhlaTJFNWQ1TDU5UE1wUDJBOXNud2pJVTdlU3lFOEZHX1g2bTdNVVQ5NVg4amNKQ24wZXRfdjBwX1YycE9yekJ6cHdSV0h1eGZYRV9QM0NBVk9vN2RZLTdBV2FUUFlZTXZxblA2Ulg1YXZXb3pWVDBlSjBFTDM0dVRUT0tZR2FIRFN0SE5hLXRhakdUeEpvZXFtTncxV1k0VHVVT3ZhTU5IR0t1b1hNTzVDOGtlWWJUQ0tvdGU5VkU4LVVScWljc1p6T0tIR182d1JvMURFbFd6NzRKLUZxOXh6OXNtY0xBZnY?oc=5"
-  },
-  {
-    "source": "Sud Ouest",
-    "date": "14 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Mouvement lycéen et étudiant : nouveaux blocages à l’université de Nanterre, les partiels reportés",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTQ2dU5QMG52Zy10RGhlSzc5azdlckNwNm1ZUGk5VWMxVTZPeWhsakFXY0FTcHFYVU9lYVZtVGw4S0hkTVFmX2g5UXBzMzNscFp4Yi02OU45MW9MUC1zcHpsbHgwbzZUU08zTWpHM3dRV0ZiQVhYbm5XNDVhdzNFTHZENFFMR200UXVXS1lUMjljdTEyQW5hMlc0ZGM0VHpQT2lKU1dlLS11NXkxc05uOTQ0cmJ3WEhXWko1c3ZxckNiUXZxTGpLcjlULUM?oc=5"
-  },
-  {
     "source": "Ouest-France",
     "date": "16 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "Les étudiants boursiers peuvent cumuler jusqu'à 633,50 euros avec l'aide au logement en 2026 - MCE TV",
+    "topic": "Vie étudiante et campus",
+    "title": "Un étudiant « a été attrapé, traîné au sol et embarqué » : les forces de l’ordre interviennent pour lever un blocus à l’université de Nantes",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzVVVmhndUhXbDNZN1ROWmFDOXAyNHFPZXVSS1pNNndrbS1tbHcyaEU4UTB4dHRWZm14MUZ0b3dMVkIwZFNFZV9IZk1JRWUxcHFHeUZKSF9mUWd3dVhxMEI0TkpIZFg1blBuRC11R0ctb2EtT0x1a2dybmloTlF1aWxvYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUkVIZzZjVEhGTGlMNFZ4bnZJOTNFSjZLMVJubzNscTdTUUFvV09xdk04ZWNfNEtqQXZCUUZ3NUNoRjZHcXk0cjRlbXNRRThOSEtnbnM1TDYzUGNHTkJfQ3JHa0lJTFM2aHNmbU85SjM2NVVRQjcza3hJck85UDNVeUp5Wk1kMDBxMlp4YU1EMFV6SnNESW5rOFRnS0xuUDdFeFdFT3NxZDhPaTUxUTkyUDZqSEw3V3NJZEdWVTdVN3R5TnBLb2d5UHRUeGp1bDJoOUdFeGx2a25fcmNBNndlTjM0YjB2b3dYZVpucXFkTmtvU1ZBODdMWjBTaFdTeHlqanA2ZHZLeTJWZ1RlZjc4QjZZYWhObnZXMEVmM2tSbXltUl9mblFpQmhLUzRtZFpnUGNWdVV1TDBLX0pKTGRmc3czaEZxNUZyVVE?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "16 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Université Paris-Saclay : pourquoi l'avenir du fleuron de l'enseignement supérieur français est dans le flou",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGVCMmhKeDZ0VkVqX0RJN0J0VUVuVUVsU0t5dmpqZ3pVUUZ5LVBtd1FRR3piSWlsc0xLT0tTU0Q3MTJoVDd4Z0dLZ01vMm13a1V4dW5QRl9aZjFETkRhOXRKZHRZY2VCcU13RUdmRlpId09jcDlfc0l1SklJdW0wZl9sSk0tYzBoM296OFV6Uldud3gzdUllZFhEd3NXZEhLb25aekVzeDlUd1ZDZVBZZm85d01yUGJmZGdCSXFSRUlZeFJONUx5OVh6ZXAySWxkd0E?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "17 déc. 2026",
+    "topic": "Santé et études",
+    "title": "Parcoursup : médecine, dentaire, kiné, moins de places en première année d'université en 2027, l'exemple du Finistère - France 3 Régions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcEJmdG91MGdsQ2pjd0tIMURKQXVESGFRa3BVTDQwWHRvT3BNa1JwY1NhTXhkeEw5eGtROE9JY2l1UVpEdEVMaUFoaDJxN2w1Yk5TRGdvNjNqUmhBeHI4am9WZlB1NENQTzVlSVlOQTNyWjB5VlZNc2hDdENlYVd4cE4zXzZKd3MtX2gxLXNIV2tCMmlLN05TSXhzMzRudnRHb0c4Zk5pb2ltbndTTERQakREaWxfU2tmTjQ3N0lJNWZ1UWxGLW5mR2NfYVRGNnZIci1vUVZMTG5FWWJOZFBBYUtLU0VERi1nQ1Vnb0VYa1RTQ3Y0OWFreV9oRVZVb2FhZ3owd25uOWt1c1JxSWRfUjR1VldDUQ?oc=5"
   }
 ];
