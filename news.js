@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-16T20:05:19.663Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-17T02:54:49.435Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -17,6 +17,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNFZGbmNYeV9vNFBPWW5qQVRZOGVrVk5KNTRKX240dG5oNGcxNzlfVnVuRXhuWWxET3ZCSnBhcjZBUGE5OWdSVU84bU1sUm5CTU53NzJhZUdfMURqWWxHb19sbW1CS1RMbzZUalhLdU5ZNWRLeWdtQkhjWFJwTTdWRXBaWWIyR2xadjF1RV9GLVNKb0ludC1hU0pqVF9tMU5sN0NSUGlEcE1rZFJ4QzUyU0FTaVBoU19uSzBiNUR2aE84blE5UFhwQU85eThRNEZUV0ttWTZ3Tnl1REE5Nzh3cjVpRWNKN1pWUmxGOTdtbnlqcDBYMVN2ZFpGSXBaVkk?oc=5"
   },
   {
+    "source": "L'Étudiant",
+    "date": "15 déc. 2026",
+    "topic": "Formations et admissions",
+    "title": "Annuaire des établissements d'enseignement supérieur : trouvez votre école et consultez les avis pour - Licence de psychologie - Page 3",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHpzZjF3SEhib3A4WVUxY3JZYlYwUDlYUWQ0Q3RJREZwWXZNTU9QWm45TVA2cWpiSzBLTlpvY0pzTUI1LVo2NzBzaUxZMVZVcmhVanhudkpwTkEzeGhLdXZldl9GNDJJZ0VteVRsVFRlOXFoVlREQUFXNkZlWU9MSWVrS1BOaElGU1BtY05oeE05RVVWM2IxV0FjazVhM1J5QkdKa1hPYWpCZk02c2ItbTFnb185SkNhMUhhSA?oc=5"
+  },
+  {
     "source": "Le Figaro Étudiant",
     "date": "14 déc. 2026",
     "topic": "Stages et premier emploi",
@@ -25,28 +33,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUVpjWlVNZWJVblQwelFtbmo1WWVRQTVHMDBkaXR5NV9TUks4R3NPWl9YZTdHc0hkNWlGTi11Y0FxZFRqOFRKLW04YW1NSDVGWTRRUlBiNjZ3cHZyUE1NdGFLVkZFOHN2cVE4ZzhFS3V2WkhKaW4wNHpyWjZ5clZZR0tCWXhmeXU0bXpFZjF4NWxOLWNLSzhPX3pMMzkzZ3ZJWkpwWDhGN3ZkOEhBdFdzWXo5R1h6MVozNDJvOA?oc=5"
   },
   {
-    "source": "L'Étudiant",
-    "date": "15 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "L'annuaire des formations en alternance : explorez, comparez, choisissez votre avenir pour : Licence professionnelle métiers du BTP : bâtiment et construction - Page 2",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSl9JSGdzSjFaYXN6VzVTR2N5M2cxVnJwbjZJZDZfbHhGUWdRRkVzaHFjYUNEeVZ5eUptMWxWMXY3cGc3UVFRY3lfLVl0MnlPbFdpQmhQbEI4b3UzVnNDYmtxbWZHN3NyODJYeER2WTJRWkcyOTlUOTY4emhnd1Itd2t2RFNrNkgzdHZibzZ0QkpwVF9YdDVrZ180b1dqMlRIbWp2ckUxWHpVeV9NNURSbWlsNEZTLW1ocWVnLVl2Qkt5RDItemVxVmR4X29NdUV1UUppM2tSQ3hQMWtRS05kY3VoYkpLWEpiTktmNFdn?oc=5"
-  },
-  {
     "source": "Le Parisien Étudiant",
     "date": "16 déc. 2026",
     "topic": "Mobilité internationale",
     "title": "International Welcome Boatparty 🎉 - Bateau Concorde Atlantique - Paris, 75007 - Sortir à Paris - Le Parisien Etudiant",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjJuQURvYVB0c0MwdjdrY1JNY1UyNFZPTWlUNUVzZTV0WWpfNUsxU29hNEp2SXRjdlo5bFF6QllMcm5iZmZVVUdLcTF0Y0RQR05Va0xLbnBIUVplQ2FvSENReFJJVnljRFVzclQtU3NNNFBVSDRTWXhFT3VKcnBEd25nS3d5YWdZQ181eA?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "15 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Une première formation universitaire de journalisme en Guyane - Outre-mer La 1ère",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NKc3gzWlVybzg3LS1mbHluRnFKbnhsTmF6N2F3X1lZYnNOWXlUd0cyRHYwVTdHNThHaUVheGhuRml3VXlVZ19mOG5GV3cwSi1KcXllRUZlNkluOVpiVUd0SlBiOFB2enV2VDJhclhOYU5NUkt0X2FwMUhJcnZ5VURCTVFjeVgwbUNwZWVnQ2FFQkhpaXZ2MG9LRFMyXzdlbFpCa3gtOHpPMGNtaTNj?oc=5"
   },
   {
     "source": "Mediapart",
@@ -79,5 +71,13 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Mouvement lycéen et étudiant : nouveaux blocages à l’université de Nanterre, les partiels reportés",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTQ2dU5QMG52Zy10RGhlSzc5azdlckNwNm1ZUGk5VWMxVTZPeWhsakFXY0FTcHFYVU9lYVZtVGw4S0hkTVFmX2g5UXBzMzNscFp4Yi02OU45MW9MUC1zcHpsbHgwbzZUU08zTWpHM3dRV0ZiQVhYbm5XNDVhdzNFTHZENFFMR200UXVXS1lUMjljdTEyQW5hMlc0ZGM0VHpQT2lKU1dlLS11NXkxc05uOTQ0cmJ3WEhXWko1c3ZxckNiUXZxTGpLcjlULUM?oc=5"
+  },
+  {
+    "source": "Ouest-France",
+    "date": "16 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "Les étudiants boursiers peuvent cumuler jusqu'à 633,50 euros avec l'aide au logement en 2026 - MCE TV",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzVVVmhndUhXbDNZN1ROWmFDOXAyNHFPZXVSS1pNNndrbS1tbHcyaEU4UTB4dHRWZm14MUZ0b3dMVkIwZFNFZV9IZk1JRWUxcHFHeUZKSF9mUWd3dVhxMEI0TkpIZFg1blBuRC11R0ctb2EtT0x1a2dybmloTlF1aWxvYw?oc=5"
   }
 ];
