@@ -1,20 +1,20 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-18T16:31:24.008Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-19T01:46:19.086Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Libération",
+    "source": "Le Point",
     "date": "18 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "La police évacue un bâtiment de la faculté de Jussieu occupé par des étudiants, le campus fermé jusqu’au 3 janvier",
+    "topic": "Enseignement supérieur",
+    "title": "Retour sur la fronde universitaire : pourquoi il faut abandonner la gratuité de l’enseignement supérieur",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSkFmS1JORldxaGNlRzAzZlhjSkFEZEhiWjFhLW91bGpxRVdpallkV3BOc1I5eko1eUJ2NzJ5WVFUeHNDWnlENkhGa0t2SVViczNfS3dhVUxYTWJlTDM3TXd5bjF5WUJueFpwQ2t3NW1xbTU4TGsyM21ra2ZTNXBtTUZWQ1NVRVk4aWw1LUFmeGRhcGlXaGczeFNPenhaS2tsSmVDSnp4ZjhRUGMwZkoyYkdwaEZucVRwVTlaVG5jOTBxOG1QSF9ENVJkQUF3VW9aNTFvVGY3UVFNUUp6QmFWcktUYm5JbFpSeDVvZExLVzdWdEwwbnFob0p1cHpZSkpULVZoUFZxcHJSVEFydHFnOFFlX2FvSnV4Z3lMc3Bn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS0txYjN0NFBoQUhhdXNCOTRYb2VFaUtuVnl5Z3dtbjVMdVNSVFQtbEdFbC10OUFhY2tfUnA5YXg5dk1GTmxVYVhyQzRrVEdmcy1PTFJxUkNpQmZra2t5WGh1c3c1SHBrOXZSa3B4dXVNWnhWeTNQSlRPVnlCQURQY244dVVPdGtONVFvNWhRUV81Q0t0RXBDZ3ZFWF91Y1liQTJObW1HUDIxc1NMeE01cm1wM1hnMVZjeThuMHNNVzU4WFpsWUc3em95c1FFLTg5dXZXTzVPWHNocEVzOEtXamdnN1dTZw?oc=5"
   },
   {
-    "source": "L'Étudiant",
-    "date": "16 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Université Paris-Saclay : pourquoi l'avenir du fleuron de l'enseignement supérieur français est dans le flou",
+    "source": "Ouest-France",
+    "date": "18 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Mobilisation étudiante : un « bras de fer » engagé sur la question des partiels et des examens perturbés par les blocus dans les universités",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGVCMmhKeDZ0VkVqX0RJN0J0VUVuVUVsU0t5dmpqZ3pVUUZ5LVBtd1FRR3piSWlsc0xLT0tTU0Q3MTJoVDd4Z0dLZ01vMm13a1V4dW5QRl9aZjFETkRhOXRKZHRZY2VCcU13RUdmRlpId09jcDlfc0l1SklJdW0wZl9sSk0tYzBoM296OFV6Uldud3gzdUllZFhEd3NXZEhLb25aekVzeDlUd1ZDZVBZZm85d01yUGJmZGdCSXFSRUlZeFJONUx5OVh6ZXAySWxkd0E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWkJoSXd5YWpIRlAxcDZoNXp2LVR5dkRYY3A5S2tWS1hIUmJKaGpDX002bm1FbXR6T0h4WFdoazN6OUtDYXMzV0h1YVJrODVjdkhfeFBsVzBLSFNaYzRRdURrLXZPU3lDNjdvbkVROUJtLXpENFZxNUtYTEVPZFNzZ2s5aEtjTTlvT0QzNTJXTE5ESFV2eUpjWUpzSHdIU2RhNkdhMWd4S0Yxc0tmcy1ZSGl4NTJac05WWnRVN3ZkMVJWWVAtOTNfb0xlT0g5MThFQWJUTUVFSWlXMS1LbDFKeExhQ1l4TS1Rc2h4NG81RjFCcm5mN0h2NW1pRTVPbUtMYTBnSDBKMmdXYl9OWFFGeC10QndIT0tIN3NTeUV1elJ6b1lNaU9Bbm9LcUdxN1ZEWjNKMHBabEVsQkN5NXZXdUZZZFlrZWtpdzh4OGdKdw?oc=5"
   },
   {
     "source": "franceinfo",
@@ -25,12 +25,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPYVp4ZTZkZU4zUTJ2Zk11dFZDR0E2RFd6OEpXY3BwelhfejZrQ1hIM0FudDdjN21CRFFidi1UX3podmFaOEZfSXRIVDB0ZnMxLXB5a2tSQTZ3bllneU94cnc3VnpmWG42SHJiRk9Xblg2T2hTODNnbkRvbUEzZ3Btam5oQUxiTDFJdEMwOGZtcER5b040RFB2am9feXFJVV9XdjAtajFNOUNaSVdtVGRSalBSSDdiMTNyMkJ6RmJnQWYwMkJnN3NGTENTSS1aSUV0RzdQcFI0aXNMOHFTWFc1TklaNU40cmx2MGdFdWtyeTd0V25HOTV5WG45T21uSEVyZkJ6Zmh6SkMtRWtnNVEyZ0JOc0tmdnJrUlZIS0NXV0hHWExRRktZdzBFbDdvUW44dFZ1ZnpZVENBbUExUlpvZUQ4QlBHd05jS1hxSHpZM2VLQnA0djNz?oc=5"
   },
   {
-    "source": "Ouest-France",
+    "source": "Libération",
     "date": "18 déc. 2026",
     "topic": "Logement étudiant",
-    "title": "« Le logement est déterminant dans la réussite » : l’Université d’Angers s’associe à la Banque des territoires pour transformer ses campus",
+    "title": "A Lille, les étudiants étrangers frappés de plein fouet par la fermeture de la fac : «Je paye mon loyer pour rien",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORU9PeU9aVTRPVHpVeXFwUkMwcXJZVjJRdWktb2NESGpMMGpEUHFuS3JVSmtKVEx6NncxanpvQmlKVVFXRWpFLVkxU1NmVWZhZUNLZ0hGbDZpd1dqUEZ6eUJBcUx1STVvM3lNZ1hKOGstQy1wYUU4anduaVZhMV9LWjh5STVrMlcxcDYyNEhXaGVoSnZnTlRGS2tKR2VpSUQ2RGl5VUhYSWcyUmFvMExtcnpUZk5nd1JXMkVJWk50c3pwd0VtdXRpbFpxZEk4TGJuaTBmOG9XUXdmUXE0cnR3cHNNdGZXZFdNdUxIRl9zaDB6NU9vVDVjRFczeE9WUm5iQVhTRGRfMnRDcHRMMnpwTFcyODNvcW8wOXZYN1VELXNNTmFoOHZRZ0NucDQ1ZWtvRnlDcUxXaGdsaFY3ZU8ybFdjTHN0bVdz?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLU9weVd2ODlLMnF0N3ZXSGI1a2JCSXlNbEU0MnV2NXVLY2VSbTdmalppdFFrSXVPc0tOYU1QeGl2MnpmQ3R3M0RCak5fNVVBLS1vZmFuaGRjd0VIT3owWmdsVGhvQ3hZWEFrRFlTTnlDTU0tUFUxQVN2Q3dPOTdFdWs4eGcxT2JZeGlSS0UtMloxcDBLVFVkeUtvcVRfNVRJNDRDU0lHU25Ea2V2WXNfMGlDdUM0YzhTQ09BNkFVeU0xWEthNlBCUUluREhxbkJZNzdNVXZROEZnZ1VpS0xpRDF3YmhEbUNlWnJZWC1wVmRja1IxLUtTNnhVSXAyejU0UlJyODdlSzZyZUplQVdoNy10VXVQbHZ2T0E?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "15 déc. 2026",
+    "topic": "Formations et admissions",
+    "title": "Annuaire des établissements d'enseignement supérieur : trouvez votre école et consultez les avis pour - Licence de psychologie - Page 3",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHpzZjF3SEhib3A4WVUxY3JZYlYwUDlYUWQ0Q3RJREZwWXZNTU9QWm45TVA2cWpiSzBLTlpvY0pzTUI1LVo2NzBzaUxZMVZVcmhVanhudkpwTkEzeGhLdXZldl9GNDJJZ0VteVRsVFRlOXFoVlREQUFXNkZlWU9MSWVrS1BOaElGU1BtY05oeE05RVVWM2IxV0FjazVhM1J5QkdKa1hPYWpCZk02c2ItbTFnb185SkNhMUhhSA?oc=5"
   },
   {
     "source": "L'Express",
@@ -44,9 +52,9 @@ window.STUDCORP_WEEKLY_NEWS = [
     "source": "Le Figaro Étudiant",
     "date": "14 déc. 2026",
     "topic": "Stages et premier emploi",
-    "title": "Double diplôme Licence de Droit + Diplôme Universitaire World Foreign Policy",
+    "title": "Double diplôme Licence de Droit + Diplôme Universitaire Droit de l'Entreprise",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMVF3dDNwSE42Q25JMDRRbHU3SUVidGpGdVJ5bE1jWF8wb3I5T0VYTGtYYUh4MWtFNHNFV0Zrd1VDWk45ZVZsLXZkLXlWTXp2T19ySmFVOUNfeHNtR24wa25UQlEybHBiTUItZ0JNTWxVNkhXRWtMNm9aNDdYV2hJTXRoQ1p1Z2lpbGppMW91S2N6Z09fcl8xc1BSVHdGV2pYSlVTZEpoNmFMSlZaRFhpS1ozVjVjYjUxQ09n?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUVpjWlVNZWJVblQwelFtbmo1WWVRQTVHMDBkaXR5NV9TUks4R3NPWl9YZTdHc0hkNWlGTi11Y0FxZFRqOFRKLW04YW1NSDVGWTRRUlBiNjZ3cHZyUE1NdGFLVkZFOHN2cVE4ZzhFS3V2WkhKaW4wNHpyWjZ5clZZR0tCWXhmeXU0bXpFZjF4NWxOLWNLSzhPX3pMMzkzZ3ZJWkpwWDhGN3ZkOEhBdFdzWXo5R1h6MVozNDJvOA?oc=5"
   },
   {
     "source": "Sud Ouest",
@@ -57,27 +65,19 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUVJHdGNiWm1hWV93RE0zazNYd0NGOUgzNFhUU0hBcl9yaThwLXJVTkZCS0plMVdxVk9lUzZBaTVSZHIyVDFHVU1LZDJfRjU2WnVWaHp2N05tNjI4dWxqaUp1M25ublB3SGdGUFRGMEh5WHVxRHdnam5Tc2o2eGo4V0c0VmlRVkFVQ1J1a3BTLW5adEhqVGUxN3MxeG93NS1mTFlfUGhocUNZTXg3dVF1WVFqWkdMNE5tQ01iblVwa2tuWHlSSjlJX3lFaFYzamVHNndjSE9RblNPYmpuS2pQblU3RWgxQjRpdFdUa1ctR090NG5zY2JlTURNWHRMOTdsWlhLNXVtS25jWWtBcFFrWDZoWWV3ZlRw?oc=5"
   },
   {
-    "source": "Mediapart",
-    "date": "17 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Parcoursup: la carte des formations dévoilée jeudi, des lycéens et étudiants toujours mobilisés",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY1lQN2d6bEpKc2dKU3JXYjE1VHFtLVJ6S191dnF1cVR5UDh0UE11MTFOS3hRLTFEaEdsa3c3dHlZT1paVlhCR0h6Q3l0RmJ1UUFtT2JqdmFXNlBlUEZJQVJxWEM1LUZQWVJuRV9UTVlYdGRreF9mNFFsQXJ5QU1LR0xEcDZURHhPeWZDd1BsT2NhSjJTMUZsaGVtQ2xkcGJtZVZ5T2FKTjVPZm5aUDhKX1loeTdxZjlZTFFoeUZZM0FFTDU0QXNxSHIxUmEySFhGNmM3TERjSEhQNEc3N0NCN0lCYw?oc=5"
-  },
-  {
-    "source": "Ouest-France",
+    "source": "Le Parisien Étudiant",
     "date": "16 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Un étudiant « a été attrapé, traîné au sol et embarqué » : les forces de l’ordre interviennent pour lever un blocus à l’université de Nantes",
+    "topic": "Mobilité internationale",
+    "title": "International Welcome Boatparty 🎉 - Bateau Concorde Atlantique - Paris, 75007 - Sortir à Paris - Le Parisien Etudiant",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUkVIZzZjVEhGTGlMNFZ4bnZJOTNFSjZLMVJubzNscTdTUUFvV09xdk04ZWNfNEtqQXZCUUZ3NUNoRjZHcXk0cjRlbXNRRThOSEtnbnM1TDYzUGNHTkJfQ3JHa0lJTFM2aHNmbU85SjM2NVVRQjcza3hJck85UDNVeUp5Wk1kMDBxMlp4YU1EMFV6SnNESW5rOFRnS0xuUDdFeFdFT3NxZDhPaTUxUTkyUDZqSEw3V3NJZEdWVTdVN3R5TnBLb2d5UHRUeGp1bDJoOUdFeGx2a25fcmNBNndlTjM0YjB2b3dYZVpucXFkTmtvU1ZBODdMWjBTaFdTeHlqanA2ZHZLeTJWZ1RlZjc4QjZZYWhObnZXMEVmM2tSbXltUl9mblFpQmhLUzRtZFpnUGNWdVV1TDBLX0pKTGRmc3czaEZxNUZyVVE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjJuQURvYVB0c0MwdjdrY1JNY1UyNFZPTWlUNUVzZTV0WWpfNUsxU29hNEp2SXRjdlo5bFF6QllMcm5iZmZVVUdLcTF0Y0RQR05Va0xLbnBIUVplQ2FvSENReFJJVnljRFVzclQtU3NNNFBVSDRTWXhFT3VKcnBEd25nS3d5YWdZQ181eA?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "17 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "Des étudiants, salariés du CROUS, payés avec plus d'un mois de retard, \"nous aussi, nous devons payer un loyer\" - France 3 Régions",
+    "source": "Mediapart",
+    "date": "14 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "La Palestine face aux limites de l’alternance israélienne - Le Club de Mediapart",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRlhVQlRrTVZGZENzdGRoZHRNbVdaLW1IeDg2d1F4cGwyb1JkTkFkV1BFX3Jjb1JJSVpqMmtjaV81WHFHbUZreGlCaVdUTE4zVUhyc0E5Nnd5T2RMbEZrNEZiMHp1dlVMLVNGUDlZUzRlRTUzTm0yZ2VzOW1MYWg1dXN5Yko3b2wyYTFQSTROS1IyTVZmanF1SG1ic1pGRDF4UEt1cDJVaGU3b3hVX2JfVVVMRFl5TkJ5bGJFUjJUOHdGeDg4Wnk3OFMwSGpRYmM4SWdHLXAyMjJERWRPYXJxaHZwUlRaR0t1S0taWGtDWTR2TlM2cnFhSFRnbEFkN2hhRWpKdWZsWXZUZVpiLU5yUkV1Rm41SG8?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa29uUU1MQzJVQjcxYnpIT3k2VzdHR0NrM0FwVjlyQnVNVXpfbHVfeERDcjRkWVpqMGpqRFRXb0VVMm1aQl9mNk5EWW85VENyakhxUDhzUUdxc1ZTcE9YUXhiTVE4RTM5YTl5c3VadnFKWVM5SWRfNVJlU01vbGxPeUp5QTdJSEh2NlZQZ1laVEE1WDB2bVlhaFVWZDNfdV81cXZSTlRfY3Jjb1BkSXc?oc=5"
   }
 ];
