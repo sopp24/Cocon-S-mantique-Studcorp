@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-19T01:46:19.086Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-19T15:37:56.503Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Point",
@@ -9,20 +9,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS0txYjN0NFBoQUhhdXNCOTRYb2VFaUtuVnl5Z3dtbjVMdVNSVFQtbEdFbC10OUFhY2tfUnA5YXg5dk1GTmxVYVhyQzRrVEdmcy1PTFJxUkNpQmZra2t5WGh1c3c1SHBrOXZSa3B4dXVNWnhWeTNQSlRPVnlCQURQY244dVVPdGtONVFvNWhRUV81Q0t0RXBDZ3ZFWF91Y1liQTJObW1HUDIxc1NMeE01cm1wM1hnMVZjeThuMHNNVzU4WFpsWUc3em95c1FFLTg5dXZXTzVPWHNocEVzOEtXamdnN1dTZw?oc=5"
   },
   {
-    "source": "Ouest-France",
-    "date": "18 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Mobilisation étudiante : un « bras de fer » engagé sur la question des partiels et des examens perturbés par les blocus dans les universités",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWkJoSXd5YWpIRlAxcDZoNXp2LVR5dkRYY3A5S2tWS1hIUmJKaGpDX002bm1FbXR6T0h4WFdoazN6OUtDYXMzV0h1YVJrODVjdkhfeFBsVzBLSFNaYzRRdURrLXZPU3lDNjdvbkVROUJtLXpENFZxNUtYTEVPZFNzZ2s5aEtjTTlvT0QzNTJXTE5ESFV2eUpjWUpzSHdIU2RhNkdhMWd4S0Yxc0tmcy1ZSGl4NTJac05WWnRVN3ZkMVJWWVAtOTNfb0xlT0g5MThFQWJUTUVFSWlXMS1LbDFKeExhQ1l4TS1Rc2h4NG81RjFCcm5mN0h2NW1pRTVPbUtMYTBnSDBKMmdXYl9OWFFGeC10QndIT0tIN3NTeUV1elJ6b1lNaU9Bbm9LcUdxN1ZEWjNKMHBabEVsQkN5NXZXdUZZZFlrZWtpdzh4OGdKdw?oc=5"
-  },
-  {
     "source": "franceinfo",
     "date": "18 déc. 2026",
     "topic": "Santé et études",
     "title": "\"On change les règles en cours de partie\" : à l'université Jean-Jaurès, les étudiants en L.AS perdent la moitié de leurs places en médecine après les blocages - France 3 Régions",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPYVp4ZTZkZU4zUTJ2Zk11dFZDR0E2RFd6OEpXY3BwelhfejZrQ1hIM0FudDdjN21CRFFidi1UX3podmFaOEZfSXRIVDB0ZnMxLXB5a2tSQTZ3bllneU94cnc3VnpmWG42SHJiRk9Xblg2T2hTODNnbkRvbUEzZ3Btam5oQUxiTDFJdEMwOGZtcER5b040RFB2am9feXFJVV9XdjAtajFNOUNaSVdtVGRSalBSSDdiMTNyMkJ6RmJnQWYwMkJnN3NGTENTSS1aSUV0RzdQcFI0aXNMOHFTWFc1TklaNU40cmx2MGdFdWtyeTd0V25HOTV5WG45T21uSEVyZkJ6Zmh6SkMtRWtnNVEyZ0JOc0tmdnJrUlZIS0NXV0hHWExRRktZdzBFbDdvUW44dFZ1ZnpZVENBbUExUlpvZUQ4QlBHd05jS1hxSHpZM2VLQnA0djNz?oc=5"
+  },
+  {
+    "source": "Ouest-France",
+    "date": "18 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Mobilisation étudiante : un « bras de fer » engagé sur la question des partiels et des examens perturbés par les blocus dans les universités",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWkJoSXd5YWpIRlAxcDZoNXp2LVR5dkRYY3A5S2tWS1hIUmJKaGpDX002bm1FbXR6T0h4WFdoazN6OUtDYXMzV0h1YVJrODVjdkhfeFBsVzBLSFNaYzRRdURrLXZPU3lDNjdvbkVROUJtLXpENFZxNUtYTEVPZFNzZ2s5aEtjTTlvT0QzNTJXTE5ESFV2eUpjWUpzSHdIU2RhNkdhMWd4S0Yxc0tmcy1ZSGl4NTJac05WWnRVN3ZkMVJWWVAtOTNfb0xlT0g5MThFQWJUTUVFSWlXMS1LbDFKeExhQ1l4TS1Rc2h4NG81RjFCcm5mN0h2NW1pRTVPbUtMYTBnSDBKMmdXYl9OWFFGeC10QndIT0tIN3NTeUV1elJ6b1lNaU9Bbm9LcUdxN1ZEWjNKMHBabEVsQkN5NXZXdUZZZFlrZWtpdzh4OGdKdw?oc=5"
   },
   {
     "source": "Libération",
@@ -66,11 +66,11 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "Le Parisien Étudiant",
-    "date": "16 déc. 2026",
+    "date": "15 déc. 2026",
     "topic": "Mobilité internationale",
-    "title": "International Welcome Boatparty 🎉 - Bateau Concorde Atlantique - Paris, 75007 - Sortir à Paris - Le Parisien Etudiant",
+    "title": "Foyer International des Etudiantes",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjJuQURvYVB0c0MwdjdrY1JNY1UyNFZPTWlUNUVzZTV0WWpfNUsxU29hNEp2SXRjdlo5bFF6QllMcm5iZmZVVUdLcTF0Y0RQR05Va0xLbnBIUVplQ2FvSENReFJJVnljRFVzclQtU3NNNFBVSDRTWXhFT3VKcnBEd25nS3d5YWdZQ181eA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXE2ZFFFNWVtQnVCT0loQnJOeXZfQWZVMnBKYktPa2hzUk9sSG55MEIzUW15MDAzN0dhc2RyWG9pTVV3Q0szYWRkcEJ0MFU3cENvd0Z4cUtyeFhQb0l6YWtMbmhscm1Nc0RZb05NODUyNC1hdGxwVnBIZURHQWRibUs2b3o2Rms?oc=5"
   },
   {
     "source": "Mediapart",
