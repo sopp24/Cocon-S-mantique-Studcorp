@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-19T15:37:56.503Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-20T01:30:43.049Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Point",
@@ -41,20 +41,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHpzZjF3SEhib3A4WVUxY3JZYlYwUDlYUWQ0Q3RJREZwWXZNTU9QWm45TVA2cWpiSzBLTlpvY0pzTUI1LVo2NzBzaUxZMVZVcmhVanhudkpwTkEzeGhLdXZldl9GNDJJZ0VteVRsVFRlOXFoVlREQUFXNkZlWU9MSWVrS1BOaElGU1BtY05oeE05RVVWM2IxV0FjazVhM1J5QkdKa1hPYWpCZk02c2ItbTFnb185SkNhMUhhSA?oc=5"
   },
   {
-    "source": "L'Express",
-    "date": "18 déc. 2026",
-    "topic": "Examens et droits étudiants",
-    "title": "Pourquoi il faut faire du bac le concours d'entrée dans l'enseignement supérieur, par Franck Ramus",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ0RncnJ6LWgxN1VycGpWVEVhdHZlUUw3X19oakJwZWxGSjFKdTFvSnRvZHVoZlExUE9VeXQzb1Fqd1NTbDJqb3lxWTVFSWlMU2Y3ZGdPOUxUUjBMWmxFMFZUdHduZS0wNC1vRF9EOVo3Q0xqeVFpMnZDa0hRYzZfVmFqazljZnpGRzU2NkNzd2gtVWRhRnFnVW9kd3FqTGhyUGo0ckhDeFF5aDU2RUE5QmNUaWZtRzM0RXIzc1NjQy1LbjlxeWIzcXJZaw?oc=5"
-  },
-  {
     "source": "Le Figaro Étudiant",
     "date": "14 déc. 2026",
     "topic": "Stages et premier emploi",
     "title": "Double diplôme Licence de Droit + Diplôme Universitaire Droit de l'Entreprise",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUVpjWlVNZWJVblQwelFtbmo1WWVRQTVHMDBkaXR5NV9TUks4R3NPWl9YZTdHc0hkNWlGTi11Y0FxZFRqOFRKLW04YW1NSDVGWTRRUlBiNjZ3cHZyUE1NdGFLVkZFOHN2cVE4ZzhFS3V2WkhKaW4wNHpyWjZ5clZZR0tCWXhmeXU0bXpFZjF4NWxOLWNLSzhPX3pMMzkzZ3ZJWkpwWDhGN3ZkOEhBdFdzWXo5R1h6MVozNDJvOA?oc=5"
+  },
+  {
+    "source": "L'Express",
+    "date": "18 déc. 2026",
+    "topic": "Examens et droits étudiants",
+    "title": "Pourquoi il faut faire du bac le concours d'entrée dans l'enseignement supérieur, par Franck Ramus",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ0RncnJ6LWgxN1VycGpWVEVhdHZlUUw3X19oakJwZWxGSjFKdTFvSnRvZHVoZlExUE9VeXQzb1Fqd1NTbDJqb3lxWTVFSWlMU2Y3ZGdPOUxUUjBMWmxFMFZUdHduZS0wNC1vRF9EOVo3Q0xqeVFpMnZDa0hRYzZfVmFqazljZnpGRzU2NkNzd2gtVWRhRnFnVW9kd3FqTGhyUGo0ckhDeFF5aDU2RUE5QmNUaWZtRzM0RXIzc1NjQy1LbjlxeWIzcXJZaw?oc=5"
   },
   {
     "source": "Sud Ouest",
