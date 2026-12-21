@@ -1,28 +1,44 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-21T01:40:02.747Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-21T19:58:56.558Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Le Point",
-    "date": "18 déc. 2026",
+    "source": "Ouest-France",
+    "date": "21 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Retour sur la fronde universitaire : pourquoi il faut abandonner la gratuité de l’enseignement supérieur",
+    "title": "« Nous avons évité que le semestre soit perdu pour nos étudiants » : le président de l’Université de Bretagne occidentale fait le point",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS0txYjN0NFBoQUhhdXNCOTRYb2VFaUtuVnl5Z3dtbjVMdVNSVFQtbEdFbC10OUFhY2tfUnA5YXg5dk1GTmxVYVhyQzRrVEdmcy1PTFJxUkNpQmZra2t5WGh1c3c1SHBrOXZSa3B4dXVNWnhWeTNQSlRPVnlCQURQY244dVVPdGtONVFvNWhRUV81Q0t0RXBDZ3ZFWF91Y1liQTJObW1HUDIxc1NMeE01cm1wM1hnMVZjeThuMHNNVzU4WFpsWUc3em95c1FFLTg5dXZXTzVPWHNocEVzOEtXamdnN1dTZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNVEs1eUpiNHo3M1d5ZHpRMU5FWVdnZjFpUmh4eFU2VGkwNlF3M1c1aXZhamNFWUpPVGxuUE9rNF9hSmpuNzJic1BZSmZlUlRmN0RqcmtscVlBWUwzRjM2SUNwTkxfM1FGUG4tUGFyMkxxcUZsRng1eHF2Vk8xTVE1am94S1NmaU15VGRoc1VINURpLTNySjRXaWMwTDE2MVdHMEtTSndDT2NndzVwWV9UTUR2Sk9xbXI3V3hxQ2FBU012Ull5WXdRbTl4dW5VT01VaEtraWREdkp1VkNFX3NueGhkNzFFT0ZNM2RJWjdkc1JPUURoaVZkV09OS1FmVFByOU5BS19LcVR2c0xsc3I4cVdielhyNUg2U0RvNTV6cGx1dk11SWJrWjJzckQtNk1KbjNYWWxmdnhLLS1BQUhmR2pHdlN2eUk?oc=5"
   },
   {
-    "source": "Ouest-France",
+    "source": "Libération",
     "date": "18 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Mobilisation étudiante : un « bras de fer » engagé sur la question des partiels et des examens perturbés par les blocus dans les universités",
+    "title": "La police évacue un bâtiment de la faculté de Jussieu occupé par des étudiants, le campus fermé jusqu’au 3 janvier",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWkJoSXd5YWpIRlAxcDZoNXp2LVR5dkRYY3A5S2tWS1hIUmJKaGpDX002bm1FbXR6T0h4WFdoazN6OUtDYXMzV0h1YVJrODVjdkhfeFBsVzBLSFNaYzRRdURrLXZPU3lDNjdvbkVROUJtLXpENFZxNUtYTEVPZFNzZ2s5aEtjTTlvT0QzNTJXTE5ESFV2eUpjWUpzSHdIU2RhNkdhMWd4S0Yxc0tmcy1ZSGl4NTJac05WWnRVN3ZkMVJWWVAtOTNfb0xlT0g5MThFQWJUTUVFSWlXMS1LbDFKeExhQ1l4TS1Rc2h4NG81RjFCcm5mN0h2NW1pRTVPbUtMYTBnSDBKMmdXYl9OWFFGeC10QndIT0tIN3NTeUV1elJ6b1lNaU9Bbm9LcUdxN1ZEWjNKMHBabEVsQkN5NXZXdUZZZFlrZWtpdzh4OGdKdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSkFmS1JORldxaGNlRzAzZlhjSkFEZEhiWjFhLW91bGpxRVdpallkV3BOc1I5eko1eUJ2NzJ5WVFUeHNDWnlENkhGa0t2SVViczNfS3dhVUxYTWJlTDM3TXd5bjF5WUJueFpwQ2t3NW1xbTU4TGsyM21ra2ZTNXBtTUZWQ1NVRVk4aWw1LUFmeGRhcGlXaGczeFNPenhaS2tsSmVDSnp4ZjhRUGMwZkoyYkdwaEZucVRwVTlaVG5jOTBxOG1QSF9ENVJkQUF3VW9aNTFvVGY3UVFNUUp6QmFWcktUYm5JbFpSeDVvZExLVzdWdEwwbnFob0p1cHpZSkpULVZoUFZxcHJSVEFydHFnOFFlX2FvSnV4Z3lMc3Bn?oc=5"
   },
   {
     "source": "franceinfo",
     "date": "17 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "Des étudiants, salariés du CROUS, payés avec plus d'un mois de retard, \"nous aussi, nous devons payer un loyer\" - France 3 Régions",
+    "topic": "Formations et admissions",
+    "title": "Comores : étudiants en grève et université sous tension après une hausse de 90% des frais d’inscription - Outre-mer La 1ère",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRlhVQlRrTVZGZENzdGRoZHRNbVdaLW1IeDg2d1F4cGwyb1JkTkFkV1BFX3Jjb1JJSVpqMmtjaV81WHFHbUZreGlCaVdUTE4zVUhyc0E5Nnd5T2RMbEZrNEZiMHp1dlVMLVNGUDlZUzRlRTUzTm0yZ2VzOW1MYWg1dXN5Yko3b2wyYTFQSTROS1IyTVZmanF1SG1ic1pGRDF4UEt1cDJVaGU3b3hVX2JfVVVMRFl5TkJ5bGJFUjJUOHdGeDg4Wnk3OFMwSGpRYmM4SWdHLXAyMjJERWRPYXJxaHZwUlRaR0t1S0taWGtDWTR2TlM2cnFhSFRnbEFkN2hhRWpKdWZsWXZUZVpiLU5yUkV1Rm41SG8?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFdMOFdaOWFGbXN5QlBQTXFVWmZwd1FVSFJDOUpyUHdzR1ZPNzJvMU9tMFFfN1JsT21pWnIxNElxajBmREhvaDR6WEc5NE43UXFKZnlnZ0VuOUliZG5KWjBCTW5ERERNNF9RSS0xNmVXSk1Ocnd1TGlnX2NVRklWdTBqekgwcnNBSThKNGxkbzRKanVCeDA5RW5FOEdtYzFJRzEyU2phWWRTMndxMTlITk1meGVKVjBJN1g1bDFJV0xuSzJBVVBVMG1peWdERlFEdjNNRjNXQ01Wd1BESmxzNG5KckY?oc=5"
+  },
+  {
+    "source": "Les Échos",
+    "date": "21 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "A Courbevoie, une nouvelle résidence étudiante a ouvert ses portes",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnE1eGdPVVpJSDZ4Zm1jbGtRQUt0eHVKbEpUclZoRzc1Y05TVUo5eWZyNUdGWjFpRElYaG55TU1KRW9wbzhMMFVLWVQ3cXJqNEt6OVUwTnpXWHhEaGR3YVhZdnQyQXRzd29KenZoM0VEZ0w3M2hQSW5VQlZ5S1Q0QlNpVUVISWR6MkI5VTB4TkRMc3VGNmxScV8tM2N1UmxHUGJGaDJ4TEhiR1VraHBHaWVNQTZGVlZ6dWRVdk5MNUI?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "15 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "Annuaire des formations en alternance de l'enseignement supérieur sur Parcoursup - Page 405",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVU0RWRWUF9FcjdKMUg4NVhxS2pfMnl6bmpka3h3bkpDQkhfb2t5dVBfT016Y2JHZHQzQ2pfUkotR0kycnlHdzZPT0FERXNqanh1YlREdE14NHFDWHcyWHpJczFuYllsZUhKQzJJa01yeHJlNkprTVRtVHJCUXU5a0ZVZHgwNXk1WGV3VzdDOFFXalFz?oc=5"
   },
   {
     "source": "L'Express",
@@ -31,30 +47,6 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Pourquoi il faut faire du bac le concours d'entrée dans l'enseignement supérieur, par Franck Ramus",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ0RncnJ6LWgxN1VycGpWVEVhdHZlUUw3X19oakJwZWxGSjFKdTFvSnRvZHVoZlExUE9VeXQzb1Fqd1NTbDJqb3lxWTVFSWlMU2Y3ZGdPOUxUUjBMWmxFMFZUdHduZS0wNC1vRF9EOVo3Q0xqeVFpMnZDa0hRYzZfVmFqazljZnpGRzU2NkNzd2gtVWRhRnFnVW9kd3FqTGhyUGo0ckhDeFF5aDU2RUE5QmNUaWZtRzM0RXIzc1NjQy1LbjlxeWIzcXJZaw?oc=5"
-  },
-  {
-    "source": "Le Figaro Étudiant",
-    "date": "14 déc. 2026",
-    "topic": "Stages et premier emploi",
-    "title": "Double diplôme Licence de Droit + Diplôme Universitaire Droit de l'Entreprise",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUVpjWlVNZWJVblQwelFtbmo1WWVRQTVHMDBkaXR5NV9TUks4R3NPWl9YZTdHc0hkNWlGTi11Y0FxZFRqOFRKLW04YW1NSDVGWTRRUlBiNjZ3cHZyUE1NdGFLVkZFOHN2cVE4ZzhFS3V2WkhKaW4wNHpyWjZ5clZZR0tCWXhmeXU0bXpFZjF4NWxOLWNLSzhPX3pMMzkzZ3ZJWkpwWDhGN3ZkOEhBdFdzWXo5R1h6MVozNDJvOA?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "18 déc. 2026",
-    "topic": "Santé et études",
-    "title": "Parcoursup 2027 : comment formuler ses vœux pour la licence portail santé ?",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3h5ck9ZTm9oM29aUjZIcGw3eHZIbmd1ZFJ3T3pHdHNCOUJQWkJVNGZjc3pNS2ROXzB4MThCYVVDSVQyMU5kaElHNDRNSkV4V1RLQ2lFZThDalcwZHgwWTJRcEdfV09hX3piQ2ZTVWFFa0pkamFiYVhtYVFhempzUXQ5ejc2Tm52SVptWkJ2RHVxR19NSWYya3B5eVFyVzZlN1hKUm5HUUdCblN1YXUxYVgzOHg0aEtRRGhDVWZzQmZuQQ?oc=5"
-  },
-  {
-    "source": "Mediapart",
-    "date": "17 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Parcoursup: la carte des formations dévoilée jeudi, des lycéens et étudiants toujours mobilisés",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY1lQN2d6bEpKc2dKU3JXYjE1VHFtLVJ6S191dnF1cVR5UDh0UE11MTFOS3hRLTFEaEdsa3c3dHlZT1paVlhCR0h6Q3l0RmJ1UUFtT2JqdmFXNlBlUEZJQVJxWEM1LUZQWVJuRV9UTVlYdGRreF9mNFFsQXJ5QU1LR0xEcDZURHhPeWZDd1BsT2NhSjJTMUZsaGVtQ2xkcGJtZVZ5T2FKTjVPZm5aUDhKX1loeTdxZjlZTFFoeUZZM0FFTDU0QXNxSHIxUmEySFhGNmM3TERjSEhQNEc3N0NCN0lCYw?oc=5"
   },
   {
     "source": "Sud Ouest",
@@ -73,11 +65,19 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjJuQURvYVB0c0MwdjdrY1JNY1UyNFZPTWlUNUVzZTV0WWpfNUsxU29hNEp2SXRjdlo5bFF6QllMcm5iZmZVVUdLcTF0Y0RQR05Va0xLbnBIUVplQ2FvSENReFJJVnljRFVzclQtU3NNNFBVSDRTWXhFT3VKcnBEd25nS3d5YWdZQ181eA?oc=5"
   },
   {
-    "source": "Libération",
-    "date": "18 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "La police évacue un bâtiment de la faculté de Jussieu occupé par des étudiants, le campus fermé jusqu’au 3 janvier",
+    "source": "Le Figaro Étudiant",
+    "date": "16 déc. 2026",
+    "topic": "Numérique et intelligence artificielle",
+    "title": "Programme Développeur en Intelligence Artificielle - ECE - Ecole d'ingénieurs engineering School (69)",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSkFmS1JORldxaGNlRzAzZlhjSkFEZEhiWjFhLW91bGpxRVdpallkV3BOc1I5eko1eUJ2NzJ5WVFUeHNDWnlENkhGa0t2SVViczNfS3dhVUxYTWJlTDM3TXd5bjF5WUJueFpwQ2t3NW1xbTU4TGsyM21ra2ZTNXBtTUZWQ1NVRVk4aWw1LUFmeGRhcGlXaGczeFNPenhaS2tsSmVDSnp4ZjhRUGMwZkoyYkdwaEZucVRwVTlaVG5jOTBxOG1QSF9ENVJkQUF3VW9aNTFvVGY3UVFNUUp6QmFWcktUYm5JbFpSeDVvZExLVzdWdEwwbnFob0p1cHpZSkpULVZoUFZxcHJSVEFydHFnOFFlX2FvSnV4Z3lMc3Bn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG8xSWk4Z3JxMVVEWXFlOGs4eFZ6RW00SUJNVUZlNFkybjdyTW1SaFNYVndLb19lMGVlQjZjUHYtdDhZYTRQMkR0Mnl6UW1HMnRWd0VnUF80TUdFY1lSODVZWVVGYnFqLUJITnZNZzFlWEZZWG5jSjJoNzhmNkxkWE9kbFR6XzBra1JIVkNXWUxnS1RVLUszTG9UNA?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "21 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que l'on sait de la note de la Cour des comptes sur l'enseignement supérieur",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
   }
 ];
