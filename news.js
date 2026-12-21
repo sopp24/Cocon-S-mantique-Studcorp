@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-20T15:54:01.471Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-21T01:40:02.747Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Point",
@@ -18,19 +18,11 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "franceinfo",
-    "date": "19 déc. 2026",
-    "topic": "Numérique et intelligence artificielle",
-    "title": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXo5NDJLYkpaQ3oxMlVSZGlEM2JtVW9oejZkYkd3ajg2X19vaGVlY2dzZGpJbDRjdFpCeWVpZXVlUS1aTFBHN0ExamNQLWhIWWc0cmRmSnVMc3luZDBqUVlhdlJhV1RreVlKU0JRZGp2Wjh6SVdZWFJ4NDltUGZXSDZkZVBTSzY3dUFKaGdjTnFyaEEwUjM5MDJaczRVRkNPQ2kycGFLN2FiY0x3SlJUWjNSamlhdERqbHB0eWd0ckpaTkhhdWxxZ0diR25LUDNTRDNfam5ZY3Zxbi14UkhCSnAxWW9CZ1JSUVlaNG1ENA?oc=5"
-  },
-  {
-    "source": "Libération",
-    "date": "18 déc. 2026",
+    "date": "17 déc. 2026",
     "topic": "Logement étudiant",
-    "title": "A Lille, les étudiants étrangers frappés de plein fouet par la fermeture de la fac : «Je paye mon loyer pour rien",
+    "title": "Des étudiants, salariés du CROUS, payés avec plus d'un mois de retard, \"nous aussi, nous devons payer un loyer\" - France 3 Régions",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLU9weVd2ODlLMnF0N3ZXSGI1a2JCSXlNbEU0MnV2NXVLY2VSbTdmalppdFFrSXVPc0tOYU1QeGl2MnpmQ3R3M0RCak5fNVVBLS1vZmFuaGRjd0VIT3owWmdsVGhvQ3hZWEFrRFlTTnlDTU0tUFUxQVN2Q3dPOTdFdWs4eGcxT2JZeGlSS0UtMloxcDBLVFVkeUtvcVRfNVRJNDRDU0lHU25Ea2V2WXNfMGlDdUM0YzhTQ09BNkFVeU0xWEthNlBCUUluREhxbkJZNzdNVXZROEZnZ1VpS0xpRDF3YmhEbUNlWnJZWC1wVmRja1IxLUtTNnhVSXAyejU0UlJyODdlSzZyZUplQVdoNy10VXVQbHZ2T0E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRlhVQlRrTVZGZENzdGRoZHRNbVdaLW1IeDg2d1F4cGwyb1JkTkFkV1BFX3Jjb1JJSVpqMmtjaV81WHFHbUZreGlCaVdUTE4zVUhyc0E5Nnd5T2RMbEZrNEZiMHp1dlVMLVNGUDlZUzRlRTUzTm0yZ2VzOW1MYWg1dXN5Yko3b2wyYTFQSTROS1IyTVZmanF1SG1ic1pGRDF4UEt1cDJVaGU3b3hVX2JfVVVMRFl5TkJ5bGJFUjJUOHdGeDg4Wnk3OFMwSGpRYmM4SWdHLXAyMjJERWRPYXJxaHZwUlRaR0t1S0taWGtDWTR2TlM2cnFhSFRnbEFkN2hhRWpKdWZsWXZUZVpiLU5yUkV1Rm41SG8?oc=5"
   },
   {
     "source": "L'Express",
@@ -50,11 +42,11 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "L'Étudiant",
-    "date": "20 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "Offre en alternance - Employé(e) Polyvalent(e) en Restauration #AAT13579 AATI",
+    "date": "18 déc. 2026",
+    "topic": "Santé et études",
+    "title": "Parcoursup 2027 : comment formuler ses vœux pour la licence portail santé ?",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMnRxaDJwdVNZUk40TWp0VkRNWWxxZ0VSMEhIM0pMSEFmdDZhblM2N2JhcUl5RnB0eC1CdUdEVGoxSmZqS04xZEMtUzJwdFRDcVh3c3A1Rkxqalg3cGQ5VzVrWnJmcy1iSXNtT1ZXRi1HZnFLY3lNQ2pOZ0w0N3IyMHRxaGNpbU9zci1sb0ZqRXAyQU5zbEJNMkpDTGo4OHdUYWJFZ1pKSl90VXhLNjNnUGFra0kzelJNLVIzM3hpYzVTa3ZsUDBJNUJRQ3pJeURYQ2pYeWxSVEpUZW9OT3V5SnM4Zw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3h5ck9ZTm9oM29aUjZIcGw3eHZIbmd1ZFJ3T3pHdHNCOUJQWkJVNGZjc3pNS2ROXzB4MThCYVVDSVQyMU5kaElHNDRNSkV4V1RLQ2lFZThDalcwZHgwWTJRcEdfV09hX3piQ2ZTVWFFa0pkamFiYVhtYVFhempzUXQ5ejc2Tm52SVptWkJ2RHVxR19NSWYya3B5eVFyVzZlN1hKUm5HUUdCblN1YXUxYVgzOHg0aEtRRGhDVWZzQmZuQQ?oc=5"
   },
   {
     "source": "Mediapart",
@@ -79,5 +71,13 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "International Welcome Boatparty 🎉 - Bateau Concorde Atlantique - Paris, 75007 - Sortir à Paris - Le Parisien Etudiant",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjJuQURvYVB0c0MwdjdrY1JNY1UyNFZPTWlUNUVzZTV0WWpfNUsxU29hNEp2SXRjdlo5bFF6QllMcm5iZmZVVUdLcTF0Y0RQR05Va0xLbnBIUVplQ2FvSENReFJJVnljRFVzclQtU3NNNFBVSDRTWXhFT3VKcnBEd25nS3d5YWdZQ181eA?oc=5"
+  },
+  {
+    "source": "Libération",
+    "date": "18 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "La police évacue un bâtiment de la faculté de Jussieu occupé par des étudiants, le campus fermé jusqu’au 3 janvier",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSkFmS1JORldxaGNlRzAzZlhjSkFEZEhiWjFhLW91bGpxRVdpallkV3BOc1I5eko1eUJ2NzJ5WVFUeHNDWnlENkhGa0t2SVViczNfS3dhVUxYTWJlTDM3TXd5bjF5WUJueFpwQ2t3NW1xbTU4TGsyM21ra2ZTNXBtTUZWQ1NVRVk4aWw1LUFmeGRhcGlXaGczeFNPenhaS2tsSmVDSnp4ZjhRUGMwZkoyYkdwaEZucVRwVTlaVG5jOTBxOG1QSF9ENVJkQUF3VW9aNTFvVGY3UVFNUUp6QmFWcktUYm5JbFpSeDVvZExLVzdWdEwwbnFob0p1cHpZSkpULVZoUFZxcHJSVEFydHFnOFFlX2FvSnV4Z3lMc3Bn?oc=5"
   }
 ];
