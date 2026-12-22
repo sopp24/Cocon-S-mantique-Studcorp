@@ -1,12 +1,12 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-21T19:58:56.558Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-22T03:36:25.512Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
     "date": "21 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "« Nous avons évité que le semestre soit perdu pour nos étudiants » : le président de l’Université de Bretagne occidentale fait le point",
+    "title": "La Cour des comptes défend une « réforme structurelle » des universités face à une « crise profonde » dans l’enseignement supérieur",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNVEs1eUpiNHo3M1d5ZHpRMU5FWVdnZjFpUmh4eFU2VGkwNlF3M1c1aXZhamNFWUpPVGxuUE9rNF9hSmpuNzJic1BZSmZlUlRmN0RqcmtscVlBWUwzRjM2SUNwTkxfM1FGUG4tUGFyMkxxcUZsRng1eHF2Vk8xTVE1am94S1NmaU15VGRoc1VINURpLTNySjRXaWMwTDE2MVdHMEtTSndDT2NndzVwWV9UTUR2Sk9xbXI3V3hxQ2FBU012Ull5WXdRbTl4dW5VT01VaEtraWREdkp1VkNFX3NueGhkNzFFT0ZNM2RJWjdkc1JPUURoaVZkV09OS1FmVFByOU5BS19LcVR2c0xsc3I4cVdielhyNUg2U0RvNTV6cGx1dk11SWJrWjJzckQtNk1KbjNYWWxmdnhLLS1BQUhmR2pHdlN2eUk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQSElmQ2JyaldoWm1ZSFlydXRZbmxKU2NPQ2puWDVpaW5zOUYwazFMRTdCUUZBRXl0dTNwNXRkenkya2VTVUlQT1BFX29TMHFMYUxyWldXV3J5TERPejh3UV8zdnhJcXNFQjRDaTdlTWJrak1sOHFPSmtNeHlmeFhtOXJISHBUaXRYX3pfRlZfMERYX2psTkFwMld4Z1NITTEybXhxV2hqcWpSbjZzRjFubjJJcTNIcXRIeVlJLTlRRkJtV0JxRXh1UWhOOGIyUE56alZURkZBclQ3ZFBBZm5saTRoTTVIQ0dlRWczb3Zfd1JJYko5VUxQNmZZT3VqNEx3Z2cwVXptLUNVWXlwcGFDYTVKQXJYN3lNVW9oRXFkOXZLNjItNmxqM3V1ZE94OFZNbzdpbm9SRnJ2S191Sm9n?oc=5"
   },
   {
     "source": "Libération",
