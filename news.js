@@ -1,28 +1,20 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-23T02:59:10.771Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-23T17:39:33.370Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
-    "date": "21 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "La Cour des comptes défend une « réforme structurelle » des universités face à une « crise profonde » dans l’enseignement supérieur",
+    "date": "23 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Au Campus 3 de l’Université de Caen Normandie, à Ifs, les étudiants ont réalisé une exposition sur la montée des eaux en BD",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQSElmQ2JyaldoWm1ZSFlydXRZbmxKU2NPQ2puWDVpaW5zOUYwazFMRTdCUUZBRXl0dTNwNXRkenkya2VTVUlQT1BFX29TMHFMYUxyWldXV3J5TERPejh3UV8zdnhJcXNFQjRDaTdlTWJrak1sOHFPSmtNeHlmeFhtOXJISHBUaXRYX3pfRlZfMERYX2psTkFwMld4Z1NITTEybXhxV2hqcWpSbjZzRjFubjJJcTNIcXRIeVlJLTlRRkJtV0JxRXh1UWhOOGIyUE56alZURkZBclQ3ZFBBZm5saTRoTTVIQ0dlRWczb3Zfd1JJYko5VUxQNmZZT3VqNEx3Z2cwVXptLUNVWXlwcGFDYTVKQXJYN3lNVW9oRXFkOXZLNjItNmxqM3V1ZE94OFZNbzdpbm9SRnJ2S191Sm9n?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOaHBiVmhQdnoydmw5TTB6bm9mMWZTbHQzN2tUN0JqQkN4enZIM1Vncng4OFRQcFROQnRKV0tUMEpFSlczRUVxOERyVHJrTjVlZ3gtUDRPRWdBTlozaUcwX0NFd2xYWkx0dFVfY052ZnliUTdIbHNXWE9ONVp5Y3pGSnBRek5PMDg0VFhKcDQ4VGEtcWJlZGg4UjJVU1g5LUxxNE9OZkFmczJ5TlJhdFk0Z2xpRkctMTh5WjdiRmJMSFdFc0VsQ1NuNk1GY0d6YjlkakpCVW56SzN2V1dFUGJPbUxnbk4zY0FWUF9NMWhfang2bmZBamtYWGZMNDdwaGtYRHM0aGpfRDVObXN2RmxDVUN5eFljSUVXVzRfbnJkUk8zbnVwMG1vN0VZa2U5dw?oc=5"
   },
   {
     "source": "franceinfo",
-    "date": "18 déc. 2026",
-    "topic": "Santé et études",
-    "title": "\"On change les règles en cours de partie\" : à l'université Jean-Jaurès, les étudiants en L.AS perdent la moitié de leurs places en médecine après les blocages - France 3 Régions",
+    "date": "21 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que l'on sait de la note de la Cour des comptes sur l'enseignement supérieur",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPYVp4ZTZkZU4zUTJ2Zk11dFZDR0E2RFd6OEpXY3BwelhfejZrQ1hIM0FudDdjN21CRFFidi1UX3podmFaOEZfSXRIVDB0ZnMxLXB5a2tSQTZ3bllneU94cnc3VnpmWG42SHJiRk9Xblg2T2hTODNnbkRvbUEzZ3Btam5oQUxiTDFJdEMwOGZtcER5b040RFB2am9feXFJVV9XdjAtajFNOUNaSVdtVGRSalBSSDdiMTNyMkJ6RmJnQWYwMkJnN3NGTENTSS1aSUV0RzdQcFI0aXNMOHFTWFc1TklaNU40cmx2MGdFdWtyeTd0V25HOTV5WG45T21uSEVyZkJ6Zmh6SkMtRWtnNVEyZ0JOc0tmdnJrUlZIS0NXV0hHWExRRktZdzBFbDdvUW44dFZ1ZnpZVENBbUExUlpvZUQ4QlBHd05jS1hxSHpZM2VLQnA0djNz?oc=5"
-  },
-  {
-    "source": "Le Parisien Étudiant",
-    "date": "22 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Old School Party - HIDE Châtelet - Paris , 75001 - Sortir à Paris - Le Parisien Etudiant",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZEs0T3VmWUswTU5zZk53YVBXY3diTzdpc09tcDhPUF9fUWFrVkRnSjlMTEVtMHYzZGhxZEhHenpmZVBsNkVJdGp1VG1LbUN5ZHg5SFZOeEJvc1djVVcyT1Q0OVZRZldabWV0YlBqX25nVTdIc2hCY0t3VHlXWWtTaHNkNUZQcHVSdFBr?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
   },
   {
     "source": "Brut",
@@ -33,12 +25,28 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3VzMXlXamE1d2o5Z19kR3ZGSDZ4ZjhOOXBXMmVjUWdMUzBIV3lWUjlMNjhrZ08zN3l2UlhDTzYyTWhVa2tkZmVZY1dNUlp4RTVXWHpXaGY2VnI3UVRibWdUVUxfSWF6Rkx4dVY1OUxsNFdheTc3aFVHNVZsSDZPNFgyN1BUekd4czR0SUFtdlNfNVNlaC02M1pQY2NZVlcyaEJVMDRGRHdtNC15aExsZVlWMWJyWmVmZlROVVBLZnhsOTJ3V1ZpN0h3SlZwV21pX2RwVkMySQ?oc=5"
   },
   {
+    "source": "Le Parisien Étudiant",
+    "date": "22 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "« 200 euros de courses gratuites » : face à la précarité étudiante grandissante, un marché solidaire exceptionnel",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNS0xQX1l6ZUJhelZjRmtOSHZlSzRQVGEtRlRpeURRSFA2cnlScUwzNkRPcHNaejFCUEYzV2ZBTXViTFdlbnRQYWM2eVRvZzFjdWFKSU5kenRPaldsajhBM1lwYmNfYlFweTBEQ0lmT0htYmM3R0dkMGhvVHJNSklZRjF1d2FDQU5uRklxWEExNHN5ZjY3bW4tVzZkYTB6aVhuY3h6WUZDSFhJNEZvQXlGNXVzWllOLTRwUFJqcEItZk9YWmU4b2g5czJ3d3I4al8xdVdHQTN4WGRaTVFCS3ZTMUx6WE52NThadGM1YkVNNTNMMWJ3OGRubDFjVUtoN1VCeXdyX1d3U3FON2JSLTVGT2RaMVY?oc=5"
+  },
+  {
     "source": "Le Monde",
     "date": "22 déc. 2026",
     "topic": "Numérique et intelligence artificielle",
     "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0hPX3dsNWt5MGluUHFVZDhISS1OUW9Idm5rYzEzNEFlQkJXaS1ha2RheWFWV3IyNzQ1YjVSOUZwdWtFVEg3OGdFVTNKTGhGcHFoQXNQYjR2ZU1hODJVM05aWDBCY2c5NjRCLUp0dFZMNlo1NGVVR0tLaVhqQTM3NXMxOF9jQmxQcHowbUtmQmdxWkpleFQ4Z1htS25CR3BScndpWGY4NHBBcF9yU3U3MGlQaDlEUC13SFJsT08zcFlwZXExd3VpQXFiYUl1WWwxTTdGRWYwNjBWMTNzdE9vV2d6ekQ4SUxBMnctZWlZNG5xUFV5ZEE?oc=5"
+  },
+  {
+    "source": "Sud Ouest",
+    "date": "22 déc. 2026",
+    "topic": "Santé et études",
+    "title": "Résumé - Conférence Sud Ouest « Santé mentale étudiante : comment rester attentifs et agir ensemble »",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajFqeGRpWi1HMi1sSFZEaGp5ZVFScy0xeXJ5VWlMQlNHUUFlalhuLUU0bHdsYUdVZDYyb1hHZjFobW96Vm40UE1xZUtKNjQ3UjE5QTBaS1pobXl3aFRfWUF6bUxvQnhvalp1T2JITU11Z3FQX24zX194UzRfY2ZEbmg0Q3dycUZBWk5sQ2xTVGthY3kteDlHd0hDejQ?oc=5"
   },
   {
     "source": "Les Échos",
@@ -65,19 +73,11 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRm9fai13eXRMWmFlRXNWWG1QaU9fMWpOMTVQOVlKOWRJbzh4bk5WTXlfcXRObThQSG5zamhoeVU3dWpjdHRWcUR4OTZKaG1VcVA2YWUyOWpYUFdfc0JKSW1zN2Z6ZDVneFlmTHViNnBmYmF4WlhwRG9CRm1La2NHT244djRZU2JfZnY1eElPUlEzQ1EwakRBN21tRC1RNGVNanlLRzNGbVZheTlvMDNEdUVBNG9CWnpobi1ydWpDNjJvZmVyX3c?oc=5"
   },
   {
-    "source": "Sud Ouest",
-    "date": "17 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "Précarité alimentaire : quand des étudiants rochelais tendent la main à leurs homologues avec une pièce de théâtre culinaire",
+    "source": "Ouest-France",
+    "date": "23 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Vice-président étudiant, Romain Erapa est réélu pour deux ans au conseil d’administration de l’Université Caen Normandie",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUVJHdGNiWm1hWV93RE0zazNYd0NGOUgzNFhUU0hBcl9yaThwLXJVTkZCS0plMVdxVk9lUzZBaTVSZHIyVDFHVU1LZDJfRjU2WnVWaHp2N05tNjI4dWxqaUp1M25ublB3SGdGUFRGMEh5WHVxRHdnam5Tc2o2eGo4V0c0VmlRVkFVQ1J1a3BTLW5adEhqVGUxN3MxeG93NS1mTFlfUGhocUNZTXg3dVF1WVFqWkdMNE5tQ01iblVwa2tuWHlSSjlJX3lFaFYzamVHNndjSE9RblNPYmpuS2pQblU3RWgxQjRpdFdUa1ctR090NG5zY2JlTURNWHRMOTdsWlhLNXVtS25jWWtBcFFrWDZoWWV3ZlRw?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "21 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que l'on sait de la note de la Cour des comptes sur l'enseignement supérieur",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcGlTVkVfZHZEQ0gxdzl4S0RYTkc1NTVGbXJ3WDdDRU14cW9IaWlOWHoxcnZMMmw0RjJFcVcxVk4tNndhNjJkc3VtcUlxUFZoLUgxREY1a1p0T21ubFhic1RiYWZ2N3NWVlFwSEk2RG9LR01jQkpJVFh6Z0dHUVZKNEdxUEpWV0JuX0d5ZnR2YXQ0a2o2Z3JBeGVmLXZTaklvRWdyYlZBd3RaRnM3LUY3dmM5dEdyZGJXS0NkcGROVDVtaC0xVTBhbEJ3M3ZETmtRckhjVjc4WXVicTdEbTl4YU5IX05tTXJhc0h1SWEwOXhYYS1OU3pZbG9JUnZtZ1FLeDU0enU1S2E0ZXdTQk1rUDNPMEdQdzBseDdTZmc1SS1sMW5maVRsb2ZHaw?oc=5"
   }
 ];
