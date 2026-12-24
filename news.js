@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-23T17:39:33.370Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-24T02:57:32.119Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -17,6 +17,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
   },
   {
+    "source": "Le Parisien Étudiant",
+    "date": "22 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "« 200 euros de courses gratuites » : face à la précarité étudiante grandissante, un marché solidaire exceptionnel",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNS0xQX1l6ZUJhelZjRmtOSHZlSzRQVGEtRlRpeURRSFA2cnlScUwzNkRPcHNaejFCUEYzV2ZBTXViTFdlbnRQYWM2eVRvZzFjdWFKSU5kenRPaldsajhBM1lwYmNfYlFweTBEQ0lmT0htYmM3R0dkMGhvVHJNSklZRjF1d2FDQU5uRklxWEExNHN5ZjY3bW4tVzZkYTB6aVhuY3h6WUZDSFhJNEZvQXlGNXVzWllOLTRwUFJqcEItZk9YWmU4b2g5czJ3d3I4al8xdVdHQTN4WGRaTVFCS3ZTMUx6WE52NThadGM1YkVNNTNMMWJ3OGRubDFjVUtoN1VCeXdyX1d3U3FON2JSLTVGT2RaMVY?oc=5"
+  },
+  {
     "source": "Brut",
     "date": "22 déc. 2026",
     "topic": "Examens et droits étudiants",
@@ -25,12 +33,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3VzMXlXamE1d2o5Z19kR3ZGSDZ4ZjhOOXBXMmVjUWdMUzBIV3lWUjlMNjhrZ08zN3l2UlhDTzYyTWhVa2tkZmVZY1dNUlp4RTVXWHpXaGY2VnI3UVRibWdUVUxfSWF6Rkx4dVY1OUxsNFdheTc3aFVHNVZsSDZPNFgyN1BUekd4czR0SUFtdlNfNVNlaC02M1pQY2NZVlcyaEJVMDRGRHdtNC15aExsZVlWMWJyWmVmZlROVVBLZnhsOTJ3V1ZpN0h3SlZwV21pX2RwVkMySQ?oc=5"
   },
   {
-    "source": "Le Parisien Étudiant",
-    "date": "22 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "« 200 euros de courses gratuites » : face à la précarité étudiante grandissante, un marché solidaire exceptionnel",
+    "source": "Les Échos",
+    "date": "21 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "A Courbevoie, une nouvelle résidence étudiante a ouvert ses portes",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNS0xQX1l6ZUJhelZjRmtOSHZlSzRQVGEtRlRpeURRSFA2cnlScUwzNkRPcHNaejFCUEYzV2ZBTXViTFdlbnRQYWM2eVRvZzFjdWFKSU5kenRPaldsajhBM1lwYmNfYlFweTBEQ0lmT0htYmM3R0dkMGhvVHJNSklZRjF1d2FDQU5uRklxWEExNHN5ZjY3bW4tVzZkYTB6aVhuY3h6WUZDSFhJNEZvQXlGNXVzWllOLTRwUFJqcEItZk9YWmU4b2g5czJ3d3I4al8xdVdHQTN4WGRaTVFCS3ZTMUx6WE52NThadGM1YkVNNTNMMWJ3OGRubDFjVUtoN1VCeXdyX1d3U3FON2JSLTVGT2RaMVY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnE1eGdPVVpJSDZ4Zm1jbGtRQUt0eHVKbEpUclZoRzc1Y05TVUo5eWZyNUdGWjFpRElYaG55TU1KRW9wbzhMMFVLWVQ3cXJqNEt6OVUwTnpXWHhEaGR3YVhZdnQyQXRzd29KenZoM0VEZ0w3M2hQSW5VQlZ5S1Q0QlNpVUVISWR6MkI5VTB4TkRMc3VGNmxScV8tM2N1UmxHUGJGaDJ4TEhiR1VraHBHaWVNQTZGVlZ6dWRVdk5MNUI?oc=5"
   },
   {
     "source": "Le Monde",
@@ -47,14 +55,6 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Résumé - Conférence Sud Ouest « Santé mentale étudiante : comment rester attentifs et agir ensemble »",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajFqeGRpWi1HMi1sSFZEaGp5ZVFScy0xeXJ5VWlMQlNHUUFlalhuLUU0bHdsYUdVZDYyb1hHZjFobW96Vm40UE1xZUtKNjQ3UjE5QTBaS1pobXl3aFRfWUF6bUxvQnhvalp1T2JITU11Z3FQX24zX194UzRfY2ZEbmg0Q3dycUZBWk5sQ2xTVGthY3kteDlHd0hDejQ?oc=5"
-  },
-  {
-    "source": "Les Échos",
-    "date": "21 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "A Courbevoie, une nouvelle résidence étudiante a ouvert ses portes",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnE1eGdPVVpJSDZ4Zm1jbGtRQUt0eHVKbEpUclZoRzc1Y05TVUo5eWZyNUdGWjFpRElYaG55TU1KRW9wbzhMMFVLWVQ3cXJqNEt6OVUwTnpXWHhEaGR3YVhZdnQyQXRzd29KenZoM0VEZ0w3M2hQSW5VQlZ5S1Q0QlNpVUVISWR6MkI5VTB4TkRMc3VGNmxScV8tM2N1UmxHUGJGaDJ4TEhiR1VraHBHaWVNQTZGVlZ6dWRVdk5MNUI?oc=5"
   },
   {
     "source": "L'Étudiant",
