@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-24T02:57:32.119Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-24T17:28:44.882Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -9,12 +9,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOaHBiVmhQdnoydmw5TTB6bm9mMWZTbHQzN2tUN0JqQkN4enZIM1Vncng4OFRQcFROQnRKV0tUMEpFSlczRUVxOERyVHJrTjVlZ3gtUDRPRWdBTlozaUcwX0NFd2xYWkx0dFVfY052ZnliUTdIbHNXWE9ONVp5Y3pGSnBRek5PMDg0VFhKcDQ4VGEtcWJlZGg4UjJVU1g5LUxxNE9OZkFmczJ5TlJhdFk0Z2xpRkctMTh5WjdiRmJMSFdFc0VsQ1NuNk1GY0d6YjlkakpCVW56SzN2V1dFUGJPbUxnbk4zY0FWUF9NMWhfang2bmZBamtYWGZMNDdwaGtYRHM0aGpfRDVObXN2RmxDVUN5eFljSUVXVzRfbnJkUk8zbnVwMG1vN0VZa2U5dw?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "21 déc. 2026",
+    "source": "Le Monde",
+    "date": "24 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que l'on sait de la note de la Cour des comptes sur l'enseignement supérieur",
+    "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "18 déc. 2026",
+    "topic": "Santé et études",
+    "title": "\"On change les règles en cours de partie\" : à l'université Jean-Jaurès, les étudiants en L.AS perdent la moitié de leurs places en médecine après les blocages - France 3 Régions",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPYVp4ZTZkZU4zUTJ2Zk11dFZDR0E2RFd6OEpXY3BwelhfejZrQ1hIM0FudDdjN21CRFFidi1UX3podmFaOEZfSXRIVDB0ZnMxLXB5a2tSQTZ3bllneU94cnc3VnpmWG42SHJiRk9Xblg2T2hTODNnbkRvbUEzZ3Btam5oQUxiTDFJdEMwOGZtcER5b040RFB2am9feXFJVV9XdjAtajFNOUNaSVdtVGRSalBSSDdiMTNyMkJ6RmJnQWYwMkJnN3NGTENTSS1aSUV0RzdQcFI0aXNMOHFTWFc1TklaNU40cmx2MGdFdWtyeTd0V25HOTV5WG45T21uSEVyZkJ6Zmh6SkMtRWtnNVEyZ0JOc0tmdnJrUlZIS0NXV0hHWExRRktZdzBFbDdvUW44dFZ1ZnpZVENBbUExUlpvZUQ4QlBHd05jS1hxSHpZM2VLQnA0djNz?oc=5"
   },
   {
     "source": "Le Parisien Étudiant",
@@ -41,22 +49,6 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnE1eGdPVVpJSDZ4Zm1jbGtRQUt0eHVKbEpUclZoRzc1Y05TVUo5eWZyNUdGWjFpRElYaG55TU1KRW9wbzhMMFVLWVQ3cXJqNEt6OVUwTnpXWHhEaGR3YVhZdnQyQXRzd29KenZoM0VEZ0w3M2hQSW5VQlZ5S1Q0QlNpVUVISWR6MkI5VTB4TkRMc3VGNmxScV8tM2N1UmxHUGJGaDJ4TEhiR1VraHBHaWVNQTZGVlZ6dWRVdk5MNUI?oc=5"
   },
   {
-    "source": "Le Monde",
-    "date": "22 déc. 2026",
-    "topic": "Numérique et intelligence artificielle",
-    "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0hPX3dsNWt5MGluUHFVZDhISS1OUW9Idm5rYzEzNEFlQkJXaS1ha2RheWFWV3IyNzQ1YjVSOUZwdWtFVEg3OGdFVTNKTGhGcHFoQXNQYjR2ZU1hODJVM05aWDBCY2c5NjRCLUp0dFZMNlo1NGVVR0tLaVhqQTM3NXMxOF9jQmxQcHowbUtmQmdxWkpleFQ4Z1htS25CR3BScndpWGY4NHBBcF9yU3U3MGlQaDlEUC13SFJsT08zcFlwZXExd3VpQXFiYUl1WWwxTTdGRWYwNjBWMTNzdE9vV2d6ekQ4SUxBMnctZWlZNG5xUFV5ZEE?oc=5"
-  },
-  {
-    "source": "Sud Ouest",
-    "date": "22 déc. 2026",
-    "topic": "Santé et études",
-    "title": "Résumé - Conférence Sud Ouest « Santé mentale étudiante : comment rester attentifs et agir ensemble »",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajFqeGRpWi1HMi1sSFZEaGp5ZVFScy0xeXJ5VWlMQlNHUUFlalhuLUU0bHdsYUdVZDYyb1hHZjFobW96Vm40UE1xZUtKNjQ3UjE5QTBaS1pobXl3aFRfWUF6bUxvQnhvalp1T2JITU11Z3FQX24zX194UzRfY2ZEbmg0Q3dycUZBWk5sQ2xTVGthY3kteDlHd0hDejQ?oc=5"
-  },
-  {
     "source": "L'Étudiant",
     "date": "21 déc. 2026",
     "topic": "Alternance et apprentissage",
@@ -79,5 +71,13 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Vice-président étudiant, Romain Erapa est réélu pour deux ans au conseil d’administration de l’Université Caen Normandie",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcGlTVkVfZHZEQ0gxdzl4S0RYTkc1NTVGbXJ3WDdDRU14cW9IaWlOWHoxcnZMMmw0RjJFcVcxVk4tNndhNjJkc3VtcUlxUFZoLUgxREY1a1p0T21ubFhic1RiYWZ2N3NWVlFwSEk2RG9LR01jQkpJVFh6Z0dHUVZKNEdxUEpWV0JuX0d5ZnR2YXQ0a2o2Z3JBeGVmLXZTaklvRWdyYlZBd3RaRnM3LUY3dmM5dEdyZGJXS0NkcGROVDVtaC0xVTBhbEJ3M3ZETmtRckhjVjc4WXVicTdEbTl4YU5IX05tTXJhc0h1SWEwOXhYYS1OU3pZbG9JUnZtZ1FLeDU0enU1S2E0ZXdTQk1rUDNPMEdQdzBseDdTZmc1SS1sMW5maVRsb2ZHaw?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "21 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que l'on sait de la note de la Cour des comptes sur l'enseignement supérieur",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
   }
 ];
