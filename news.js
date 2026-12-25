@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-24T17:28:44.882Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-25T02:49:58.361Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -15,6 +15,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
+  },
+  {
+    "source": "Sud Ouest",
+    "date": "24 déc. 2026",
+    "topic": "Logement étudiant",
+    "title": "Logement étudiant : en Gironde, des appartements en colocation pour des jeunes investis dans le quartier",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWFic3BmNXU2aVpPbU85aHZnRXdkRjlpOENqT0p1clpHN0cyR3piY2ZBVEh2MWljOXo4aGhPZmFPWmFnNjlxRXIxUUZhLUI0QVB2dkx0UVFXXzV4NkI0Z1V4VG5SRTh6M1dPVUxNVGNTZ2t6RjlYTFJ5WFpsRVRsZ0Qzbk5KZzFLZG5fTWs0SEpYdGZuXzNJS2ktMzJ3SDQxRktGTlFEOTRya212Sm9hVG9rSk9WVGQ3Y05yWXRHcVpJc2c?oc=5"
   },
   {
     "source": "franceinfo",
@@ -39,14 +47,6 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Elle doit défaire ses tresses pour passer un examen d’entrée à l’université en Bolivie - Brut",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3VzMXlXamE1d2o5Z19kR3ZGSDZ4ZjhOOXBXMmVjUWdMUzBIV3lWUjlMNjhrZ08zN3l2UlhDTzYyTWhVa2tkZmVZY1dNUlp4RTVXWHpXaGY2VnI3UVRibWdUVUxfSWF6Rkx4dVY1OUxsNFdheTc3aFVHNVZsSDZPNFgyN1BUekd4czR0SUFtdlNfNVNlaC02M1pQY2NZVlcyaEJVMDRGRHdtNC15aExsZVlWMWJyWmVmZlROVVBLZnhsOTJ3V1ZpN0h3SlZwV21pX2RwVkMySQ?oc=5"
-  },
-  {
-    "source": "Les Échos",
-    "date": "21 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "A Courbevoie, une nouvelle résidence étudiante a ouvert ses portes",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnE1eGdPVVpJSDZ4Zm1jbGtRQUt0eHVKbEpUclZoRzc1Y05TVUo5eWZyNUdGWjFpRElYaG55TU1KRW9wbzhMMFVLWVQ3cXJqNEt6OVUwTnpXWHhEaGR3YVhZdnQyQXRzd29KenZoM0VEZ0w3M2hQSW5VQlZ5S1Q0QlNpVUVISWR6MkI5VTB4TkRMc3VGNmxScV8tM2N1UmxHUGJGaDJ4TEhiR1VraHBHaWVNQTZGVlZ6dWRVdk5MNUI?oc=5"
   },
   {
     "source": "L'Étudiant",
