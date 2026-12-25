@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-25T02:49:58.361Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-25T17:25:59.274Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Ouest-France",
@@ -25,20 +25,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWFic3BmNXU2aVpPbU85aHZnRXdkRjlpOENqT0p1clpHN0cyR3piY2ZBVEh2MWljOXo4aGhPZmFPWmFnNjlxRXIxUUZhLUI0QVB2dkx0UVFXXzV4NkI0Z1V4VG5SRTh6M1dPVUxNVGNTZ2t6RjlYTFJ5WFpsRVRsZ0Qzbk5KZzFLZG5fTWs0SEpYdGZuXzNJS2ktMzJ3SDQxRktGTlFEOTRya212Sm9hVG9rSk9WVGQ3Y05yWXRHcVpJc2c?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "18 déc. 2026",
-    "topic": "Santé et études",
-    "title": "\"On change les règles en cours de partie\" : à l'université Jean-Jaurès, les étudiants en L.AS perdent la moitié de leurs places en médecine après les blocages - France 3 Régions",
+    "source": "Le Parisien Étudiant",
+    "date": "25 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "« L’IA m’a beaucoup aidé » : avant les partiels, les étudiants se sentent livrés à eux-mêmes",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPYVp4ZTZkZU4zUTJ2Zk11dFZDR0E2RFd6OEpXY3BwelhfejZrQ1hIM0FudDdjN21CRFFidi1UX3podmFaOEZfSXRIVDB0ZnMxLXB5a2tSQTZ3bllneU94cnc3VnpmWG42SHJiRk9Xblg2T2hTODNnbkRvbUEzZ3Btam5oQUxiTDFJdEMwOGZtcER5b040RFB2am9feXFJVV9XdjAtajFNOUNaSVdtVGRSalBSSDdiMTNyMkJ6RmJnQWYwMkJnN3NGTENTSS1aSUV0RzdQcFI0aXNMOHFTWFc1TklaNU40cmx2MGdFdWtyeTd0V25HOTV5WG45T21uSEVyZkJ6Zmh6SkMtRWtnNVEyZ0JOc0tmdnJrUlZIS0NXV0hHWExRRktZdzBFbDdvUW44dFZ1ZnpZVENBbUExUlpvZUQ4QlBHd05jS1hxSHpZM2VLQnA0djNz?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSUZKc1hkbVdlWHNuVmhnUGVXSE4yemNzTjZrOXVPOU9WRThCRVgyYTdJOXp3WFROTGIxOG52eEprd0c2amNOX2lIc1dXYnVOODJkeUl1dGFUSW1aWklxVklqUDNCZm1teFZzSF8wZFNXZWFQaGFJOWhHczN2Q2tBalV6RVg0WUVsRjBVVmxHQ0NaNW5VQjBVckFtUHlDaGtRYTBPdjZaek5waHVnYWZKdXF4RkpZX3RtRmlvMXAwNzhYVnk0VWxPR2VoOTY5LTB6ZTlMMHhHTmplc21FVzNIMm5n?oc=5"
   },
   {
-    "source": "Le Parisien Étudiant",
-    "date": "22 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "« 200 euros de courses gratuites » : face à la précarité étudiante grandissante, un marché solidaire exceptionnel",
+    "source": "franceinfo",
+    "date": "21 déc. 2026",
+    "topic": "Numérique et intelligence artificielle",
+    "title": "Un étudiant reconstitue des documents liés à l'affaire Epstein grâce à l'IA",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNS0xQX1l6ZUJhelZjRmtOSHZlSzRQVGEtRlRpeURRSFA2cnlScUwzNkRPcHNaejFCUEYzV2ZBTXViTFdlbnRQYWM2eVRvZzFjdWFKSU5kenRPaldsajhBM1lwYmNfYlFweTBEQ0lmT0htYmM3R0dkMGhvVHJNSklZRjF1d2FDQU5uRklxWEExNHN5ZjY3bW4tVzZkYTB6aVhuY3h6WUZDSFhJNEZvQXlGNXVzWllOLTRwUFJqcEItZk9YWmU4b2g5czJ3d3I4al8xdVdHQTN4WGRaTVFCS3ZTMUx6WE52NThadGM1YkVNNTNMMWJ3OGRubDFjVUtoN1VCeXdyX1d3U3FON2JSLTVGT2RaMVY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX1J1SUd4Tm9TczAwQ2I5dDV0aWRFU1J5dzlfNHh4TG5JMjhuLU1EYWtXZElGY2FBb3hHUjBOT1FWQjdtYjFUNFpFZlVIejUtd3dVX2ctUDZRZ01kQWwyNEM3T0c5UXZnMElLVWtocEJQR1BHMFVORHJPM0MtbUdibmpKMzBpeUFkeDhyNUFOU1FzR2xaTVF3c3BwbVY4Q0twSTJ4d2FhdHEyNVRpMHZ6Ujg2aGtDclNXWENMbDFtMjUyUzEwTFJCNXVmaUtUWGVDcjdhSWZyVUI0cDZ4bnY2UndR?oc=5"
   },
   {
     "source": "Brut",
@@ -50,11 +50,11 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "L'Étudiant",
-    "date": "21 déc. 2026",
+    "date": "25 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "Nathan, en BTS Gestion forestière : \"Pour moi, il était essentiel d'être en alternance\"",
+    "title": "[Alternance] Serveur / Serveuse - Best Western Clermont Ferrand Centre Holiday Inn Clermont Ferrand",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0ZjN1N0MGdwWEM2STVaTmw1TW51TDhOY2ExQjd6YS0xWDZuSEhPN1hXVHhmSVg1TTFPQmRiVjkxTXBDcEtTcW1xSVlkeWNwT3BKOWsyTHIyazdaQ1VxdHBxNFJHN1ZoM0c5Z3pjVzZZREVSOC1pUTByMzNkREtHZGVGWkJZTVhHOVl6NVZGSlJlZ1FYMXVvZ0Nmblo5WmU4aHBKdHktZDA4TTItSmJFRzEtT3lId0hoNTloZXdsOU1fOTl5Vkc1Sw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUXh4aFBxNE41M200MFdETmtlS3IwbXQ1c0JKMmYza1NRaEhvX1hKWnNRSmdBU3padjZqN2ZnTkQ0RU5lYUJ0RVVyLVF1aEwtZXFWMlVYakhvVVFidnZINVR2bmtJVmdhajhJSHdUMkU5Z0pTRUh1S243RWVKcGhsQUl0MmZhNEpzVFdCN09rSkNFT1J0ZzFpOFFKYXZMa0hOSVNkWTdoczlENTJMenVIZ1lGZVdJanlSSUJ0WXdYQ1N3OE5zYjVfRUswdFlHM3V0SEFBSDFtYTlrcGxkMEdUY0N2QTR4TDI2ZlBJNVVJajNfWGloLVRKcVVUYnUxRDQ?oc=5"
   },
   {
     "source": "Le Figaro Étudiant",
