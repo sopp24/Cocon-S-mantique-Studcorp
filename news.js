@@ -1,13 +1,5 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-26T02:40:57.936Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-26T16:42:00.490Z";
 window.STUDCORP_WEEKLY_NEWS = [
-  {
-    "source": "Ouest-France",
-    "date": "23 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Au Campus 3 de l’Université de Caen Normandie, à Ifs, les étudiants ont réalisé une exposition sur la montée des eaux en BD",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOaHBiVmhQdnoydmw5TTB6bm9mMWZTbHQzN2tUN0JqQkN4enZIM1Vncng4OFRQcFROQnRKV0tUMEpFSlczRUVxOERyVHJrTjVlZ3gtUDRPRWdBTlozaUcwX0NFd2xYWkx0dFVfY052ZnliUTdIbHNXWE9ONVp5Y3pGSnBRek5PMDg0VFhKcDQ4VGEtcWJlZGg4UjJVU1g5LUxxNE9OZkFmczJ5TlJhdFk0Z2xpRkctMTh5WjdiRmJMSFdFc0VsQ1NuNk1GY0d6YjlkakpCVW56SzN2V1dFUGJPbUxnbk4zY0FWUF9NMWhfang2bmZBamtYWGZMNDdwaGtYRHM0aGpfRDVObXN2RmxDVUN5eFljSUVXVzRfbnJkUk8zbnVwMG1vN0VZa2U5dw?oc=5"
-  },
   {
     "source": "Le Monde",
     "date": "24 déc. 2026",
@@ -15,6 +7,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
+  },
+  {
+    "source": "Ouest-France",
+    "date": "23 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Au Campus 3 de l’Université de Caen Normandie, à Ifs, les étudiants ont réalisé une exposition sur la montée des eaux en BD",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOaHBiVmhQdnoydmw5TTB6bm9mMWZTbHQzN2tUN0JqQkN4enZIM1Vncng4OFRQcFROQnRKV0tUMEpFSlczRUVxOERyVHJrTjVlZ3gtUDRPRWdBTlozaUcwX0NFd2xYWkx0dFVfY052ZnliUTdIbHNXWE9ONVp5Y3pGSnBRek5PMDg0VFhKcDQ4VGEtcWJlZGg4UjJVU1g5LUxxNE9OZkFmczJ5TlJhdFk0Z2xpRkctMTh5WjdiRmJMSFdFc0VsQ1NuNk1GY0d6YjlkakpCVW56SzN2V1dFUGJPbUxnbk4zY0FWUF9NMWhfang2bmZBamtYWGZMNDdwaGtYRHM0aGpfRDVObXN2RmxDVUN5eFljSUVXVzRfbnJkUk8zbnVwMG1vN0VZa2U5dw?oc=5"
   },
   {
     "source": "Sud Ouest",
@@ -26,11 +26,19 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "Le Parisien Étudiant",
-    "date": "25 déc. 2026",
+    "date": "26 déc. 2026",
     "topic": "Aides et pouvoir d'achat",
     "title": "« L’IA m’a beaucoup aidé » : avant les partiels, les étudiants se sentent livrés à eux-mêmes",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSUZKc1hkbVdlWHNuVmhnUGVXSE4yemNzTjZrOXVPOU9WRThCRVgyYTdJOXp3WFROTGIxOG52eEprd0c2amNOX2lIc1dXYnVOODJkeUl1dGFUSW1aWklxVklqUDNCZm1teFZzSF8wZFNXZWFQaGFJOWhHczN2Q2tBalV6RVg0WUVsRjBVVmxHQ0NaNW5VQjBVckFtUHlDaGtRYTBPdjZaek5waHVnYWZKdXF4RkpZX3RtRmlvMXAwNzhYVnk0VWxPR2VoOTY5LTB6ZTlMMHhHTmplc21FVzNIMm5n?oc=5"
+  },
+  {
+    "source": "Le Figaro Étudiant",
+    "date": "26 déc. 2026",
+    "topic": "Santé et études",
+    "title": "Ingénieur chez Renault, il plaque tout pour traverser l'Atlantique à la voile : à 32 ans, Clément est étudiant en médecine",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3REloT1VsWkRJTWVQNjVERExQTkpVSUcxdWJNQTNyNmhqaGc5Y3ZIWHpiMFN2UFppZlRnQ29OZ3lTM0FPdDhZRS1EcUpBZEszVjFXbng4blplMEtLdHRMVnpJckp0WWtqVHE1c1d0YkRGYTJ3aUdPcDNzbzk?oc=5"
   },
   {
     "source": "franceinfo",
@@ -50,19 +58,11 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "L'Étudiant",
-    "date": "25 déc. 2026",
+    "date": "21 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "[Alternance] Serveur / Serveuse - Best Western Clermont Ferrand Centre Holiday Inn Clermont Ferrand",
+    "title": "L'annuaire des formations en alternance : explorez, comparez, choisissez votre avenir à Montbonnot-Saint-Martin (38) - Page 13",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUXh4aFBxNE41M200MFdETmtlS3IwbXQ1c0JKMmYza1NRaEhvX1hKWnNRSmdBU3padjZqN2ZnTkQ0RU5lYUJ0RVVyLVF1aEwtZXFWMlVYakhvVVFidnZINVR2bmtJVmdhajhJSHdUMkU5Z0pTRUh1S243RWVKcGhsQUl0MmZhNEpzVFdCN09rSkNFT1J0ZzFpOFFKYXZMa0hOSVNkWTdoczlENTJMenVIZ1lGZVdJanlSSUJ0WXdYQ1N3OE5zYjVfRUswdFlHM3V0SEFBSDFtYTlrcGxkMEdUY0N2QTR4TDI2ZlBJNVVJajNfWGloLVRKcVVUYnUxRDQ?oc=5"
-  },
-  {
-    "source": "Le Figaro Étudiant",
-    "date": "22 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Portes ouvertes formation : rendez-vous samedi 30 janvier 2027 sur le campus !",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRm9fai13eXRMWmFlRXNWWG1QaU9fMWpOMTVQOVlKOWRJbzh4bk5WTXlfcXRObThQSG5zamhoeVU3dWpjdHRWcUR4OTZKaG1VcVA2YWUyOWpYUFdfc0JKSW1zN2Z6ZDVneFlmTHViNnBmYmF4WlhwRG9CRm1La2NHT244djRZU2JfZnY1eElPUlEzQ1EwakRBN21tRC1RNGVNanlLRzNGbVZheTlvMDNEdUVBNG9CWnpobi1ydWpDNjJvZmVyX3c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXdLbVZXajIxVkJydmEtU3BVNGxYYmtwSG9IV3VZYmFLeWNZSDRoU3BJMzg5bWlIVE01bnRzSFoyS0w3clVFX1lkWWhrUjM1Tnhfc3RRSEpNenYzWUl0cjd4T0JMaHkyUXpKRHJQTUdxaWRqYldQQkg4MTdGYmM5TGVTMkpNcEg2Y0hadnJsOXR0WWdlTW4wQlMtQUVhOUFnWjktUF91aw?oc=5"
   },
   {
     "source": "Ouest-France",
