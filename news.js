@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-27T02:03:35.561Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-27T17:10:01.118Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Monde",
@@ -26,7 +26,7 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "Le Parisien Étudiant",
-    "date": "26 déc. 2026",
+    "date": "27 déc. 2026",
     "topic": "Aides et pouvoir d'achat",
     "title": "« L’IA m’a beaucoup aidé » : avant les partiels, les étudiants se sentent livrés à eux-mêmes",
     "summary": "",
@@ -39,6 +39,14 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "Ingénieur chez Renault, il plaque tout pour traverser l'Atlantique à la voile : à 32 ans, Clément est étudiant en médecine",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3REloT1VsWkRJTWVQNjVERExQTkpVSUcxdWJNQTNyNmhqaGc5Y3ZIWHpiMFN2UFppZlRnQ29OZ3lTM0FPdDhZRS1EcUpBZEszVjFXbng4blplMEtLdHRMVnpJckp0WWtqVHE1c1d0YkRGYTJ3aUdPcDNzbzk?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "27 déc. 2026",
+    "topic": "Stages et premier emploi",
+    "title": "Offre de Stage - Ingénieur d'Affaires - Ecole d'Ingénieur (6 mois) - Lyon, Auvergne-Rhône-Alpes, FRA - TerX",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2FOUElwQjhaQlk5YksyR083Umt2N3dOMXhzbWlkMkVXekZBcE0zMDZZMTZobmowYnFfcmRkbTdEdlVzNDJhZmpsOWhUYmowSGNIOEtxa1lsSm42LWJ1UXNVUXNlM25fOWJWQjNIeE1nUENzYUpsNWdjNDl6VTZEekpRa3RHYW9xSGRBaGRSbzNuaGoyNEp3eFFPTVE5cVViakV3alhnRksxRnkwTUE2RTZ1Q1VNWnNKVUR3Rll5TFY2R2FfZWhPT1FwTm5mQQ?oc=5"
   },
   {
     "source": "franceinfo",
@@ -57,27 +65,19 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3VzMXlXamE1d2o5Z19kR3ZGSDZ4ZjhOOXBXMmVjUWdMUzBIV3lWUjlMNjhrZ08zN3l2UlhDTzYyTWhVa2tkZmVZY1dNUlp4RTVXWHpXaGY2VnI3UVRibWdUVUxfSWF6Rkx4dVY1OUxsNFdheTc3aFVHNVZsSDZPNFgyN1BUekd4czR0SUFtdlNfNVNlaC02M1pQY2NZVlcyaEJVMDRGRHdtNC15aExsZVlWMWJyWmVmZlROVVBLZnhsOTJ3V1ZpN0h3SlZwV21pX2RwVkMySQ?oc=5"
   },
   {
-    "source": "L'Étudiant",
-    "date": "23 déc. 2026",
+    "source": "Les Échos",
+    "date": "22 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "Best Western Clermont Ferrand Centre - Alternance en cuisine Holiday Inn Clermont Ferrand",
+    "title": "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzRES0xYSEZvYzdaX285TmVzZjlyTzhOVXVjYUhUcEc3cExwMkFWQTIzby1IRzlmMWFnY1h2eTZURm9FZUJ2Q1ZaTldpbkpaZExHZmtCUmg4ZXMyTlFhdFZuVlRLZ1dSQTJFNC1faGJXZldIRlotV201WldiWUowWFUtVWx3SzI5M1B1a1kxYkd2bHY0Z3NMOHMybzFnWW1FblZRWlJmMU5XcGpPX3dlVGhmOVd5RGNaSXNxMVloa2lEQ3h2RlgtYnA0WDRhcDRYUDNlMjF2bnM1NThTN2xqN2tLclp0dFBSS09vQXo5TEc0ZGMyN1E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOR3hqVGtfLXVpN19sYjctNmVZaGJhUGVIM2xnd0t1RXdPbnRIX01OZzZnNnlybVYwV3NmcUh5cjMwSjNFdDRVNktfMjh3SlVMd2VSRTctRlYtMUFzVzdxTm1EbWc0cnVXWXUyNG1CTzNBU0hsbXZaWi1TZ0JPUEliZG9TZVA3Z3RWVk9zOTBDbnZmeUJYWmdLSTh2dzdQMU5fSVo2ZXBXM21iSEwxWV9PS0VwX3VRWTdUZjdNSjZQRUJ4SlpfRDZpVXVBWE5yX05qTng2alFKSHpCNUhQOTBzam55SnV0Y0pRXzB3c2l6aFg4cTVwRi0tcERvMk5fRGJQUEJ1TW5qNmdfb1hVSzM5cmFCS2xNYVNiNnhoX1ViMXVFVXZmeTBwUk01UlF1V2p6SExwVmViN2UzVmExX0l0UElWN0NRUQ?oc=5"
   },
   {
-    "source": "Ouest-France",
-    "date": "23 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Mortain-Bocage. Assemblée des étudiants Université Inter-Ages, Antenne du Mortainais - Infolocale",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPS0pvdUxoZ1NRNnE4N09XamJKYzhPd3lPZjVKczFzUFZRT01yLWhRNmQ5ZkFWcWYtVjc2TXRoM3h5cjJDaGJ4WTN4RFltRlJCYjRuanFMeEtEYzlJbEhzZ0NaNDNIaU8zSHgtNWFnV1RENjhndWt1MFNpeGtzeDBuZURJMWhBbUtVY00wc240TGoydmFuY2JGZnhNd2tkc3doVExNOXg2UWxrRW1wLTFsMzN3TGhtMzlNNzYtQXN3RGxNaEVMdmxDQzNNbjUyNTZUeUZqV19DcnNfd2Q3TmtIQnNqN19XU1g5YUhBbXlYQ3JWdlZzbzlGVTFCa3UxN2E0TDY1TTNWOWxsUzhDdFlPOXI4bW1WSUJwTlBPNW40ZHl0SWxQTExVTXBMZ1FwVDNtUEowc0YzRl84QnFSX0Z2ektyQXRkZkxhNm5PaTBzY2N1eGg5OWpyUDdIVTJCMXZKQjMyTXpFQm5DemJUdXpBMG42MDhIb3JWeEh1WVoyQjNzbTNaT1NfLUdJZlBiYzQ?oc=5"
-  },
-  {
-    "source": "Le Monde",
-    "date": "26 déc. 2026",
+    "source": "franceinfo",
+    "date": "27 déc. 2026",
     "topic": "Vie étudiante et campus",
-    "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+    "title": "En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWlFrUnYwbEk3YS1kRXZlSGpyYjAzZHZtUTJFc1RJdDFoS25XeUFBUl90QVFzeDBSMEpiQXViLUY4Vjl4NG8xQ2F5LUdiZGFyZk96N3RNS25wM25DNkhTTG9jQXd3a2R1MWUzSUN2cDBTaVE3cTJUU0dkNkdUUDBPbnEtSWl0VldCTmRLbk83R3IzY3BkMTdmeHFnTXdnQkI5NDVyLVZJRUdBQ3ZBZjR0VWZBMGtDaTV0YjU2UmN2Z0txbHVfaWpVcVlNT1ZIcDdBeGx1NnY3N05HdVZ3VXNicElENWY3WFVjYXp3OU9lYW5nbk0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNDFBU213dU1iQzVLWE4za3YyU0hvVlRoMVFnclVVZFFrNmtjYVJEaXhZRktJQ2VSX3lTOWtlblN1enhoaW9LYXdSUlgzZXFpaXB5R3JTR1owTmVQbGRCVGRXZGtNNHZ4YmZxZzFpTUxkU0J3STQxa1I2YVNWRGc5bVZMZ2t4NllTaWxiVEFhOFJnT2JCTjJ4cmEtdVBEeEttcE14OTMzUk9WcDZKbmUya2ZJMHN1Q2pTdEdOQlVld29MS3Q4aktsdVY4bVpXbG5YMVJqSEhWQWQyZF9DM2ZjbkZoRG1MWlJmWnhrcmstYmc4b1gwSG0xUnFVN0JGU1V4VUtaWEpFaU81c0twVTUyZ2Vn?oc=5"
   }
 ];
