@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-26T16:42:00.490Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-27T02:03:35.561Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Monde",
@@ -58,26 +58,26 @@ window.STUDCORP_WEEKLY_NEWS = [
   },
   {
     "source": "L'Étudiant",
-    "date": "21 déc. 2026",
+    "date": "23 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "L'annuaire des formations en alternance : explorez, comparez, choisissez votre avenir à Montbonnot-Saint-Martin (38) - Page 13",
+    "title": "Best Western Clermont Ferrand Centre - Alternance en cuisine Holiday Inn Clermont Ferrand",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXdLbVZXajIxVkJydmEtU3BVNGxYYmtwSG9IV3VZYmFLeWNZSDRoU3BJMzg5bWlIVE01bnRzSFoyS0w3clVFX1lkWWhrUjM1Tnhfc3RRSEpNenYzWUl0cjd4T0JMaHkyUXpKRHJQTUdxaWRqYldQQkg4MTdGYmM5TGVTMkpNcEg2Y0hadnJsOXR0WWdlTW4wQlMtQUVhOUFnWjktUF91aw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzRES0xYSEZvYzdaX285TmVzZjlyTzhOVXVjYUhUcEc3cExwMkFWQTIzby1IRzlmMWFnY1h2eTZURm9FZUJ2Q1ZaTldpbkpaZExHZmtCUmg4ZXMyTlFhdFZuVlRLZ1dSQTJFNC1faGJXZldIRlotV201WldiWUowWFUtVWx3SzI5M1B1a1kxYkd2bHY0Z3NMOHMybzFnWW1FblZRWlJmMU5XcGpPX3dlVGhmOVd5RGNaSXNxMVloa2lEQ3h2RlgtYnA0WDRhcDRYUDNlMjF2bnM1NThTN2xqN2tLclp0dFBSS09vQXo5TEc0ZGMyN1E?oc=5"
   },
   {
     "source": "Ouest-France",
     "date": "23 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Vice-président étudiant, Romain Erapa est réélu pour deux ans au conseil d’administration de l’Université Caen Normandie",
+    "topic": "Enseignement supérieur",
+    "title": "Mortain-Bocage. Assemblée des étudiants Université Inter-Ages, Antenne du Mortainais - Infolocale",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcGlTVkVfZHZEQ0gxdzl4S0RYTkc1NTVGbXJ3WDdDRU14cW9IaWlOWHoxcnZMMmw0RjJFcVcxVk4tNndhNjJkc3VtcUlxUFZoLUgxREY1a1p0T21ubFhic1RiYWZ2N3NWVlFwSEk2RG9LR01jQkpJVFh6Z0dHUVZKNEdxUEpWV0JuX0d5ZnR2YXQ0a2o2Z3JBeGVmLXZTaklvRWdyYlZBd3RaRnM3LUY3dmM5dEdyZGJXS0NkcGROVDVtaC0xVTBhbEJ3M3ZETmtRckhjVjc4WXVicTdEbTl4YU5IX05tTXJhc0h1SWEwOXhYYS1OU3pZbG9JUnZtZ1FLeDU0enU1S2E0ZXdTQk1rUDNPMEdQdzBseDdTZmc1SS1sMW5maVRsb2ZHaw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPS0pvdUxoZ1NRNnE4N09XamJKYzhPd3lPZjVKczFzUFZRT01yLWhRNmQ5ZkFWcWYtVjc2TXRoM3h5cjJDaGJ4WTN4RFltRlJCYjRuanFMeEtEYzlJbEhzZ0NaNDNIaU8zSHgtNWFnV1RENjhndWt1MFNpeGtzeDBuZURJMWhBbUtVY00wc240TGoydmFuY2JGZnhNd2tkc3doVExNOXg2UWxrRW1wLTFsMzN3TGhtMzlNNzYtQXN3RGxNaEVMdmxDQzNNbjUyNTZUeUZqV19DcnNfd2Q3TmtIQnNqN19XU1g5YUhBbXlYQ3JWdlZzbzlGVTFCa3UxN2E0TDY1TTNWOWxsUzhDdFlPOXI4bW1WSUJwTlBPNW40ZHl0SWxQTExVTXBMZ1FwVDNtUEowc0YzRl84QnFSX0Z2ektyQXRkZkxhNm5PaTBzY2N1eGg5OWpyUDdIVTJCMXZKQjMyTXpFQm5DemJUdXpBMG42MDhIb3JWeEh1WVoyQjNzbTNaT1NfLUdJZlBiYzQ?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "21 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que l'on sait de la note de la Cour des comptes sur l'enseignement supérieur",
+    "source": "Le Monde",
+    "date": "26 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVVBOZ0c5eGhnLUdKaUVoUnVxSFFsRV9OSTlvazhIbXJuOVVCT1RoYkVXTkVQUWdEeHM3R0NKV3lXWjJTWFpJTllZU2JmSE1vck1YOEVVQnhNNkRZNWpsZVBoWVVhZzUwZGNmTUd4by1JbW44V3hWRXMyYmp4RE9uaUE5Sm5wbWFOeHFSMWV5RlpWdG94cHRUTmhZWGdCOTM1SmlRcWlzcFNnVTd2eHozMUMwZ2Jjak5xRjRnc2N1bC1HYk1jYnBpaUFtSm1QSEhVRllUU3kxYmlZaGVoOU1Pa1d2RmQ2cEd4dWktNDJHRXpjcGxxaUYwV1F3VzVkdFZkN0tQREN1X3N0V1JjRDFnM1JiUUJNcTNVUnNFNUZvZkMzRXZEc1Z2dTljMkdpRXNURFZDTFA0NndxN1VH?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWlFrUnYwbEk3YS1kRXZlSGpyYjAzZHZtUTJFc1RJdDFoS25XeUFBUl90QVFzeDBSMEpiQXViLUY4Vjl4NG8xQ2F5LUdiZGFyZk96N3RNS25wM25DNkhTTG9jQXd3a2R1MWUzSUN2cDBTaVE3cTJUU0dkNkdUUDBPbnEtSWl0VldCTmRLbk83R3IzY3BkMTdmeHFnTXdnQkI5NDVyLVZJRUdBQ3ZBZjR0VWZBMGtDaTV0YjU2UmN2Z0txbHVfaWpVcVlNT1ZIcDdBeGx1NnY3N05HdVZ3VXNicElENWY3WFVjYXp3OU9lYW5nbk0?oc=5"
   }
 ];
