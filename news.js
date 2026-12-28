@@ -1,12 +1,20 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-28T02:28:57.765Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-28T21:14:46.582Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Monde",
-    "date": "24 déc. 2026",
+    "date": "28 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
+    "title": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU05RRUJkaExyVmRrTU1wUFUyb2RldVFGLWwzSS1aZktMelF4ODlhQVZXUGpDeGlkOEFzTkxSaFhqWk5TaGlULU1pMXlxTHlqSDQyTGlHbk9qMHpxQlBWTVVpV0hjN3cxZWRzTnQ2N0NmaS1HNnBGQ25aMWpNSzB1NFEtQW1US09KQXdDSXpuR3Z0aEhsODM2d3Zsd2wzZXlxbVJ2NXN0LXpZN2tuUUs3blJuZTMycXRkdjFzWWhCM2JuUENnVWlhdjhZMHJVSTZkcFU2Um8yT1IyU1VraHpJdzZWb3hTRVU?oc=5"
+  },
+  {
+    "source": "Le Figaro Étudiant",
+    "date": "28 déc. 2026",
+    "topic": "Examens et droits étudiants",
+    "title": "Cet étudiant obtient 13,73/20 à son examen mais l'université lui attribue un zéro pour absence injustifiée",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZUE4T3NvczhRcG8wWG8zRW1xNTd0dVJTT2NYQkZiZUZvaGJSVVc5TW96TEg2U0s3QTRKSVBRSzdnZDhNZ2xnU2hVMjcwbV9QM0x5OHEtTUk4NEFoUDQxQ004RmhnemtWZlpYSmpaV2x3N3U5end3?oc=5"
   },
   {
     "source": "Ouest-France",
@@ -33,51 +41,43 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSUZKc1hkbVdlWHNuVmhnUGVXSE4yemNzTjZrOXVPOU9WRThCRVgyYTdJOXp3WFROTGIxOG52eEprd0c2amNOX2lIc1dXYnVOODJkeUl1dGFUSW1aWklxVklqUDNCZm1teFZzSF8wZFNXZWFQaGFJOWhHczN2Q2tBalV6RVg0WUVsRjBVVmxHQ0NaNW5VQjBVckFtUHlDaGtRYTBPdjZaek5waHVnYWZKdXF4RkpZX3RtRmlvMXAwNzhYVnk0VWxPR2VoOTY5LTB6ZTlMMHhHTmplc21FVzNIMm5n?oc=5"
   },
   {
-    "source": "Le Figaro Étudiant",
-    "date": "26 déc. 2026",
-    "topic": "Santé et études",
-    "title": "Ingénieur chez Renault, il plaque tout pour traverser l'Atlantique à la voile : à 32 ans, Clément est étudiant en médecine",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3REloT1VsWkRJTWVQNjVERExQTkpVSUcxdWJNQTNyNmhqaGc5Y3ZIWHpiMFN2UFppZlRnQ29OZ3lTM0FPdDhZRS1EcUpBZEszVjFXbng4blplMEtLdHRMVnpJckp0WWtqVHE1c1d0YkRGYTJ3aUdPcDNzbzk?oc=5"
-  },
-  {
-    "source": "Brut",
-    "date": "22 déc. 2026",
-    "topic": "Examens et droits étudiants",
-    "title": "Elle doit défaire ses tresses pour passer un examen d’entrée à l’université en Bolivie - Brut",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3VzMXlXamE1d2o5Z19kR3ZGSDZ4ZjhOOXBXMmVjUWdMUzBIV3lWUjlMNjhrZ08zN3l2UlhDTzYyTWhVa2tkZmVZY1dNUlp4RTVXWHpXaGY2VnI3UVRibWdUVUxfSWF6Rkx4dVY1OUxsNFdheTc3aFVHNVZsSDZPNFgyN1BUekd4czR0SUFtdlNfNVNlaC02M1pQY2NZVlcyaEJVMDRGRHdtNC15aExsZVlWMWJyWmVmZlROVVBLZnhsOTJ3V1ZpN0h3SlZwV21pX2RwVkMySQ?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "21 déc. 2026",
-    "topic": "Numérique et intelligence artificielle",
-    "title": "Un étudiant reconstitue des documents liés à l'affaire Epstein grâce à l'IA",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX1J1SUd4Tm9TczAwQ2I5dDV0aWRFU1J5dzlfNHh4TG5JMjhuLU1EYWtXZElGY2FBb3hHUjBOT1FWQjdtYjFUNFpFZlVIejUtd3dVX2ctUDZRZ01kQWwyNEM3T0c5UXZnMElLVWtocEJQR1BHMFVORHJPM0MtbUdibmpKMzBpeUFkeDhyNUFOU1FzR2xaTVF3c3BwbVY4Q0twSTJ4d2FhdHEyNVRpMHZ6Ujg2aGtDclNXWENMbDFtMjUyUzEwTFJCNXVmaUtUWGVDcjdhSWZyVUI0cDZ4bnY2UndR?oc=5"
-  },
-  {
     "source": "L'Étudiant",
-    "date": "23 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "Best Western Clermont Ferrand Centre - Alternance en cuisine Holiday Inn Clermont Ferrand",
+    "date": "28 déc. 2026",
+    "topic": "Stages et premier emploi",
+    "title": "Offre de Stage - Ingénieur d'Affaires - Ecole d'Ingénieur (6 mois) - Lyon, Auvergne-Rhône-Alpes, FRA - TerX",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzRES0xYSEZvYzdaX285TmVzZjlyTzhOVXVjYUhUcEc3cExwMkFWQTIzby1IRzlmMWFnY1h2eTZURm9FZUJ2Q1ZaTldpbkpaZExHZmtCUmg4ZXMyTlFhdFZuVlRLZ1dSQTJFNC1faGJXZldIRlotV201WldiWUowWFUtVWx3SzI5M1B1a1kxYkd2bHY0Z3NMOHMybzFnWW1FblZRWlJmMU5XcGpPX3dlVGhmOVd5RGNaSXNxMVloa2lEQ3h2RlgtYnA0WDRhcDRYUDNlMjF2bnM1NThTN2xqN2tLclp0dFBSS09vQXo5TEc0ZGMyN1E?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "27 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMzFWbE5JZzhDaThEaEx1M2RCWF9sWVdLeDdMQVA4OTFkM1F2M3pybC1fN3ctSzJEZlIxaHhReHhzVk90VzZGcEFLSjEyNVg0NHVkY1dEYlU5eTlPRVMyTmFEQnJubW14ZGdaLU9TSUY5WEZwTzJGdk9waXJNMTA2MFAxXy1wYnlSYXF0aUZJdkFPUkZlWUlLcTZRUkc3UE5UQk1qT0lIVzIwcUZBX2ZfQnJUdVJoUDh4UW55WkxWUzF0Nmc4SVJIbnZmQVRqX2tMdkgwZnpXd09UMHpRRm9tYWVjWmVVcGd0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2FOUElwQjhaQlk5YksyR083Umt2N3dOMXhzbWlkMkVXekZBcE0zMDZZMTZobmowYnFfcmRkbTdEdlVzNDJhZmpsOWhUYmowSGNIOEtxa1lsSm42LWJ1UXNVUXNlM25fOWJWQjNIeE1nUENzYUpsNWdjNDl6VTZEekpRa3RHYW9xSGRBaGRSbzNuaGoyNEp3eFFPTVE5cVViakV3alhnRksxRnkwTUE2RTZ1Q1VNWnNKVUR3Rll5TFY2R2FfZWhPT1FwTm5mQQ?oc=5"
   },
   {
     "source": "Libération",
-    "date": "27 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "En Serbie, le candidat Radomir Saicic scelle la victoire de la Liste étudiante",
+    "date": "28 déc. 2026",
+    "topic": "Formations et admissions",
+    "title": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZjAxdE91cUd6QUZwNXB4eWlKMGFoalc1WUlBbVhKV0lYaGJldkxqd3JnajZDRldJa1VnWWlQQm5LcTVpUFVKN3d5NlYtMUtULVF4dktFZDJwOWZBYWdWQmtHaVFNRXVLWVplbGZzRGR5T3phQkQzWEU2WC1USnhacFRqOVlOcWRyWENGN09qdTBKMG1BZW5BQnlwT3NaTTZNRkN6MFZTSzQ3ZXN4TlhxZ2FsblBSODVQWVBwRjVkeHdCVzJuUDJzWm9QU09wTE9lemo3eFdQY0tPei1LbWktSGRpN2dCT3Q0SjhoNjVMeDJzRGM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2NibWN6VU9EQVVXSk5mS0lSZU50aWQ1YUtLTWJORkdLOUkxYmw5SzFvMUo2R1BoYm1HMngzYjhpUlVxb0dzQWxEN1QyQ2RzdFI3cHRVQXBKaXl0V2t0LWpxSzBKdlV1SFBnOUtJMUk0R2RxRXQ1ZmY3WkxtMnZiWXZSUXdMR2VPWjdfODlld0FtVXlSa3BUVmZIRk5WR3Q4dHhrblRTYTZJb0x3SE53T1BmTDZ3aDB6Vi1rTWFxdDB5MXUtQjVjeVJIU3U3M2V0aTlTdUx5M2stTGlVM2xF?oc=5"
+  },
+  {
+    "source": "Les Échos",
+    "date": "22 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOR3hqVGtfLXVpN19sYjctNmVZaGJhUGVIM2xnd0t1RXdPbnRIX01OZzZnNnlybVYwV3NmcUh5cjMwSjNFdDRVNktfMjh3SlVMd2VSRTctRlYtMUFzVzdxTm1EbWc0cnVXWXUyNG1CTzNBU0hsbXZaWi1TZ0JPUEliZG9TZVA3Z3RWVk9zOTBDbnZmeUJYWmdLSTh2dzdQMU5fSVo2ZXBXM21iSEwxWV9PS0VwX3VRWTdUZjdNSjZQRUJ4SlpfRDZpVXVBWE5yX05qTng2alFKSHpCNUhQOTBzam55SnV0Y0pRXzB3c2l6aFg4cTVwRi0tcERvMk5fRGJQUEJ1TW5qNmdfb1hVSzM5cmFCS2xNYVNiNnhoX1ViMXVFVXZmeTBwUk01UlF1V2p6SExwVmViN2UzVmExX0l0UElWN0NRUQ?oc=5"
+  },
+  {
+    "source": "Le Monde",
+    "date": "24 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
+  },
+  {
+    "source": "Le Parisien Étudiant",
+    "date": "28 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "REVIVAL THE 90' - CASA LOCA - Paris, 75004 - Sortir à Paris - Le Parisien Etudiant",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUZya1hxX0hKbVNvVU85ak12VXVVc25VMEJwQVp5YTd1UW9UYUFSUU5mNW5ZVnlVMVhvaThmS2wtZE5wejhYYjkzNTZ1cS00SzJNQmZJbi05VVV5cHFIb2M0X3NzbXBKR0w5T3JtUkZPNHVSQ1AzWmkxZ3dhVTRYUTlmcFU4RU5V?oc=5"
   }
 ];
