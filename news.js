@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-29T04:29:51.819Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-29T18:22:52.916Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Le Monde",
@@ -20,33 +20,49 @@ window.STUDCORP_WEEKLY_NEWS = [
     "source": "L'Étudiant",
     "date": "29 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "Annuaire des formations en alternance de l'enseignement supérieur de type : École d'art",
+    "title": "Annuaire des formations en alternance de l'enseignement supérieur de type : Organisme d'enseignement à distance",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHJLVjh5T0lEVTdyNTZvLXBKUGFHLVpVaEd5SWtLZUYyYWdROUQtR3k0TURGaWxGNnVjbHZudWpyY1VycTlWdzdHNm9xMWNQYWhxeHdRazM2TGdVQXNiZTZLamdZd1hFaF9OTGR0SndEazRfMzBTRHlaNTlITlItYmhyY2twZ2xpTDdTUHd3akdxeGNzMERmUTVfN1A?oc=5"
-  },
-  {
-    "source": "Ouest-France",
-    "date": "23 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Au Campus 3 de l’Université de Caen Normandie, à Ifs, les étudiants ont réalisé une exposition sur la montée des eaux en BD",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOaHBiVmhQdnoydmw5TTB6bm9mMWZTbHQzN2tUN0JqQkN4enZIM1Vncng4OFRQcFROQnRKV0tUMEpFSlczRUVxOERyVHJrTjVlZ3gtUDRPRWdBTlozaUcwX0NFd2xYWkx0dFVfY052ZnliUTdIbHNXWE9ONVp5Y3pGSnBRek5PMDg0VFhKcDQ4VGEtcWJlZGg4UjJVU1g5LUxxNE9OZkFmczJ5TlJhdFk0Z2xpRkctMTh5WjdiRmJMSFdFc0VsQ1NuNk1GY0d6YjlkakpCVW56SzN2V1dFUGJPbUxnbk4zY0FWUF9NMWhfang2bmZBamtYWGZMNDdwaGtYRHM0aGpfRDVObXN2RmxDVUN5eFljSUVXVzRfbnJkUk8zbnVwMG1vN0VZa2U5dw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEpxNjZ2QmlXR1RCOElxcjUxREFjeXpnQWdzLXdGdDNTZl9zbVo2eGkxRFFpdG0xSHpyM3RaVGVfc3R0VTZkelo4N3lwTlhWZ19JcHE2WS0zZ1ZZLXlNY1QxdmxkV2ZtUWMtTU8wcU04ZUJ2N2I5bndxemJpSUZTdm1ZWFpLZllaQXExZHd5R19wM3E0eE1ZV1U3ODEtTHJ3eWQ3NHpYTnRVSTFfakZlTE5KZng4c0NYdDk5WlBB?oc=5"
   },
   {
     "source": "Sud Ouest",
-    "date": "24 déc. 2026",
+    "date": "29 déc. 2026",
     "topic": "Logement étudiant",
-    "title": "Logement étudiant : en Gironde, des appartements en colocation pour des jeunes investis dans le quartier",
+    "title": "Aide personnalisée au logement : le durcissement des règles va concerner 150 000 étudiants en 2027",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWFic3BmNXU2aVpPbU85aHZnRXdkRjlpOENqT0p1clpHN0cyR3piY2ZBVEh2MWljOXo4aGhPZmFPWmFnNjlxRXIxUUZhLUI0QVB2dkx0UVFXXzV4NkI0Z1V4VG5SRTh6M1dPVUxNVGNTZ2t6RjlYTFJ5WFpsRVRsZ0Qzbk5KZzFLZG5fTWs0SEpYdGZuXzNJS2ktMzJ3SDQxRktGTlFEOTRya212Sm9hVG9rSk9WVGQ3Y05yWXRHcVpJc2c?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeGwtdmp6QVVFTTdJRjY0UkUtcWhfdlo5MmlTQXVzUXhmZ3BsWE5ZUXFxeXVFSFEyR3JJV2xUTjhiMWtwRXpXZTI4OFp5THd1ZjNoOUZOdTVST2paZzRrYzlpNGFVOVAzRHhOVFY5OFAtWEF1TDNfd1BhMXhuRHlhLU8zamRPeC1vNmxRekdWMXpkRGFZd0czMTd6WVJPVEstb2ZYcWNiNFJsWllQcDhpNUhpcjVPcG5tNnlraFpDckEwbExZVnk3MEp2MzZfNm9od1JrRGd6NGxya2lLOS1HYW13Yw?oc=5"
   },
   {
     "source": "Le Parisien Étudiant",
-    "date": "25 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "« L’IA m’a beaucoup aidé » : avant les partiels, les étudiants se sentent livrés à eux-mêmes",
+    "date": "29 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Il sauve deux personnes du feu dans les Côtes-d’Armor : Jordan, étudiant camerounais de 26 ans, décoré par la ville de Saint-Brieuc",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSUZKc1hkbVdlWHNuVmhnUGVXSE4yemNzTjZrOXVPOU9WRThCRVgyYTdJOXp3WFROTGIxOG52eEprd0c2amNOX2lIc1dXYnVOODJkeUl1dGFUSW1aWklxVklqUDNCZm1teFZzSF8wZFNXZWFQaGFJOWhHczN2Q2tBalV6RVg0WUVsRjBVVmxHQ0NaNW5VQjBVckFtUHlDaGtRYTBPdjZaek5waHVnYWZKdXF4RkpZX3RtRmlvMXAwNzhYVnk0VWxPR2VoOTY5LTB6ZTlMMHhHTmplc21FVzNIMm5n?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQaFRvUVFxcmU0U2g0U3YtUktxdDZnYUhNdFR4N2VfYVpjY2dWNDhKYThwZms1blI3MHdvUTU5V21LMHZDMmdQUVlOOVYwUGJidUx6Z05ucjdIaUlJbTgtZkN3M2ZwcGVlM09sZVRQZU5sNVFoTmx2UlRuQl8tTjNZckRORUNfbnhRYlFFRGdmRmhvZVZaNHZxd2Q0czF5c0tyWHQ3VmdNWnFRQWdCWGhWMFdIcDZrMnpuN3Z3R0RtUmlJbXkzVlF1WUhUVWtvVnE5Ymp1LTAtU1d2Z2QwYWhkWlFnbmtSdm9RWWRXa0dTTUpTbHBwbHNZTDlGbVZHczZndjJkcmRGRWxyMGt2WHhRRnFmdG9yUXRQOERJcFhrQ3kzR215bC1QWDdCX1h1WjhX?oc=5"
+  },
+  {
+    "source": "Ouest-France",
+    "date": "29 déc. 2026",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "Budget 2027 : suppression du cumul entre les APL pour les étudiants et un avantage fiscal pour leurs parents",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPN0FTYzhVclFtQ1FKUWI3ZXl5U3lKZWxER0dybjZ1MVR2M2VvVDhJNHVYQTBGUkRGbUFYLUJ4RmVpOTl2OE5BSkxzVERrSnEwYWZJbXFtMG96ZWV3Mm9IVTh4Rm9xdl90Vkp2UDF1VzVwQ1V0T0lRZldLZlNlRTloQW5reDlGVWJIU2R3bnZ5VElnQWJvdGtjeVkxREFrQTJ3VDZXaEdfOTBfQUYzU1hXWjJFb0FzUFJvb0FHN0ZHT2JST091dW9BRWxtZkVfRGxUMi1oSWlDSUtlMzY0SmxnSG1QdjNNUUUtZ0xvSExxYTBzUkVla2QxMGhQTE5jUFVVZk90RXVoWlI0Znp6MnNsS0gybXBPV1lfUWp0VVA0RWlGMXRWNXV5N0V3?oc=5"
+  },
+  {
+    "source": "Libération",
+    "date": "28 déc. 2026",
+    "topic": "Formations et admissions",
+    "title": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2NibWN6VU9EQVVXSk5mS0lSZU50aWQ1YUtLTWJORkdLOUkxYmw5SzFvMUo2R1BoYm1HMngzYjhpUlVxb0dzQWxEN1QyQ2RzdFI3cHRVQXBKaXl0V2t0LWpxSzBKdlV1SFBnOUtJMUk0R2RxRXQ1ZmY3WkxtMnZiWXZSUXdMR2VPWjdfODlld0FtVXlSa3BUVmZIRk5WR3Q4dHhrblRTYTZJb0x3SE53T1BmTDZ3aDB6Vi1rTWFxdDB5MXUtQjVjeVJIU3U3M2V0aTlTdUx5M2stTGlVM2xF?oc=5"
+  },
+  {
+    "source": "L'Étudiant",
+    "date": "29 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "Annuaire des formations en alternance de l'enseignement supérieur de type : École d'art",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHJLVjh5T0lEVTdyNTZvLXBKUGFHLVpVaEd5SWtLZUYyYWdROUQtR3k0TURGaWxGNnVjbHZudWpyY1VycTlWdzdHNm9xMWNQYWhxeHdRazM2TGdVQXNiZTZLamdZd1hFaF9OTGR0SndEazRfMzBTRHlaNTlITlItYmhyY2twZ2xpTDdTUHd3akdxeGNzMERmUTVfN1A?oc=5"
   },
   {
     "source": "Le Figaro Étudiant",
@@ -57,27 +73,11 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWW9yMVhRdjFJVmhobjhCMlowSTdtakhSc0ZrbEIyWFJnb3Z3QkNRRl9aYWstSlUwcGdZZUYxUlAzcTBYbkVsTlI0MS1BdEVrRGZLa0JrQXNzZGhSNWEwRTU3M19xRnhIS2pLeExMbjJCVldsV2lKR1J3NHpCR2lJV21ocw?oc=5"
   },
   {
-    "source": "Le Monde",
-    "date": "24 déc. 2026",
+    "source": "France 24",
+    "date": "29 déc. 2026",
     "topic": "Enseignement supérieur",
-    "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
+    "title": "\"Recentrage\" des APL : 150.000 étudiants concernés par le durcissement des règles",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
-  },
-  {
-    "source": "Ouest-France",
-    "date": "28 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "L’édition 2027 du carnaval étudiant de Caen sera placée sous le signe de la naissance de Guillaume le Conquérant",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxORS1hREZSODZjNnY5dnY2QkdqRURWWmJaTmFZSWdrV043VjFXdnU5MmF3bGNNZnM4NE1lNHJsWlNvcVhOTEZycV9SYlh5ZHRQaE5XblpZYXBTUHd4VXlfX09wekxPdl9raWh4bkxIM2xJNUYwLThEWlJhQW1EbVpIbUpjR1NLV2tob05xWVBwNk1TendCTHZoQlpYRnJkbmd2QnNiSjYtZEMzSC1sX1I4dE1tTXhJWnBwYTNsTXRGV0wxY09sWUlPNUtNeER6Zm1yUFI5TjVBczVLekUzRTJubF9kZFY3V3N2emx5cWU3YWJqRUd0RDl2d182SFNBbVFJNXo2eTFmb28yZ3EzaVZ6V1VOWUJmcXk5aWhBSGFIY2pJZ0l0dmlySnozZHlsdndtLUItNGpuTWFGcjNmcnYtc1pZQjBYQQ?oc=5"
-  },
-  {
-    "source": "franceinfo",
-    "date": "28 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnlzN1JNblpXQXk2d0ZWS1BadmxCREwtWnJuLXhXYi1nT2lFT25ZSy1uMXlrZ1NLellNWEs2cjR3QlRwcmhMUGhYVDdtY014YVNVZ0FkaFF2M3c1b0FYdUhvaE0ybFE3QkdIYm41ODFoTVN5TVRadFhhM0syZzRZYV8zQk1CYTU1bERMMUhXVnhHaEFhekY0WXp2NmRvdlM0YzFWWUpFRS1aMUY2RzEyYUxLTTJKdFYxQXBKTy02MS1yamw3Tl9PczBmY3dIQnhmSHhXUHJmZHhSZ2hDUkFzajVVdWtTQlVQUGlwNEtiVG1ibEc2QTk4Z1pvZmUxeW9RcXB6My1HbVVBTTN2X1BPbEcyY1piYTdJQi1ESWlxb3ZFaTd4ZHRRczVVSVFpNG81?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV0VlM1FORWdHdEtlcUVVQlFRd2RBOFVvNGlMa0NWQll1Tm51UERsLThjMFE1QlljaWZVYk9sWHV2ekJaNjhGZnlEZlBVc0FGTWFCX3lId2drQzNGWVlPYXF4OXJBOUMzRENfOW1iUzZLYlNfcVF2Nkx3SHEzNDVUY3NtRk5uZHFZb0p4dFJJZlgtV3YyNXNoRk1BWWRReThyejRRaVFva0pJeXBTUHotZG5UYXc2SXhxVGhvd2hBb3JMblhtODUteVduMUdnaXhBWlZxZ1BLWW10Z2VHU0E?oc=5"
   }
 ];
