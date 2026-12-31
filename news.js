@@ -1,20 +1,20 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-31T03:13:34.935Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2026-12-31T18:18:15.390Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
-    "source": "Le Monde",
-    "date": "28 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+    "source": "Mediapart",
+    "date": "31 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "MOUVEMENT ÉTUDIANT : LETTRE OUVERTE À LA PRÉSIDENTE DE L'UNIVERSITÉ PARIS NANTERRE - Le Club de Mediapart",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU05RRUJkaExyVmRrTU1wUFUyb2RldVFGLWwzSS1aZktMelF4ODlhQVZXUGpDeGlkOEFzTkxSaFhqWk5TaGlULU1pMXlxTHlqSDQyTGlHbk9qMHpxQlBWTVVpV0hjN3cxZWRzTnQ2N0NmaS1HNnBGQ25aMWpNSzB1NFEtQW1US09KQXdDSXpuR3Z0aEhsODM2d3Zsd2wzZXlxbVJ2NXN0LXpZN2tuUUs3blJuZTMycXRkdjFzWWhCM2JuUENnVWlhdjhZMHJVSTZkcFU2Um8yT1IyU1VraHpJdzZWb3hTRVU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0tNeVpKZVJxN0c3S1YtVmFjcXJmaW1QZ2lMUzJ6RGhVLVZUdEdTdHBuVzhpUFZUTFI5Q2lzYldhN29pOEJ6Y0VVZlp6SEoxbVlzYTdrMk1UVFhUeVZOeEpmcUo4bTdCQzljd1NpSEdETTJXYkltckFzWC1GcGN2U2RkakFfSFBrSk90c29YNi10LU93bFdpMV9qNEFSVUtMZlFYVDR0Z3VDdlFSdHdyREg4bjE4MURNSnU3d2NiZEQ?oc=5"
   },
   {
-    "source": "L'Étudiant",
-    "date": "30 déc. 2026",
-    "topic": "Alternance et apprentissage",
-    "title": "Annuaire des établissements en alternance de l'enseignement supérieur de type : École de journalisme",
+    "source": "Libération",
+    "date": "31 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUxYSVBsWDRRTElPNTM2VlJwS0Y0c2YzTHNUMVhkU29XdHFBY0xIUlc1T3NJeTBTZjBSQWxEdjRyU041aWcycDRQNTUwQVhqLUFveWdoQmp3NUpJbHZBS3hQU2F6SkgzenQybzNXSUlMRTU0dGF2U3Bkb1ZnWlpJNXhNNHU4SEFqNkFiTFZjVm9QZE5fNFR4NWRkb0VRTnhyTjRSckYxYVlReXJBWFpZ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOaGtNRTViSlU1MmxGTlcyVmV4enlDT3ZwWC1UekVqVTd3aHFFX0drZW5qODRydzY1dXhwUUwtS09oRXN4S1o3M1ZTQjF5RWNnNXk1c29SLVBMd2NWeGoyNGx5b29kZjBkRmJfRm5IYzFxVHJ4NEw2WXQwdlk1ZE8wNERiWGowN3BaLUVRNlA3ZXBMVTJJR3VsMDV3VzNqV184SVVSTzRzSXQ4MzRLTXMyNTR0Mk1XUEZFVHNVY0tSOUtXU2ppNkRqZ0JHLVgzbHhqU2V0cUtzc2w1bHhkM3FzVjlwMEoxajJ3dnRycTVpdEw0T0VUOE9HZ2xYU1ZoMktUdW9YQzVZbWpLTnYwbEVkNm1NSEstQ3pFZG1GaDlnTVdlRXphdXpadXNEZnNMU0kyNVE?oc=5"
   },
   {
     "source": "Le Figaro Étudiant",
@@ -25,20 +25,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZUE4T3NvczhRcG8wWG8zRW1xNTd0dVJTT2NYQkZiZUZvaGJSVVc5TW96TEg2U0s3QTRKSVBRSzdnZDhNZ2xnU2hVMjcwbV9QM0x5OHEtTUk4NEFoUDQxQ004RmhnemtWZlpYSmpaV2x3N3U5end3?oc=5"
   },
   {
-    "source": "Le Parisien Étudiant",
-    "date": "31 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "GERYY - Salle des tournelles - Saint-Mard, 77230 - Sortir à Saint-Mard - Le Parisien Etudiant",
+    "source": "L'Étudiant",
+    "date": "29 déc. 2026",
+    "topic": "Formations et admissions",
+    "title": "Annuaire des établissements d'enseignement supérieur : trouvez votre école et consultez les avis pour - Master psychologie parcours psychologie clinique et psychopathologie",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0VIdkx2TmdSdEYway1Xbl9SSkNlNHZwQjYyM3RfRnpvdnBQX2V6NDdaUzJzMTdzbEhmX19CX3kxMXcwX2I3TzR2SGwyQ241YnpyeDRhWG96TFFHa2RBWnEtd1VfQjE1Um9YdlUzZmhLZ2JhU0JKVzlVMjgxa05hOXAtNnJrdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYUFvcnY4aHN5X3djWWVUQ3dfQmhEMVdRYjh6MHgwLUJCM1h2ZWFHNUZKdGtiQkgzbWdZc2ItOUNWY1NncjBRS1dYZ0FwdmU0Z05jNmRTS2I4OU5tRmVSQmwzZk9iV052bnlka3VQa216UzU2dGh4Q1dSYWRuZEtLbFEwc0Y5RkJ0YWpkLVpXOVo2bXcxQ2JPN3hneDNvbVFFazBaWEFPSGdqUGVFQWRWcEtUU1pPVGI3SjBpeDJkN0dwZ3RZZEVnYUJDT0dZYy1nY05vSGUzTUhmS1E4a3dOVUJnRVBLc1UzaDluQjJjeFY?oc=5"
   },
   {
-    "source": "Libération",
+    "source": "Sud Ouest",
     "date": "29 déc. 2026",
     "topic": "Logement étudiant",
-    "title": "«Recentrage» des APL : plus de 170 000 étudiants concernés par le durcissement des aides au logement",
+    "title": "Aide personnalisée au logement : le durcissement des règles va concerner 150 000 étudiants en 2027",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWmpJSkwxYUpuUDBob3ZOREF3RnZSY3doakdNR2xmYWtocWx6MEVCNGlfbHVMZnpjbmw0MDJwM1kxSkgtcDB1VjVqeV9zZHhlUmx1V1RzVThXUmJCZC1DNkJOZDQ0eVRIbmV4THlNX3htWGdzaEhRQjJud2pFZzBHR3FqVG4wTlJvX0tuVDVsUXBBRlF5Sk9BYnZNWmxqZjFIR2g2S1lqVHFEdGVCM2ZRbzdtSUJva3RIZ1JLNF9iUnhDU3Npc2FRZEMyWGtEbUtCTzNOQkJlZ282VEc2eEFIdVNMaTVSMnN3eG1XM0hLcllfWkV0b3RWNFpVZmowY2RXTkVoWnZYMA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeGwtdmp6QVVFTTdJRjY0UkUtcWhfdlo5MmlTQXVzUXhmZ3BsWE5ZUXFxeXVFSFEyR3JJV2xUTjhiMWtwRXpXZTI4OFp5THd1ZjNoOUZOdTVST2paZzRrYzlpNGFVOVAzRHhOVFY5OFAtWEF1TDNfd1BhMXhuRHlhLU8zamRPeC1vNmxRekdWMXpkRGFZd0czMTd6WVJPVEstb2ZYcWNiNFJsWllQcDhpNUhpcjVPcG5tNnlraFpDckEwbExZVnk3MEp2MzZfNm9od1JrRGd6NGxya2lLOS1HYW13Yw?oc=5"
   },
   {
     "source": "Ouest-France",
@@ -49,35 +49,35 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPN0FTYzhVclFtQ1FKUWI3ZXl5U3lKZWxER0dybjZ1MVR2M2VvVDhJNHVYQTBGUkRGbUFYLUJ4RmVpOTl2OE5BSkxzVERrSnEwYWZJbXFtMG96ZWV3Mm9IVTh4Rm9xdl90Vkp2UDF1VzVwQ1V0T0lRZldLZlNlRTloQW5reDlGVWJIU2R3bnZ5VElnQWJvdGtjeVkxREFrQTJ3VDZXaEdfOTBfQUYzU1hXWjJFb0FzUFJvb0FHN0ZHT2JST091dW9BRWxtZkVfRGxUMi1oSWlDSUtlMzY0SmxnSG1QdjNNUUUtZ0xvSExxYTBzUkVla2QxMGhQTE5jUFVVZk90RXVoWlI0Znp6MnNsS0gybXBPV1lfUWp0VVA0RWlGMXRWNXV5N0V3?oc=5"
   },
   {
-    "source": "Sud Ouest",
+    "source": "Le Parisien Étudiant",
     "date": "30 déc. 2026",
-    "topic": "Vie étudiante et campus",
-    "title": "Disparition de Luka en Allemagne : une marche de solidarité en Allemagne pour l’étudiant disparu depuis 15 jours",
+    "topic": "Mobilité internationale",
+    "title": "Webinar - Master in International Finance HEC Paris",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTGFQMWhPQVBMbk9rUzFHOWRMbnNIU0toSG8xaVhQYTE5UDAxOXdMR21fU2FPX0hDdTRhMDdSMEEyU0ZTbjh4UGNZVFAxZkQ3VFBudm4xVWxURXp6eU9OT2ZWSG5KQTZZQ2hWU3hDQ09SODh6ZXVGbTlLUFlsVlo3YmY3Z2wzcElMUFFlZmFsTkMtbHBjUEJ5VTU1UE1RNXB5bmR2UWUwN0JoN05UR2lDUzE2cGpuTzY1Uy1NSDgzeWpaa3VUU0FlNXdOR2hWVnVUaHY3QUROTF9xTmhBbkVIRFJyWlZBSnduQWVpY3M4LXJnaDZ2eklhbzUyM21uUTA5eFpoZzlwRWtTZw?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "29 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Annuaire des établissements d'enseignement supérieur : trouvez votre école et consultez les avis pour - Master psychologie parcours psychologie clinique et psychopathologie",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYUFvcnY4aHN5X3djWWVUQ3dfQmhEMVdRYjh6MHgwLUJCM1h2ZWFHNUZKdGtiQkgzbWdZc2ItOUNWY1NncjBRS1dYZ0FwdmU0Z05jNmRTS2I4OU5tRmVSQmwzZk9iV052bnlka3VQa216UzU2dGh4Q1dSYWRuZEtLbFEwc0Y5RkJ0YWpkLVpXOVo2bXcxQ2JPN3hneDNvbVFFazBaWEFPSGdqUGVFQWRWcEtUU1pPVGI3SjBpeDJkN0dwZ3RZZEVnYUJDT0dZYy1nY05vSGUzTUhmS1E4a3dOVUJnRVBLc1UzaDluQjJjeFY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0d3N0R0VlhHSFFTeV9WQ2JOSGRHeVZMOVZ5MTE2QWpoSGg0UGRRZVBHQ3hubjFYZFdsT2tsajhKa1FaclVxRDExSHBoRXpnQkNHS09YTEZ5eVI0R3BDbEpKMVhna3daVURBUjVGdzltbHlCQ2hMdGVpaGVqdGxvRVNJQWR6S0U4eDNYNWhnWEZCbm1kWXpLM3ctMDVaZWRZNVlDNA?oc=5"
   },
   {
     "source": "Le Monde",
-    "date": "24 déc. 2026",
-    "topic": "Enseignement supérieur",
-    "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
+    "date": "30 déc. 2026",
+    "topic": "Alternance et apprentissage",
+    "title": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNmhmREJBXzhQLVc5R3JOT0hNakVKTjVnMG1wZF9qdGxoYzNVRWVlWEUzZ0RVMGp5cXhiczJzTFFEanJrMTI2SW9CTXM3SE9pY2NxTTJad1JTa2JqaS11VjdGVXNXbEZlbldkTHRfWThObTU5cWVqV29NaWFLeWRJcmd4bDdDTkJ0NTBGTkRHQndOQ1UxeEY3bU1kdHpIX055NFFUNVQ0ZnlmcHJSWkJ3ZG1yTHBfdWVvZTFCdFNtbm9CWjZqSDM2MGdJQ0l3QmJ0UVZ0c05Oc21QandNVU1TVjdRazdJajBsQjQ3NDc0ZUVRYmVseWUtMzZWaVBRU2o2NVpqdmhIbkVHOVcxSE5VR2FPc0d3R2tyUWVMMjk2djAwel9EY1p3VHMtbkx3aHA5RU1uSHRiYVZoLUZvczRUX2Fn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX0p1UjlhN0JpMG5IM2NNaTlZUnJjOUs5cHVESnRCX0NPNW03YmVRMlZRNFU1cDEySGN5Q2FGejJFUkRNXzZIdFRRNW5UVWVtZE5aSlRLTm5RU0hEeUFiLW1VVkw2cTNhamIxczQzZG04MUd5UjU0ejdlZ1dDZFdtbkFkTlBzMkE1Q3ZhajRfcDNISmM1T2NvMlNkQlRUZlRzVjZsOVpfUkxib3ZJSU44dmpsNTg5Q1pUN09HQnZsQlQ1QVgwZHdQZkUxTzN2TmV3N3A4b19nY0pyOUhJUG43U3p3UUhsWWhIUGNyWEt3?oc=5"
   },
   {
-    "source": "Sud Ouest",
-    "date": "29 déc. 2026",
-    "topic": "Logement étudiant",
-    "title": "Aide personnalisée au logement : le durcissement des règles va concerner 150 000 étudiants en 2027",
+    "source": "Le Monde",
+    "date": "31 déc. 2026",
+    "topic": "Vie étudiante et campus",
+    "title": "Mouvement étudiant : « Le gouvernement veut contraindre les universités à un recours systématique à la police »",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeGwtdmp6QVVFTTdJRjY0UkUtcWhfdlo5MmlTQXVzUXhmZ3BsWE5ZUXFxeXVFSFEyR3JJV2xUTjhiMWtwRXpXZTI4OFp5THd1ZjNoOUZOdTVST2paZzRrYzlpNGFVOVAzRHhOVFY5OFAtWEF1TDNfd1BhMXhuRHlhLU8zamRPeC1vNmxRekdWMXpkRGFZd0czMTd6WVJPVEstb2ZYcWNiNFJsWllQcDhpNUhpcjVPcG5tNnlraFpDckEwbExZVnk3MEp2MzZfNm9od1JrRGd6NGxya2lLOS1HYW13Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMWNGXy1tZkN5UUo2aVc2eVJCOXBzYnh4UkNKS2Vic0d3R0RNRmEyV1c3VmdjdmtTbVl5WnNzMkZqZVlRY2U4M3lQZlI1U1VKU1Q3ZDM3bWJzcHZZT2VLbV9URXNjUTBINVBzTk5CVVg2NWJxcXZKS2ZKSkgwblB0V0l6NG1VUTdiVUk1RW1QVDBZRV9tR21sTzY3NklPbFE1ZXVUU1NDVk1HWEZTOXptcmktUmVwQ0oyTUZjZTRGN0dHV19SaHlHYlpfalhXZmZBZkFOb3hOUEZoRnFEWFZ5TzV2SmFIcF9ObnpxQlRzckRqWm82REpRWHlMZk1zUmdJSG50OWhpUGk?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "30 déc. 2026",
+    "topic": "Enseignement supérieur",
+    "title": "\"Ça restera compliqué pour certaines personnes qui sont juste au seuil\" : 80 000 étudiants pourraient perdre leur APL",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZml2TUhwS21Gc2xkcDJIRkF3Z2pOaXA1dE04WGdvc0FJaEtUb202RU1DVDVfczRKam9henZXU2tldzdfQWhqM3E0SDBHaXZLLWNRNzItSkczcWhNTmZUTWpnWlFsbGNmbVdiWkFSd21rZGxIeHM2NlNRSXNza1pEdVNiVWpMYWpxUUhnSERkRmNKRnU2ZVZrQWJNM05FVndvalJnX3NZdjV4RTZ5WUxSbWpxZmZ3ZWJmSWotZUdKUTkwUjgxUG5fUUVDVHBhZEIwb2RLTmxVenhFZ2xPaFRJUmlSMmVnSVRsMW5uVENST2Z2OTBSQ2x1UEY3YUxaZTA?oc=5"
   }
 ];
