@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2027-01-01T03:22:03.101Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2027-01-01T18:37:41.414Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Libération",
@@ -20,9 +20,25 @@ window.STUDCORP_WEEKLY_NEWS = [
     "source": "L'Étudiant",
     "date": "30 déc. 2026",
     "topic": "Alternance et apprentissage",
-    "title": "Annuaire des établissements en alternance de l'enseignement supérieur de type : École d'architecture",
+    "title": "Annuaire des établissements en alternance de l'enseignement supérieur de type : École de journalisme",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaENCUkN6Ylp4TU1ZSXZMbk1kdF8zQ3BZT3hrUW9UcHl0blFlazR4aHZVMTh2TDNzdldqTjRicEh3RVpWa1R5Qkd1OTJEXy1UVEF6OURKeEo3MmNRcEJSUUliTVZLNzhfZC05TGdPWjBvbUowME5qM1k5UGVOalUzMi1ndzZkSG05RGwwbFQzOVowV1h3aDFNc0FBMHkxUWptSzVhd0hJcWx2VlVzVUE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUxYSVBsWDRRTElPNTM2VlJwS0Y0c2YzTHNUMVhkU29XdHFBY0xIUlc1T3NJeTBTZjBSQWxEdjRyU041aWcycDRQNTUwQVhqLUFveWdoQmp3NUpJbHZBS3hQU2F6SkgzenQybzNXSUlMRTU0dGF2U3Bkb1ZnWlpJNXhNNHU4SEFqNkFiTFZjVm9QZE5fNFR4NWRkb0VRTnhyTjRSckYxYVlReXJBWFpZ?oc=5"
+  },
+  {
+    "source": "Les Échos",
+    "date": "1 janv. 2027",
+    "topic": "Aides et pouvoir d'achat",
+    "title": "Parents, malades, étudiants... Ces mesures qui changent leur budget quotidien",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGRZQzExTGk4QlBMOTY0OExZUW1KX0NkYVpfM0pIOVJ4Vjlfd3NNd1NwVmdZamhfZDl1Ri1Dcm9OVXlvQ1c3VnpHU0pRYXBxMlR1MGEySDEyYURCcks4UVd1YW16N01WbkJXc1oxX1pJM1dCTjJ5Z2UtbVZ2SUlNX001bmpzdW9nTGN3VUc2Y0hYMVRUZUE1cEQ5YjdIeEJEMFZzVHF2UFlDUGF6MnNQLTJ5V2Jva1NHTVdGVUp2enVHNTZt?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "1 janv. 2027",
+    "topic": "Mobilité internationale",
+    "title": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVEtYWjZYUGJNOFZqRmVMQ2g0dnhxaVIySXoxQ0t5OGtWeGZIcWdlVGl6SGN6aXRTQ3AwRnREVVlDalVFT1pVT2lDUDZfOG4wSUMwVmhWakhPUHdjdVNzWFVIOFNaLTk5WmJLa2cwLXp2Vy1nYXR5NUg1aWtwSDIyMlg5ZU5KdkhwX1M2aktxV1ktNDRseHY2R3c0N2h6dElZOTRYdWYxczNfU1h6V0dUZkNJbVZBdWRKdXF0U01tNjVQMmE4UlhnRjN6NXhFSmxpeVRoRUpfME1fVmY1RURFWmQ0N0hzdG8?oc=5"
   },
   {
     "source": "Le Figaro Étudiant",
@@ -41,20 +57,12 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeGwtdmp6QVVFTTdJRjY0UkUtcWhfdlo5MmlTQXVzUXhmZ3BsWE5ZUXFxeXVFSFEyR3JJV2xUTjhiMWtwRXpXZTI4OFp5THd1ZjNoOUZOdTVST2paZzRrYzlpNGFVOVAzRHhOVFY5OFAtWEF1TDNfd1BhMXhuRHlhLU8zamRPeC1vNmxRekdWMXpkRGFZd0czMTd6WVJPVEstb2ZYcWNiNFJsWllQcDhpNUhpcjVPcG5tNnlraFpDckEwbExZVnk3MEp2MzZfNm9od1JrRGd6NGxya2lLOS1HYW13Yw?oc=5"
   },
   {
-    "source": "Ouest-France",
-    "date": "29 déc. 2026",
-    "topic": "Aides et pouvoir d'achat",
-    "title": "Budget 2027 : suppression du cumul entre les APL pour les étudiants et un avantage fiscal pour leurs parents",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPN0FTYzhVclFtQ1FKUWI3ZXl5U3lKZWxER0dybjZ1MVR2M2VvVDhJNHVYQTBGUkRGbUFYLUJ4RmVpOTl2OE5BSkxzVERrSnEwYWZJbXFtMG96ZWV3Mm9IVTh4Rm9xdl90Vkp2UDF1VzVwQ1V0T0lRZldLZlNlRTloQW5reDlGVWJIU2R3bnZ5VElnQWJvdGtjeVkxREFrQTJ3VDZXaEdfOTBfQUYzU1hXWjJFb0FzUFJvb0FHN0ZHT2JST091dW9BRWxtZkVfRGxUMi1oSWlDSUtlMzY0SmxnSG1QdjNNUUUtZ0xvSExxYTBzUkVla2QxMGhQTE5jUFVVZk90RXVoWlI0Znp6MnNsS0gybXBPV1lfUWp0VVA0RWlGMXRWNXV5N0V3?oc=5"
-  },
-  {
     "source": "Le Parisien Étudiant",
-    "date": "30 déc. 2026",
-    "topic": "Mobilité internationale",
-    "title": "Webinar - Master in International Finance HEC Paris",
+    "date": "1 janv. 2027",
+    "topic": "Formations et admissions",
+    "title": "Live Advance Parcoursup : prépare ton entrée en école d’ingénieurs !",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0d3N0R0VlhHSFFTeV9WQ2JOSGRHeVZMOVZ5MTE2QWpoSGg0UGRRZVBHQ3hubjFYZFdsT2tsajhKa1FaclVxRDExSHBoRXpnQkNHS09YTEZ5eVI0R3BDbEpKMVhna3daVURBUjVGdzltbHlCQ2hMdGVpaGVqdGxvRVNJQWR6S0U4eDNYNWhnWEZCbm1kWXpLM3ctMDVaZWRZNVlDNA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFVZZmF0a2laek1TQ0pTcTN0c0pXVndHZUFhUGl4OHdIVXN0Q3BoUGtoVDlKYVVHOE5PcDR0N2tSYktnWmdadFphZmVEUlNINmhMLW5rNnFsaFFrRi1jWFlqQU14dWVUTEkzTTlFOEtNVnlKU3VCU004T1p1QXRBT1l1TURwdmdYcGlyZHpnSFJxMWJwenk0ZWNkVUR3Yjdaam03YzdBMjlnbjMwT0JLYXZZa1FjRkU?oc=5"
   },
   {
     "source": "Le Monde",
@@ -71,13 +79,5 @@ window.STUDCORP_WEEKLY_NEWS = [
     "title": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU05RRUJkaExyVmRrTU1wUFUyb2RldVFGLWwzSS1aZktMelF4ODlhQVZXUGpDeGlkOEFzTkxSaFhqWk5TaGlULU1pMXlxTHlqSDQyTGlHbk9qMHpxQlBWTVVpV0hjN3cxZWRzTnQ2N0NmaS1HNnBGQ25aMWpNSzB1NFEtQW1US09KQXdDSXpuR3Z0aEhsODM2d3Zsd2wzZXlxbVJ2NXN0LXpZN2tuUUs3blJuZTMycXRkdjFzWWhCM2JuUENnVWlhdjhZMHJVSTZkcFU2Um8yT1IyU1VraHpJdzZWb3hTRVU?oc=5"
-  },
-  {
-    "source": "L'Étudiant",
-    "date": "29 déc. 2026",
-    "topic": "Formations et admissions",
-    "title": "Annuaire des établissements d'enseignement supérieur : trouvez votre école et consultez les avis pour - Master psychologie parcours psychologie clinique et psychopathologie",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYUFvcnY4aHN5X3djWWVUQ3dfQmhEMVdRYjh6MHgwLUJCM1h2ZWFHNUZKdGtiQkgzbWdZc2ItOUNWY1NncjBRS1dYZ0FwdmU0Z05jNmRTS2I4OU5tRmVSQmwzZk9iV052bnlka3VQa216UzU2dGh4Q1dSYWRuZEtLbFEwc0Y5RkJ0YWpkLVpXOVo2bXcxQ2JPN3hneDNvbVFFazBaWEFPSGdqUGVFQWRWcEtUU1pPVGI3SjBpeDJkN0dwZ3RZZEVnYUJDT0dZYy1nY05vSGUzTUhmS1E4a3dOVUJnRVBLc1UzaDluQjJjeFY?oc=5"
   }
 ];
