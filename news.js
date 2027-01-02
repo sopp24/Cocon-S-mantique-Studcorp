@@ -1,4 +1,4 @@
-window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2027-01-01T18:37:41.414Z";
+window.STUDCORP_WEEKLY_NEWS_UPDATED_AT = "2027-01-02T02:58:39.442Z";
 window.STUDCORP_WEEKLY_NEWS = [
   {
     "source": "Libération",
@@ -33,20 +33,20 @@ window.STUDCORP_WEEKLY_NEWS = [
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGRZQzExTGk4QlBMOTY0OExZUW1KX0NkYVpfM0pIOVJ4Vjlfd3NNd1NwVmdZamhfZDl1Ri1Dcm9OVXlvQ1c3VnpHU0pRYXBxMlR1MGEySDEyYURCcks4UVd1YW16N01WbkJXc1oxX1pJM1dCTjJ5Z2UtbVZ2SUlNX001bmpzdW9nTGN3VUc2Y0hYMVRUZUE1cEQ5YjdIeEJEMFZzVHF2UFlDUGF6MnNQLTJ5V2Jva1NHTVdGVUp2enVHNTZt?oc=5"
   },
   {
-    "source": "franceinfo",
-    "date": "1 janv. 2027",
-    "topic": "Mobilité internationale",
-    "title": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVEtYWjZYUGJNOFZqRmVMQ2g0dnhxaVIySXoxQ0t5OGtWeGZIcWdlVGl6SGN6aXRTQ3AwRnREVVlDalVFT1pVT2lDUDZfOG4wSUMwVmhWakhPUHdjdVNzWFVIOFNaLTk5WmJLa2cwLXp2Vy1nYXR5NUg1aWtwSDIyMlg5ZU5KdkhwX1M2aktxV1ktNDRseHY2R3c0N2h6dElZOTRYdWYxczNfU1h6V0dUZkNJbVZBdWRKdXF0U01tNjVQMmE4UlhnRjN6NXhFSmxpeVRoRUpfME1fVmY1RURFWmQ0N0hzdG8?oc=5"
-  },
-  {
     "source": "Le Figaro Étudiant",
     "date": "28 déc. 2026",
     "topic": "Examens et droits étudiants",
     "title": "Cet étudiant obtient 13,73/20 à son examen mais l'université lui attribue un zéro pour absence injustifiée",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZUE4T3NvczhRcG8wWG8zRW1xNTd0dVJTT2NYQkZiZUZvaGJSVVc5TW96TEg2U0s3QTRKSVBRSzdnZDhNZ2xnU2hVMjcwbV9QM0x5OHEtTUk4NEFoUDQxQ004RmhnemtWZlpYSmpaV2x3N3U5end3?oc=5"
+  },
+  {
+    "source": "franceinfo",
+    "date": "1 janv. 2027",
+    "topic": "Mobilité internationale",
+    "title": "Six ans après leur sortie, les étudiants britanniques font leur retour dans le programme Erasmus+",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVEtYWjZYUGJNOFZqRmVMQ2g0dnhxaVIySXoxQ0t5OGtWeGZIcWdlVGl6SGN6aXRTQ3AwRnREVVlDalVFT1pVT2lDUDZfOG4wSUMwVmhWakhPUHdjdVNzWFVIOFNaLTk5WmJLa2cwLXp2Vy1nYXR5NUg1aWtwSDIyMlg5ZU5KdkhwX1M2aktxV1ktNDRseHY2R3c0N2h6dElZOTRYdWYxczNfU1h6V0dUZkNJbVZBdWRKdXF0U01tNjVQMmE4UlhnRjN6NXhFSmxpeVRoRUpfME1fVmY1RURFWmQ0N0hzdG8?oc=5"
   },
   {
     "source": "Sud Ouest",
